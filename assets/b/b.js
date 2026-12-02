@@ -191,7 +191,7 @@
 
   /* ---------- shelf: tabs and a 3D card flow ---------- */
   var shelf = $('#shelf'), tabs = $('#tabs'), flow = $('#flow'), stat = $('#flowstat');
-  var all = $$('.fcard', flow), group = 'games', items = [], cur = 0;
+  var all = $$('.fcard', flow), group = '', items = [], cur = 0;
   var prev = $('#prev'), next = $('#next');
   function layoutFlow() {
     if (!shelf.classList.contains('cf')) return;
@@ -217,7 +217,7 @@
     layoutFlow();
   }
   shelf.classList.add('cf');
-  setGroup('games');
+  setGroup(($('button[aria-pressed="true"]', tabs) || $('button', tabs)).dataset.g);
   tabs.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setGroup(b.dataset.g); });
   prev.addEventListener('click', function () { cur = Math.max(0, cur - 1); layoutFlow(); });
   next.addEventListener('click', function () { cur = Math.min(items.length - 1, cur + 1); layoutFlow(); });
