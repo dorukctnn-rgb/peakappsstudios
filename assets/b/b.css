@@ -309,7 +309,7 @@ html:not(.fx) .scard { position: relative; top: auto; }
 .fnav button[disabled] { opacity: .45; cursor: default; transform: none; }
 /* coverflow, switched on by script */
 .cf .flow { display: block; height: 560px; overflow: visible; perspective: 1500px; padding: 0; touch-action: pan-y; }
-.cf .fcard { position: absolute; left: 30%; top: 20px; margin-left: -170px; transition: transform .7s cubic-bezier(.2, .9, .25, 1), opacity .5s, filter .5s; }
+.cf .fcard { position: absolute; left: max(30%, 170px); top: 20px; margin-left: -170px; transition: transform .7s cubic-bezier(.2, .9, .25, 1), opacity .5s, filter .5s; }
 .cf .fcard[hidden] { display: none; }
 .cf .fnav { display: flex; }
 
