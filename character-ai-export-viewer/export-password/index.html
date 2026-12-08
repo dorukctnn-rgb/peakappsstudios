@@ -612,9 +612,22 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
 .cb-cta p { margin: 0; flex: 1 1 260px; }
 @media (prefers-reduced-motion: reduce) { .cb * { transition: none !important; } }
 </style>
+<style>
+.cb-guide .wrap > .cb-shot, .cb-sec .wrap > .cb-shot { max-width: 62rem; }
+.cb-shot { margin: 22px 0 6px; }
+.cb-shot img { width: 100%; height: auto; display: block; border: 1px solid var(--line-2); border-radius: 8px; background: var(--card); }
+.cb-shot figcaption { font-size: 14px; line-height: 1.5; color: var(--muted); margin-top: 8px; max-width: 46rem; }
+.cb-shot-phone { max-width: 390px !important; }
+.cb-code { margin: 12px 0 6px; padding: 14px 16px; overflow-x: auto; background: var(--paper-2); border: 1px solid var(--line); border-radius: 8px; font: 13.5px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 2; }
+.cb-cap { font-size: 14px; color: var(--muted); margin: 4px 0 18px; }
+.cb-stamp { font-size: 14.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; margin-top: 34px; }
+.cb-guide .wrap > .cb-pair { max-width: 62rem; display: grid; gap: 18px; grid-template-columns: 1fr 1fr; align-items: start; }
+.cb-pair .cb-shot { margin: 22px 0 6px; }
+@media (max-width: 760px) { .cb-guide .wrap > .cb-pair { grid-template-columns: 1fr; } }
+</style>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a69d7469238f42fa90186f68b7e41f23"}'></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"Character AI export viewer","item":"https://peakappsstudio.com/character-ai-export-viewer/"},{"@type":"ListItem","position":3,"name":"The ZIP password","item":"https://peakappsstudio.com/character-ai-export-viewer/export-password/"}]},{"@type":"Article","headline":"The password for your Character.AI export ZIP","description":"The Character.AI export ZIP is locked with your email address in lowercase. Which address to use, what to do when it is rejected, and how to open the ZIP.","dateModified":"2026-10-21","datePublished":"2026-10-21","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio"},"mainEntityOfPage":"https://peakappsstudio.com/character-ai-export-viewer/export-password/"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"Character AI export viewer","item":"https://peakappsstudio.com/character-ai-export-viewer/"},{"@type":"ListItem","position":3,"name":"The ZIP password","item":"https://peakappsstudio.com/character-ai-export-viewer/export-password/"}]},{"@type":"Article","headline":"The password for your Character.AI export ZIP","description":"The Character.AI export ZIP is locked with your email address in lowercase. Which address to use, what to do when it is rejected, and how to open the ZIP.","dateModified":"2026-12-08","datePublished":"2026-10-21","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio"},"mainEntityOfPage":"https://peakappsstudio.com/character-ai-export-viewer/export-password/"}]}
 </script>
 <script src="/assets/pro-source.js" data-campaign="character-ai-export-viewer" defer></script>
 </head>
@@ -653,7 +666,7 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
 </ul>
 <h2>When the password is rejected</h2>
 <ol class="cb-steps">
-<li>Type it in lowercase, with no spaces before or after. (Chatbound does this for you: it tries what you typed, the trimmed version and the lowercase version.)</li>
+<li>Type it in lowercase, with no spaces before or after. (Chatbound does this for you: it tries what you typed, the trimmed version and the lowercase version. It does not remove a space inside the address.)</li>
 <li>Copy the address from the “To” line of the export email instead of typing it.</li>
 <li>Check that the ZIP downloaded completely. A cut-off download can look like a wrong password in some unzip tools. Chatbound says “the end of this ZIP is missing” in that case.</li>
 <li>If none of that works, the export may be locked with a different address than you expect. Ask Character.AI support which email your account uses.</li>
@@ -668,7 +681,48 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
 </ul>
 <h2>Is it safe to type my email into a website?</h2>
 <p>In Chatbound, the address is used inside your browser to open the locked file and is then forgotten. It isn’t sent anywhere or saved, and the page’s security policy blocks it from connecting to anything except a licence check and an anonymous visit counter, neither of which receives your email or your file. You can turn off your internet connection after the page loads and it still opens the ZIP. The <a href="/character-ai-export-viewer/#nothing-uploaded">checking steps</a> show how to see this for yourself.</p>
-<p class="cb-src">Sources: <a href="https://aiinsightsnews.net/how-to-export-character-ai-chat/" rel="noopener">AIInsightsNews, “How to Export Character AI Chat in 2026”</a>, a hands-on account with screenshots of the email and the ZIP (25 May 2026, checked 21 October 2026) (the email and its password line); <a href="https://support.character.ai/hc/en-us/articles/56967715028891-How-do-I-download-my-data" rel="noopener">Character.AI Help Center, “How do I download my data?”</a> (checked 21 October 2026).</p>
+<h2 id="example">Example: nine ways of typing the address, tried on a locked export of our own</h2>
+<p>We made an example export (an invented account whose address is <code>robin.tidewatch@example.com</code>) and locked the ZIP with that address in lowercase, using the tar program that comes with Windows: once with AES-256 and once with the older ZipCrypto method. On 8 December 2026 we dropped it on <a href="/character-ai-export-viewer/">Chatbound</a> and typed the address in different ways. Nothing here is a real person’s file or address.</p>
+<div class="cb-pair">
+<figure class="cb-shot"><img src="/character-ai-export-viewer/export-password/img/example-password-prompt.webp" width="582" height="314" decoding="async" alt="The Chatbound password step for a locked export: the heading Enter the ZIP password, the line saying Character.AI locks the export with the email address of your account, and an empty email field"><figcaption>The password step, before anything is typed.</figcaption></figure>
+<figure class="cb-shot"><img src="/character-ai-export-viewer/export-password/img/example-password-wrong.webp" width="582" height="415" decoding="async" alt="The same step after a wrong address: the field holds robin.tidewatch@example.org and a red box says That email did not open the file"><figcaption>A wrong address. The page says so and stays on this step.</figcaption></figure>
+</div>
+<div class="table-wrap"><table class="cb-table cb-stack">
+<thead><tr><th scope="col">What we typed (the account is <code>robin.tidewatch@example.com</code>)</th><th scope="col">What happened</th></tr></thead>
+<tbody>
+<tr><td><code>robin.tidewatch@example.com</code></td><td data-label="What happened">Opened.</td></tr>
+<tr><td><code>ROBIN.TIDEWATCH@EXAMPLE.COM</code></td><td data-label="What happened">Opened.</td></tr>
+<tr><td><code>Robin.Tidewatch@Example.com</code></td><td data-label="What happened">Opened.</td></tr>
+<tr><td>The address with two spaces before and two after</td><td data-label="What happened">Opened.</td></tr>
+<tr><td><code>robin.tidewatch @example.com</code> (a space inside)</td><td data-label="What happened">Refused: “That email did not open the file.”</td></tr>
+<tr><td><code>robin.tidewatch</code> (no domain)</td><td data-label="What happened">Refused.</td></tr>
+<tr><td><code>robin.tidewatch@example.org</code> (another domain)</td><td data-label="What happened">Refused.</td></tr>
+<tr><td><code>robin.tidewater@example.com</code> (one letter different)</td><td data-label="What happened">Refused.</td></tr>
+<tr><td>Nothing</td><td data-label="What happened">The page stayed on the password step, with no message.</td></tr>
+</tbody></table></div>
+<p>The message says that capitals and spaces don’t matter. That holds for capitals and for spaces at the start or end of what you typed. A space inside the address is not removed, so copy the address from the “To” line of the export email rather than retyping it.</p>
+<p>The file mattered as much as the address:</p>
+<div class="table-wrap"><table class="cb-table cb-stack">
+<thead><tr><th scope="col">The file</th><th scope="col">What Chatbound did</th></tr></thead>
+<tbody>
+<tr><td>The AES-256 ZIP, right address</td><td data-label="What Chatbound did">Opened: 4 chats, 30 messages, 2 characters.</td></tr>
+<tr><td>The ZipCrypto ZIP, same address</td><td data-label="What Chatbound did">Opened, with the same result.</td></tr>
+<tr><td>The same export as a ZIP with no password</td><td data-label="What Chatbound did">Opened with no password step.</td></tr>
+<tr><td>The ZIP cut in half</td><td data-label="What Chatbound did">Stopped with “The end of this ZIP is missing, as if the download stopped early. Download it again from the email while the link still works (7 days).”</td></tr>
+</tbody></table></div>
+<p>If you have already unzipped the file with another tool, you can <a href="/character-ai-export-viewer/json-file/">open the JSON files</a> in Chatbound without any password.</p>
+<h2 id="tested">What we checked on 8 December 2026, and what we couldn’t</h2>
+<p>Checked with Playwright 1.63.0 driving headless Chromium 156.0.8078.4 on Windows 11, against a local copy of this site, on the example export above: both lock methods, the nine ways of typing the address, a copy with no password and a cut-off copy. We also re-read the AIInsightsNews article that the password line comes from. Its update note of 5 December 2026 says that in the writers’ own December 2026 export the password was still the account email address in lowercase.</p>
+<p>Not checked: a real Character.AI export email or ZIP (we have none, so we don’t know which lock method the real files use); addresses with unusual characters such as a plus sign; 7-Zip, Keka, Finder or the unzip tools on phones; and the Apple relay and Google sign-in cases, which are reasoning from how those sign-ins work and not something we tested. The Character.AI help centre refused our automated request on 8 December (HTTP 403), so what we quote from it keeps its 21 October check date.</p>
+<p class="cb-src">Sources: <a href="https://aiinsightsnews.net/how-to-export-character-ai-chat/" rel="noopener">AIInsightsNews, “How to Export Character AI Chat in 2026”</a>, a hands-on account with screenshots of the email and the ZIP (25 May 2026, updated 5 December 2026, checked 8 December 2026) (the email and its password line); <a href="https://support.character.ai/hc/en-us/articles/56967715028891-How-do-I-download-my-data" rel="noopener">Character.AI Help Center, “How do I download my data?”</a> (checked 21 October 2026).</p>
+<section class="cb-faq" aria-labelledby="faq-h">
+<h2 id="faq-h">Questions</h2>
+<details><summary>Where do I find the password?</summary><p>It is the email address of your Character.AI account, in lowercase. The export email comes from <code>accounts@character.ai</code> with the subject “Character AI User Data Export”, and the address it was sent to, shown on its “To” line, is the password. The article we take this from says that in its December 2026 export the password was still the account email address in lowercase.</p></details>
+<details><summary>Is this a scam? Why does a website want my email address?</summary><p>The password is the email address itself, so the page needs it to open the file. Chatbound uses it inside your browser to open the ZIP and forgets it. In our 8 December test the page made no network request between pressing Open and the export appearing. It never asks for your Character.AI password, and the export doesn’t need it, so if any page or message asks for it to open the file, leave.</p></details>
+<details><summary>Why does my ZIP ask for a password when I just downloaded it?</summary><p>Character.AI locks the export ZIP. The password is your account’s email address in lowercase, as the export email says.</p></details>
+<details><summary>It’s not working. What do I check first?</summary><p>In this order: that you typed the address from the “To” line of the export email, with no space inside it; that the ZIP downloaded completely (a cut-off ZIP shows “The end of this ZIP is missing”); and that your unzip tool can open that kind of lock (see “Opening the ZIP on a computer or phone” above). If all that fails, ask Character.AI which address your account uses. More fixes are on the <a href="/character-ai-export-viewer/export-not-working/">export not working</a> page.</p></details>
+</section>
+<p class="cb-stamp">Last updated 8 December 2026. Made and tested by Peak Apps Studio, an independent studio (<a href="/about/">about the studio</a>). To report a mistake, write to <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
 </div>
 </article>
 </main>
