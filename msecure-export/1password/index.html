@@ -591,8 +591,18 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 .rk-also { margin: 28px 0 0; font-size: 1.0625rem; line-height: 1.5; }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Move from mSecure to 1Password","description":"1Password has no mSecure importer, but it imports Chrome and Safari CSV files. Turn the mSecure export into one, import the logins, then add cards by hand.","inLanguage":"en","datePublished":"2026-11-05","dateModified":"2026-11-05","mainEntityOfPage":"https://peakappsstudio.com/msecure-export/1password/","image":"https://peakappsstudio.com/msecure-export/img/og.png","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"mSecure export","item":"https://peakappsstudio.com/msecure-export/"},{"@type":"ListItem","position":3,"name":"1Password","item":"https://peakappsstudio.com/msecure-export/1password/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does 1Password import mSecure?","acceptedAnswer":{"@type":"Answer","text":"Not directly. 1Password’s import page lists Chrome, Firefox, Edge, Brave, Safari, Bitwarden, Dashlane, Delinea Secret Server, KeePass, KeePassXC, Keeper, LastPass and RoboForm, plus a generic CSV import on 1Password.com. mSecure is not on the list (checked November 5, 2026)."}},{"@type":"Question","name":"Which Rekey file do I use?","acceptedAnswer":{"@type":"Answer","text":"The Google and Chrome file. In the 1Password app choose File > Import > Chrome and pick it. The Apple Passwords file works too, with File > Import > Safari. Both carry logins only."}},{"@type":"Question","name":"Can I go through Bitwarden instead?","acceptedAnswer":{"@type":"Answer","text":"1Password’s Bitwarden import asks for a password-protected (encrypted) Bitwarden JSON; it says unencrypted JSON is not supported. So the Bitwarden file from Rekey goes into Bitwarden, not 1Password."}},{"@type":"Question","name":"What about cards and secure notes?","acceptedAnswer":{"@type":"Answer","text":"1Password’s Chrome and Safari imports bring in passwords only. Add cards, bank accounts and notes by hand in 1Password; Rekey Pro gives you a printable sheet of those records to copy from."}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Move from mSecure to 1Password","description":"1Password has no mSecure importer, but it imports Chrome and Safari CSV files. Turn the mSecure export into one, import the logins, then add cards by hand.","inLanguage":"en","datePublished":"2026-11-05","dateModified":"2026-12-08","mainEntityOfPage":"https://peakappsstudio.com/msecure-export/1password/","image":"https://peakappsstudio.com/msecure-export/img/og.png","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"mSecure export","item":"https://peakappsstudio.com/msecure-export/"},{"@type":"ListItem","position":3,"name":"1Password","item":"https://peakappsstudio.com/msecure-export/1password/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does 1Password import mSecure?","acceptedAnswer":{"@type":"Answer","text":"Not directly. 1Password’s import page lists Chrome, Firefox, Edge, Brave, Safari, Bitwarden, Dashlane, Delinea Secret Server, KeePass, KeePassXC, Keeper, LastPass and RoboForm, plus a generic CSV import on 1Password.com. mSecure is not on the list (checked November 5, 2026)."}},{"@type":"Question","name":"Which Rekey file do I use?","acceptedAnswer":{"@type":"Answer","text":"The Google and Chrome file. In the 1Password app choose File > Import > Chrome and pick it. The Apple Passwords file works too, with File > Import > Safari. Both carry logins only."}},{"@type":"Question","name":"Can I go through Bitwarden instead?","acceptedAnswer":{"@type":"Answer","text":"1Password’s Bitwarden import asks for a password-protected (encrypted) Bitwarden JSON; it says unencrypted JSON is not supported. So the Bitwarden file from Rekey goes into Bitwarden, not 1Password."}},{"@type":"Question","name":"What about cards and secure notes?","acceptedAnswer":{"@type":"Answer","text":"1Password’s Chrome and Safari imports bring in passwords only. Add cards, bank accounts and notes by hand in 1Password; Rekey Pro gives you a printable sheet of those records to copy from."}},{"@type":"Question","name":"What happens to an mSecure login with no website when I import into 1Password?","acceptedAnswer":{"@type":"Answer","text":"Rekey leaves the url cell empty and moves an app link into the note. For its 1Password.com CSV import, 1Password says each login needs a username, a password and a website field; its Chrome page does not say what happens to an empty website. In our test file 3 of 11 logins had none. We have not imported the file into 1Password, so compare the login count after the import."}},{"@type":"Question","name":"Does the Chrome file keep my mSecure one-time-code secrets?","acceptedAnswer":{"@type":"Answer","text":"No. The Google and Chrome file has five columns and none for a one-time code, so Rekey writes the secret into the note as One-time password. The Apple Passwords file has an OTPAuth column. Set the code up again in 1Password from the secret, or re-enrol the site’s two-factor."}}]}]}
 </script>
+<style data-extra="worked-example">
+.rk-shot { margin: 18px 0 24px; }
+.rk-shot img { display: block; width: 100%; max-width: 100%; height: auto; border: 1px solid var(--rk-line); border-radius: 12px; background: #fff; }
+.rk-shot figcaption { margin-top: 8px; font-size: 14px; line-height: 1.5; color: var(--rk-muted); max-width: 72ch; }
+.rk-codeblock { margin: 12px 0 20px; padding: 14px 16px; background: #231b1c; color: #f3e6d0; border-radius: 10px; font: 13px/1.6 ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; overflow-x: auto; max-width: 100%; white-space: pre; tab-size: 2; }
+.rk-codeblock code, .rk-prose .rk-codeblock code { background: none; padding: 0; font: inherit; color: inherit; border-radius: 0; }
+.rk-codeblock:focus-visible { outline: 3px solid var(--rk-brass); outline-offset: 2px; }
+.rk-updated { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--rk-line); }
+.rk-prose :not(pre) > code { overflow-wrap: anywhere; }
+</style>
 <script src="/assets/pro-source.js" data-campaign="msecure-export" defer></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a69d7469238f42fa90186f68b7e41f23"}'></script>
 </head>
@@ -622,7 +632,7 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/tools/">Tools</a></li><li><a href="/msecure-export/">mSecure export</a></li><li aria-current="page">1Password</li></ol></nav>
 <h1 id="h1">Move from mSecure to 1Password</h1>
 <p class="lede">1Password lists more than a dozen apps it imports from, and mSecure is not one of them. Its Chrome and Safari importers take a CSV of logins, which is the file Rekey writes for you.</p>
-<p class="rk-small rk-checked">Checked November 5, 2026</p>
+<p class="rk-small rk-checked">Checked November 5, 2026; the 1Password pages read again December 8, 2026</p>
 </div>
 <div class="rk-hero-card"><svg class="rk-ring" viewBox="0 0 420 330" role="img" aria-labelledby="ring-t"><title id="ring-t">A key ring with labelled keys, one key being cut again</title>
 <defs><linearGradient id="rk-brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0cf78"/><stop offset=".55" stop-color="#d9a640"/><stop offset="1" stop-color="#a87a22"/></linearGradient>
@@ -658,7 +668,7 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 </div>
 </section>
 <article class="wrap rk-prose rk-guide-grid">
-<nav class="rk-toc" aria-label="On this page"><p class="rk-toc-title">On this page</p><ol><li><a href="#import-the-logins-through-the-chrome-importer">Import the logins through the Chrome importer</a></li><li><a href="#what-each-1password-route-carries">What each 1Password route carries</a></li><li><a href="#notes-and-extra-fields">Notes and extra fields</a></li><li><a href="#then-change-the-passwords">Then change the passwords</a></li><li><a href="#faq-h">Questions</a></li></ol></nav>
+<nav class="rk-toc" aria-label="On this page"><p class="rk-toc-title">On this page</p><ol><li><a href="#import-the-logins-through-the-chrome-importer">Import the logins through the Chrome importer</a></li><li><a href="#what-each-1password-route-carries">What each 1Password route carries</a></li><li><a href="#notes-and-extra-fields">Notes and extra fields</a></li><li><a href="#then-change-the-passwords">Then change the passwords</a></li><li><a href="#example-a-studio-export-as-the-chrome-importer-gets-it">Example: a studio’s export</a></li><li><a href="#a-short-check-around-the-import">A short check around the import</a></li><li><a href="#keeping-cards-and-secure-notes-through-a-bitwarden-vault">Cards and secure notes</a></li><li><a href="#what-we-ran-for-this-page-and-what-we-did-not">What we ran, and what we did not</a></li><li><a href="#faq-h">Questions</a></li></ol></nav>
 <div class="rk-body">
 <h2 id="import-the-logins-through-the-chrome-importer">Import the logins through the Chrome importer</h2>
 <ol class="rk-steps">
@@ -685,6 +695,56 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 
 <h2 id="then-change-the-passwords">Then change the passwords</h2>
 <p>mSecure’s November 3, 2026 notice told users to change passwords, re-enrol two-factor and remove passkeys stored with mSecure (BleepingComputer). After the import, work through the logins in Rekey’s order: e-mail and account recovery first, then money. See <a href="/msecure-export/breach/">what to change first</a>.</p>
+
+<h2 id="example-a-studio-export-as-the-chrome-importer-gets-it">Example: a studio’s export, as 1Password’s Chrome importer receives it</h2>
+<p>To see what 1Password would be handed, we wrote an mSecure export of our own: 14 invented records for a made-up design studio, in the layout of an mSecure CSV (no header row, each field written as <code>label|number|value</code>). It holds the cases that decide what survives the trip: a password with a semicolon, a comma, a quotation mark and a pipe; three logins on one shared password; a login whose website is an app link; a login with no website at all; an Email Account record; a one-time-password secret; an older “Web Logins” row from mSecure 3.5 or 4, where the values are read by position; one credit card and two notes. Every username and password contains the word <em>sample</em>. We have not exported from a real mSecure vault.</p>
+<p>On December 8, 2026 we opened the file in <a href="/msecure-export/">Rekey</a>, in headless Microsoft Edge 158.0.4370.61 on Windows 11. It counted <q>14 records: 11 logins, 1 card, 2 notes, 0 other; 3 tags</q> and warned that one record came from an older export without field names and that 3 logins have no website. <strong>Google and Chrome file</strong> saved <code>google-passwords-2026-12-08.csv</code>: the header and 11 rows of 5 columns, read back with a separate CSV reader. The header and four of the rows, copied from the saved file:</p>
+<pre class="rk-codeblock" tabindex="0"><code>name,url,username,password,note
+Credit union,https://online.cu-sample.example/login,eyilmaz-sample,sample-Birch-48,"Branch closes at 17:00 on Fridays.
+Call the number on the card, not the e-mail.
+
+Security question: First pet: sample answer
+Account PIN: 2468
+
+mSecure tags: Money"
+Tax portal,https://tax-sample.example.gov,ECE-SAMPLE-1,"sample;Ünal,""x""|y",mSecure tags: Money
+Pharmacy app,,ece_y,sample-Cedar-17,"Opens only in the phone app.
+
+Website: pharmacy-sample://open
+
+mSecure tags: Home"
+Authenticator test,https://portal-sample.example.org,ece@work-sample.example,sample-Slate-71,"One-time password: KRSXG5CTMVRXEZLUKRSXG5CTMVRXEZLU
+
+mSecure tags: Work"</code></pre>
+<ul>
+<li><strong>11 of the 14 records are in the file.</strong> The card and the two notes are not. 1Password’s Chrome page says that only passwords are imported and that credit cards, addresses, passkeys and other information are not. Rekey lists those records on its page, and Pro prints them as a sheet.</li>
+<li><strong>Extra fields go into the note column.</strong> The credit union’s security question and PIN are written there, one per line, and the mSecure tag goes last. 1Password’s Chrome page does not say whether it keeps a note column, and we did not import the file, so open one imported login that has a note before you delete anything.</li>
+<li><strong>The one-time-password secret is in the note too</strong>, as <code>One-time password: …</code>, because this file has no column for it. The Apple file has one (an OTPAuth column). Set the code up again in 1Password from the secret, or re-enrol the site’s two-factor, which mSecure’s notice asked everyone to do.</li>
+<li><strong>Three logins have an empty url cell:</strong> the pharmacy app (its app link moved into the note), the library, and the spare mailbox that came from an Email Account record. For its 1Password.com CSV import, 1Password says each login needs a username, a password and a website field; its Chrome page does not say what happens to an empty website. We have not run it, so after the import compare 11 with the number of logins 1Password reports.</li>
+<li>The password with the semicolon, comma, quotation mark and pipe was written as one quoted cell and read back unchanged.</li>
+</ul>
+<figure class="rk-shot"><img src="/msecure-export/1password/img/rekey-studio-file-ready.webp" width="1210" height="546" alt="Rekey with the studio test file open: 14 records, 11 logins, 1 card and 2 notes, a notice about an older export and logins without a website, and the Apple Passwords file and Google and Chrome file buttons." loading="lazy" decoding="async"><figcaption>Rekey with our studio test file open, headless Microsoft Edge 158.0.4370.61 at 1280 pixels wide, December 8, 2026. The note beside the Google and Chrome button names the 1Password import.</figcaption></figure>
+
+<h2 id="a-short-check-around-the-import">A short check around the import</h2>
+<ol class="rk-steps">
+<li><strong>Before you export,</strong> turn off backup software for a while. 1Password’s Chrome page and its 1Password.com CSV page both ask for this, so that the unencrypted CSV is not copied into a backup.</li>
+<li><strong>Keep the original mSecure CSV</strong> until the check is done. We fed both saved files (Google and Apple) back into Rekey and it refused them: “This file does not look like an mSecure export.” The converted files cannot be re-opened.</li>
+<li><strong>After the import,</strong> compare the login count with Rekey’s (11 in our example), open the login with the odd password and compare it with the record in Rekey, and open one with a note.</li>
+<li><strong>Delete the CSV files,</strong> empty the trash and turn the backup software back on.</li>
+</ol>
+
+<h2 id="keeping-cards-and-secure-notes-through-a-bitwarden-vault">Keeping cards and secure notes: through a Bitwarden vault</h2>
+<p>Rekey Pro writes a Bitwarden file that keeps cards and notes, and 1Password refuses unencrypted Bitwarden JSON, as the questions on this page say. But 1Password’s Bitwarden page accepts a password-protected Bitwarden export (the <em>.json (Encrypted)</em> format with <em>Password protected</em>) and says it brings in logins, credit cards, identities and secure notes. So a longer route exists: Rekey’s Bitwarden file into a Bitwarden vault (<a href="/msecure-export/bitwarden/">the Bitwarden guide</a>), then an encrypted export from Bitwarden into 1Password. What each end accepts comes from 1Password’s Bitwarden page and from Bitwarden’s import help; we have not run the route, and it needs Rekey Pro. The free alternative is to type cards and notes into 1Password by hand.</p>
+
+<h2 id="what-we-ran-for-this-page-and-what-we-did-not">What we ran for this page, and what we did not</h2>
+<p>We ran Rekey on a local copy of the site with the studio file above, saved the Google and Apple files, and read them back. While the file was opened and saved, the page made no network request to anything but our local server. 1Password’s help pages (the import list, Chrome, Safari, Bitwarden and the 1Password.com CSV import) were read again on December 8, 2026; they match what this page says.</p>
+<ul>
+<li><strong>No import into 1Password.</strong> We have no 1Password account and no Mac in this test. Which fields the Chrome importer keeps, and what it does with an empty website, is not tested.</li>
+<li><strong>No real mSecure export,</strong> and none from mSecure 7. Real files may hold records our file does not.</li>
+<li>The Pro buttons were not pressed, so the Bitwarden file in the route above is untested.</li>
+<li>Only Edge on Windows was used, not Safari or Firefox.</li>
+</ul>
+<p class="rk-small rk-updated">Last updated December 8, 2026. Made by Peak Apps Studio (<a href="/about/">about us</a>). To correct something on this page, write to <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
 </div>
 <div class="rk-guide-more">
 <section class="rk-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions</h2>
@@ -692,6 +752,8 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 <details><summary>Which Rekey file do I use?</summary><p>The Google and Chrome file. In the 1Password app choose File &gt; Import &gt; Chrome and pick it. The Apple Passwords file works too, with File &gt; Import &gt; Safari. Both carry logins only.</p></details>
 <details><summary>Can I go through Bitwarden instead?</summary><p>1Password’s Bitwarden import asks for a password-protected (encrypted) Bitwarden JSON; it says unencrypted JSON is not supported. So the Bitwarden file from Rekey goes into Bitwarden, not 1Password.</p></details>
 <details><summary>What about cards and secure notes?</summary><p>1Password’s Chrome and Safari imports bring in passwords only. Add cards, bank accounts and notes by hand in 1Password; Rekey Pro gives you a printable sheet of those records to copy from.</p></details>
+<details><summary>What happens to an mSecure login with no website when I import into 1Password?</summary><p>Rekey leaves the url cell empty and moves an app link into the note. For its 1Password.com CSV import, 1Password says each login needs a username, a password and a website field; its Chrome page does not say what happens to an empty website. In our test file 3 of 11 logins had none. We have not imported the file into 1Password, so compare the login count after the import.</p></details>
+<details><summary>Does the Chrome file keep my mSecure one-time-code secrets?</summary><p>No. The Google and Chrome file has five columns and none for a one-time code, so Rekey writes the secret into the note as One-time password. The Apple Passwords file has an OTPAuth column. Set the code up again in 1Password from the secret, or re-enrol the site’s two-factor.</p></details>
 </section>
 <section class="rk-sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ul>
 <li><a href="https://support.1password.com/import/">1Password Support: Move your data from other applications to 1Password</a></li>
@@ -700,7 +762,7 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 <li><a href="https://support.1password.com/import-bitwarden/">1Password Support: Import your data from Bitwarden</a></li>
 <li><a href="https://support.msecure.com/en/support/solutions/articles/36000176914-export-to-a-csv-file">mSecure Support: Export to a CSV file</a></li>
 <li><a href="https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/">BleepingComputer, 4 Nov 2026: mSecure password manager hack prompts password reset warnings</a></li>
-</ul><p class="rk-small">Checked November 5, 2026. Rekey is an independent tool made by Peak Apps Studio. It is not affiliated with mSecure or mSeven Software, nor with Apple, Google, 1Password or Bitwarden.</p></section>
+</ul><p class="rk-small">Checked November 5, 2026; the four 1Password help pages above (import, Chrome, Safari, Bitwarden) re-read December 8, 2026. Rekey is an independent tool made by Peak Apps Studio. It is not affiliated with mSecure or mSeven Software, nor with Apple, Google, 1Password or Bitwarden.</p></section>
 <nav class="rk-related" aria-labelledby="rel-h"><h2 id="rel-h">Related</h2><ul>
 <li><a href="/msecure-export/">Export mSecure to Apple Passwords, Bitwarden or 1Password (Rekey)</a></li>
 <li><a href="/msecure-export/apple-passwords/">Export mSecure to Apple Passwords</a></li>
