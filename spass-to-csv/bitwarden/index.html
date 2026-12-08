@@ -634,10 +634,26 @@ body.is-pro .dc-buy, body.is-pro #pro-note { display: none; }
 .dc-also { margin: 28px 0 0; font-size: 1.0625rem; line-height: 1.5; }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Move Samsung Pass to Bitwarden","description":"Bitwarden has no Samsung Pass importer. Open the .spass file with your export password and import it as a Chrome CSV, or as a JSON that keeps cards and notes.","inLanguage":"en","datePublished":"2026-11-05","dateModified":"2026-11-05","mainEntityOfPage":"https://peakappsstudio.com/spass-to-csv/bitwarden/","image":"https://peakappsstudio.com/spass-to-csv/img/og.png","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"Samsung Pass (.spass)","item":"https://peakappsstudio.com/spass-to-csv/"},{"@type":"ListItem","position":3,"name":"Bitwarden","item":"https://peakappsstudio.com/spass-to-csv/bitwarden/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Bitwarden import .spass files?","acceptedAnswer":{"@type":"Answer","text":"No. A Bitwarden Community thread from 2023 asks for exactly that and the answers are a script and manual copying; the import list on Bitwarden’s help page has no Samsung Pass entry (checked November 5, 2026)."}},{"@type":"Question","name":"Which Bitwarden import option do I choose for the free file?","acceptedAnswer":{"@type":"Answer","text":"Tools, Import data, then the Chrome (csv) format, and the file from Decant’s Google and Chrome button. Bitwarden has a help page for importing from Chrome, Edge and Chromium browsers, and the file Chrome exports has the columns name, url, username, password and note. Decant writes the same five."}},{"@type":"Question","name":"What does the Pro file add?","acceptedAnswer":{"@type":"Answer","text":"The Bitwarden JSON keeps cards as cards, addresses as identities, notes as secure notes, the one-time codes of logins, and the Android package of an app login as an androidapp:// address, all in one folder called Samsung Pass. The CSV carries logins only."}},{"@type":"Question","name":"Does KeePassXC read it?","acceptedAnswer":{"@type":"Answer","text":"KeePassXC imports Bitwarden JSON files (Database, Import, Bitwarden), so the Pro file moves to KeePassXC too."}},{"@type":"Question","name":"Is the password file uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. Decant decrypts and converts the file inside this page and has no connection that could send it."}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Move Samsung Pass to Bitwarden","description":"Bitwarden has no Samsung Pass importer. Open the .spass file with your export password and import it as a Chrome CSV, or as a JSON that keeps cards and notes.","inLanguage":"en","datePublished":"2026-11-05","dateModified":"2026-12-08","mainEntityOfPage":"https://peakappsstudio.com/spass-to-csv/bitwarden/","image":"https://peakappsstudio.com/spass-to-csv/img/og.png","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"Samsung Pass (.spass)","item":"https://peakappsstudio.com/spass-to-csv/"},{"@type":"ListItem","position":3,"name":"Bitwarden","item":"https://peakappsstudio.com/spass-to-csv/bitwarden/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Bitwarden import .spass files?","acceptedAnswer":{"@type":"Answer","text":"No. A Bitwarden Community thread from 2023 asks for exactly that and the answers are a script and manual copying; the import list on Bitwarden’s help page has no Samsung Pass entry (checked November 5, 2026)."}},{"@type":"Question","name":"Which Bitwarden import option do I choose for the free file?","acceptedAnswer":{"@type":"Answer","text":"In the web app, All items, then Import (older versions: Tools, Import data), then the Chrome (csv) format, and the file from Decant’s Google and Chrome button. Bitwarden has a help page for importing from Chrome, Edge and Chromium browsers, and the file Chrome exports has the columns name, url, username, password and note. Decant writes the same five."}},{"@type":"Question","name":"What does the Pro file add?","acceptedAnswer":{"@type":"Answer","text":"The Bitwarden JSON keeps cards as cards, addresses as identities, notes as secure notes, the one-time codes of logins, and the Android package of an app login as an androidapp:// address, all in one folder called Samsung Pass. The CSV carries logins only."}},{"@type":"Question","name":"Does KeePassXC read it?","acceptedAnswer":{"@type":"Answer","text":"KeePassXC imports Bitwarden JSON files (Database, Import, Bitwarden), so the Pro file moves to KeePassXC too."}},{"@type":"Question","name":"Is there a script that converts a .spass file for Bitwarden?","acceptedAnswer":{"@type":"Answer","text":"Yes. A 2025 reply in the Bitwarden Community thread mentions a Python script that decrypts the .spass file if you know the password, and open-source decryptors exist in Go and Python (spass-manager, spasstocsv, spass-decryptor). They need a language runtime installed. Decant reads the same layout in a browser tab and writes the Chrome CSV or the Bitwarden file directly."}},{"@type":"Question","name":"Why did my one-time codes not arrive with the Chrome CSV?","acceptedAnswer":{"@type":"Answer","text":"The Google and Chrome file has five columns (name, url, username, password, note) and none holds a one-time-code secret, so a login that had one in Samsung Pass arrives without it. The Apple Passwords file has an OTPAuth column, and the Pro Bitwarden file keeps the secret in the totp field."}},{"@type":"Question","name":"What happens if I import the file twice?","acceptedAnswer":{"@type":"Answer","text":"You get every item twice. Bitwarden’s help page says that importing does not check for duplicates, and that importing the same file twice or items already in your vault creates duplicate items. Import once, check a few items, then delete the files."}},{"@type":"Question","name":"Is the password file uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. Decant decrypts and converts the file inside this page and has no connection that could send it."}}]}]}
 </script>
 <script src="/assets/pro-source.js" data-campaign="spass-to-csv" defer></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a69d7469238f42fa90186f68b7e41f23"}'></script>
+<style data-extra="worked-example">
+.dc-shot { margin: 18px 0 24px; }
+.dc-shot img { display: block; width: 100%; max-width: 100%; height: auto; border: 1px solid var(--dc-line); border-radius: 12px; background: #fff; }
+.dc-shot figcaption { margin-top: 8px; font-size: 14px; line-height: 1.5; color: var(--dc-muted); max-width: 72ch; }
+.dc-shot-phone img { width: auto; max-width: 100%; }
+.dc-code { margin: 12px 0 20px; padding: 14px 16px; background: var(--dc-night); color: #eaf3ee; border-radius: 10px; font: 13px/1.6 ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; overflow-x: auto; max-width: 100%; white-space: pre; tab-size: 2; }
+.dc-code code, .dc-prose .dc-code code { background: none; padding: 0; font: inherit; color: inherit; border-radius: 0; }
+.dc-code:focus-visible { outline: 3px solid var(--dc-lime); outline-offset: 2px; }
+.dc-updated { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--dc-line); }
+.dc-extra { padding-top: 6px; padding-bottom: 30px; }
+.dc-extra h2 { font-size: clamp(22px, 2.4vw, 30px); margin: 36px 0 12px; line-height: 1.12; }
+.dc-extra p, .dc-extra li { max-width: 72ch; }
+.dc-extra :not(pre) > code { background: var(--dc-frost-2); border-radius: 5px; padding: 1px 5px; font-size: .92em; }
+.dc-prose :not(pre) > code, .dc-extra :not(pre) > code { overflow-wrap: anywhere; }
+@media (min-width: 1100px) { .dc-extra-cols { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); column-gap: clamp(32px, 4vw, 72px); align-items: start; } .dc-extra-cols > div > h2:first-child { margin-top: 24px; } }
+</style>
 </head>
 <body class="decant dc-guide" style="--accent:#0f4d3a">
 <a class="skip" href="#main">Skip to content</a>
@@ -667,7 +683,7 @@ body.is-pro .dc-buy, body.is-pro #pro-note { display: none; }
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/tools/">Tools</a></li><li><a href="/spass-to-csv/">Samsung Pass (.spass)</a></li><li aria-current="page">Bitwarden</li></ol></nav>
 <h1 id="h1">Move Samsung Pass to Bitwarden</h1>
 <p class="dc-lede">Bitwarden lists dozens of import sources and Samsung Pass is not one of them. The way in is a CSV: Decant opens your .spass file in the browser and writes a file Bitwarden reads as a Chrome export. A Bitwarden JSON file that keeps cards, addresses, notes and one-time codes is part of Pro.</p>
-<p class="dc-small dc-checked">Checked November 5, 2026</p>
+<p class="dc-small dc-checked">Checked December 8, 2026</p>
 </div>
 <div class="dc-hero-card"><svg class="dc-art" viewBox="0 0 360 420" role="img" aria-labelledby="art-t"><title id="art-t">A glass decanter pouring rose wine into a glass, with three tags on its neck that read Apple Passwords, Google and Bitwarden, next to the name Decant.</title>
 <defs><clipPath id="dc-body"><path d="M-22-132H22L16-122V-66C16-46 70-30 84 30C92 66 86 92 74 104Q70 110 60 110H-60Q-70 110-74 104C-86 92-92 66-84 30C-70-30-16-46-16-66V-122Z"/></clipPath>
@@ -692,7 +708,7 @@ body.is-pro .dc-buy, body.is-pro #pro-note { display: none; }
 </div>
 </section>
 <article class="wrap dc-prose dc-guide-grid">
-<nav class="dc-toc" aria-label="On this page"><p class="dc-toc-title">On this page</p><ol><li><a href="#no-importer-two-ways-in">No importer, two ways in</a></li><li><a href="#the-free-way-a-chrome-csv">The free way: a Chrome CSV</a></li><li><a href="#the-pro-way-a-bitwarden-json">The Pro way: a Bitwarden JSON</a></li><li><a href="#faq-h">Questions</a></li></ol></nav>
+<nav class="dc-toc" aria-label="On this page"><p class="dc-toc-title">On this page</p><ol><li><a href="#no-importer-two-ways-in">No importer, two ways in</a></li><li><a href="#the-free-way-a-chrome-csv">The free way: a Chrome CSV</a></li><li><a href="#the-pro-way-a-bitwarden-json">The Pro way: a Bitwarden JSON</a></li><li><a href="#example-the-sample-file-for-bitwarden">Example: the sample file</a></li><li><a href="#what-we-ran-and-what-we-did-not">What we ran, and what we did not</a></li><li><a href="#faq-h">Questions</a></li></ol></nav>
 <div class="dc-body">
 <h2 id="no-importer-two-ways-in">No importer, two ways in</h2>
 <p>Bitwarden’s help page for importing data lists the managers it reads, among them LastPass, 1Password, Keeper, Dashlane, Chrome and Edge, Firefox, KeePass and Safari. Samsung Pass is not in the list. In a 2023 thread on the Bitwarden Community a user with a password-protected .spass file from a Galaxy S22 asked how to import it; the reply was that Samsung Pass allows neither exporting to nor importing from other managers, and a later reply added a Python script that decrypts the file.</p>
@@ -701,13 +717,13 @@ body.is-pro .dc-buy, body.is-pro #pro-note { display: none; }
 <h2 id="the-free-way-a-chrome-csv">The free way: a Chrome CSV</h2>
 <ol class="dc-ol">
 <li>Open your .spass file in Decant, type the export password and choose <strong>Google and Chrome file</strong>.</li>
-<li>In the Bitwarden web app choose <strong>Tools &gt; Import data</strong>, pick <strong>Chrome (csv)</strong> as the format and select the file.</li>
+<li>In the Bitwarden web app open <strong>All items</strong> and select <strong>Import</strong> (older versions: <strong>Tools &gt; Import data</strong>), pick <strong>Chrome (csv)</strong> as the format and select the file.</li>
 <li>Delete the CSV and the .spass file when the import has worked, then empty the trash.</li>
 </ol>
 <h2 id="the-pro-way-a-bitwarden-json">The Pro way: a Bitwarden JSON</h2>
 <p>Choose <strong>Bitwarden and KeePassXC file</strong> and import it as <strong>Bitwarden (json)</strong>. The JSON follows Bitwarden’s own export layout, so more survives the move than in a CSV.</p>
 <div class="dc-table-wrap"><table class="dc-table">
-<caption>What each file carries into Bitwarden (checked November 5, 2026)</caption>
+<caption>What each file carries into Bitwarden (checked December 8, 2026)</caption>
 <thead><tr><th scope="col">Samsung Pass record</th><th scope="col">Chrome CSV (free)</th><th scope="col">Bitwarden JSON (Pro)</th></tr></thead>
 <tbody>
 <tr><th scope="row">Website logins</th><td>Name, address, username, password, note</td><td>Login with the address, notes and a one-time code</td></tr>
@@ -718,13 +734,69 @@ body.is-pro .dc-buy, body.is-pro #pro-note { display: none; }
 </tbody></table></div>
 <p class="dc-cta"><a class="dc-btn" href="/spass-to-csv/">Open my .spass file</a><span>Free for the Apple Passwords and Google files.</span></p>
 <p>An import adds items; it does not replace what is already in your vault. Do a first import into a test account or look at the folder <em>Samsung Pass</em> before you delete the file.</p>
+
+<h2 id="example-the-sample-file-for-bitwarden">Example: the sample file, as Bitwarden would receive it</h2>
+<p>We prepared a sample .spass file ourselves for this: 22 invented records (19 logins, one card, one address, one note), every username and password made up, encrypted in your browser with the password <code>decant-sample</code>. <em>Open a sample file</em> on <a href="/spass-to-csv/">the Decant page</a> writes the same file, so you can repeat what follows.</p>
+<figure class="dc-shot"><img src="/spass-to-csv/bitwarden/img/decant-save-buttons.webp" width="1112" height="352" alt="The save area of Decant with the sample open: the free Apple Passwords and Google and Chrome file buttons, and the Pro Bitwarden and KeePassXC file button beside them." loading="lazy" decoding="async"><figcaption>The save area of Decant, headless Microsoft Edge 158.0.4370.61, December 8, 2026. The Google and Chrome file is the free route to Bitwarden; the Bitwarden file is Pro.</figcaption></figure>
+<p>Pressing <strong>Google and Chrome file</strong> saved <code>google-passwords-2026-12-08.csv</code> (19 lines under the header). Its first rows, copied from the saved file:</p>
+<pre class="dc-code" tabindex="0"><code>name,url,username,password,note
+Gmail,https://accounts.google.com,alex.rivera.sample@gmail.com,sample-Harbor-81!,
+Chase,https://secure.chase.com,arivera_sample,sample-Copper-27,Online banking and the card.
+Instagram,https://instagram.com,alex.r.sample,sample-Lens-14,Android app: com.instagram.android
+Pocket Budget (sample app),,alex.rivera.sample@gmail.com,sample-Wallet-52,Android app: com.example.pocketbudget</code></pre>
+<p>The five columns are the ones Bitwarden’s Chrome importer reads. In Bitwarden’s source (the file <code>chrome-csv-importer.ts</code>, read on December 8, 2026) the importer takes <code>name</code> as the item name, <code>url</code> as the website, <code>username</code> and <code>password</code> as they are, and <code>note</code> as the item’s notes; an address that starts with android:// becomes an androidapp:// address. The column names are matched exactly, so the lower-case header Decant writes is the one that works. Bitwarden’s own CSV layout starts <code>folder,favorite,type,name,notes,fields,reprompt,login_uri</code> and so on; Decant writes the Chrome layout instead, which Bitwarden covers with its own help page (Import from Chrome, Edge, and Chromium browsers).</p>
+<p>To see what that mapping does with our file, we ran a copy of the importer’s parse function in Node (with papaparse, the CSV reader Bitwarden uses, and simplified stand-ins for the helper functions it inherits; this is not Bitwarden itself). It turned the saved file into 19 items. Every password came out as typed, including the punctuated one of the Garden forum (<code>sample;semi,"q"|pipe</code>). Instagram got the website https://instagram.com and the note <q>Android app: com.instagram.android</q>. Pocket Budget, the invented app with no website, got no address at all.</p>
+<h3>What the CSV leaves out</h3>
+<p>Chase has a one-time-code secret in the sample. In <a href="/spass-to-csv/apple-passwords/">the Apple Passwords file</a> it travels in the OTPAuth column. The Google and Chrome file has no column for it, and as the rows above show, the secret is not in the file at all. Import that CSV and Chase arrives without its authenticator key. The Pro file keeps it in the <code>totp</code> field, and keeps the Android app of an app login as a second address. This is an excerpt of two items from the Bitwarden file made from the same sample (ids and bookkeeping keys left out; the button needs Pro, so we produced the file by running Decant’s own export code in Node on the sample):</p>
+<pre class="dc-code" tabindex="0"><code>{
+  "type": 1,
+  "name": "Chase",
+  "notes": "Online banking and the card.",
+  "fields": [],
+  "login": {
+    "uris": ["https://secure.chase.com"],
+    "username": "arivera_sample",
+    "password": "sample-Copper-27",
+    "totp": "otpauth://totp/secure.chase.com:arivera_sample?secret=JBSWY3DPEHPK3PXP&amp;issuer=secure.chase.com"
+  }
+}
+{
+  "type": 1,
+  "name": "Instagram",
+  "notes": null,
+  "fields": [
+    { "name": "Android app", "value": "com.instagram.android", "type": 0 }
+  ],
+  "login": {
+    "uris": ["https://instagram.com", "androidapp://com.instagram.android"],
+    "username": "alex.r.sample",
+    "password": "sample-Lens-14",
+    "totp": null
+  }
+}</code></pre>
+<p>The whole file has the top-level keys Bitwarden documents (<code>encrypted</code>, <code>folders</code>, <code>items</code>), one folder called Samsung Pass and 22 items: 19 logins (type 1), 1 card (type 3), 1 identity (type 4) and 1 secure note (type 2), the item types Bitwarden’s help page lists.</p>
+<h3>Import it once</h3>
+<p>Bitwarden’s help page says <q>Importing does not check for duplicates</q>: importing the same file twice, or items already in your vault, creates duplicate items. Import once into a test vault or a fresh folder, look at a few items, then delete the CSV and the .spass file. Bitwarden’s help pages (December 8, 2026) name the web app path as the <strong>All items</strong> view and then <strong>Import</strong>; older versions had it under <em>Tools</em>, <em>Import data</em>, so use whichever your vault shows.</p>
+
+<h2 id="what-we-ran-and-what-we-did-not">What we ran, and what we did not</h2>
+<p>On December 8, 2026 we opened the sample in headless Microsoft Edge 158.0.4370.61 on Windows 11, saved the Google and Chrome file with the button, and read it back: 19 rows of five columns. We compared its header with the columns Bitwarden’s Chrome importer reads in the source, and the Pro file’s structure with the one described on Bitwarden’s help page “Condition a Bitwarden .csv or .json”.</p>
+<ul>
+<li><strong>We have not imported either file into a Bitwarden vault.</strong> The comparison is with Bitwarden’s documentation and importer code, and with a copy of the importer’s parse function run in Node with simplified helpers. That shows the column mapping, not a real import. If Bitwarden rejects a file from Decant, write to the address below.</li>
+<li>The Bitwarden JSON excerpt comes from running the export code in Node, not from the Pro button in the browser.</li>
+<li>KeePassXC reading the same JSON file is taken from its user guide and was not run.</li>
+<li>We have no Samsung phone, so we have not opened a file from a real export. Which password Samsung asks for at export differs between user reports.</li>
+</ul>
+<p class="dc-small dc-updated">Last updated December 8, 2026. Made by Peak Apps Studio (<a href="/about/">about us</a>). To correct something on this page, write to <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
 </div>
 <div class="dc-guide-more">
 <section class="dc-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions</h2>
 <details><summary>Does Bitwarden import .spass files?</summary><p>No. A Bitwarden Community thread from 2023 asks for exactly that and the answers are a script and manual copying; the import list on Bitwarden’s help page has no Samsung Pass entry (checked November 5, 2026).</p></details>
-<details><summary>Which Bitwarden import option do I choose for the free file?</summary><p>Tools, Import data, then the Chrome (csv) format, and the file from Decant’s Google and Chrome button. Bitwarden has a help page for importing from Chrome, Edge and Chromium browsers, and the file Chrome exports has the columns name, url, username, password and note. Decant writes the same five.</p></details>
+<details><summary>Which Bitwarden import option do I choose for the free file?</summary><p>In the web app, All items, then Import (older versions: Tools, Import data), then the Chrome (csv) format, and the file from Decant’s Google and Chrome button. Bitwarden has a help page for importing from Chrome, Edge and Chromium browsers, and the file Chrome exports has the columns name, url, username, password and note. Decant writes the same five.</p></details>
 <details><summary>What does the Pro file add?</summary><p>The Bitwarden JSON keeps cards as cards, addresses as identities, notes as secure notes, the one-time codes of logins, and the Android package of an app login as an androidapp:// address, all in one folder called Samsung Pass. The CSV carries logins only.</p></details>
 <details><summary>Does KeePassXC read it?</summary><p>KeePassXC imports Bitwarden JSON files (Database, Import, Bitwarden), so the Pro file moves to KeePassXC too.</p></details>
+<details><summary>Is there a script that converts a .spass file for Bitwarden?</summary><p>Yes. A 2025 reply in the Bitwarden Community thread mentions a Python script that decrypts the .spass file if you know the password, and open-source decryptors exist in Go and Python (spass-manager, spasstocsv, spass-decryptor). They need a language runtime installed. Decant reads the same layout in a browser tab and writes the Chrome CSV or the Bitwarden file directly.</p></details>
+<details><summary>Why did my one-time codes not arrive with the Chrome CSV?</summary><p>The Google and Chrome file has five columns (name, url, username, password, note) and none holds a one-time-code secret, so a login that had one in Samsung Pass arrives without it. The Apple Passwords file has an OTPAuth column, and the Pro Bitwarden file keeps the secret in the totp field.</p></details>
+<details><summary>What happens if I import the file twice?</summary><p>You get every item twice. Bitwarden’s help page says that importing does not check for duplicates, and that importing the same file twice or items already in your vault creates duplicate items. Import once, check a few items, then delete the files.</p></details>
 <details><summary>Is the password file uploaded?</summary><p>No. Decant decrypts and converts the file inside this page and has no connection that could send it.</p></details>
 </section>
 <section class="dc-sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ul>
@@ -734,7 +806,7 @@ body.is-pro .dc-buy, body.is-pro #pro-note { display: none; }
 <li><a href="https://community.bitwarden.com/t/import-from-samsung-pass-android-phone/56130">Bitwarden Community: Import from Samsung Pass (Android phone), 2023 and 2025</a></li>
 <li><a href="https://keepassxc.org/docs/KeePassXC_UserGuide">KeePassXC User Guide: Importing databases</a></li>
 <li><a href="https://github.com/0xdeb7ef/spass-manager">spass-manager (open source, Go): decryption.go and spass.go</a></li>
-</ul><p class="dc-small">Checked November 5, 2026. Decant is an independent tool made by Peak Apps Studio. It is not affiliated with Samsung, Apple, Google, Bitwarden, 1Password or Proton.</p></section>
+</ul><p class="dc-small">Links checked on December 8, 2026; Bitwarden’s help pages and the Community thread re-read. Decant is an independent tool made by Peak Apps Studio. It is not affiliated with Samsung, Apple, Google, Bitwarden, 1Password or Proton.</p></section>
 <nav class="dc-related" aria-labelledby="rel-h"><h2 id="rel-h">Related</h2><ul>
 <li><a href="/spass-to-csv/">Open a .spass file: Samsung Pass to CSV, Apple Passwords or Bitwarden (Decant)</a></li>
 <li><a href="/spass-to-csv/apple-passwords/">Move Samsung Pass to Apple Passwords</a></li>

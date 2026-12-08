@@ -591,10 +591,25 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 .rk-also { margin: 28px 0 0; font-size: 1.0625rem; line-height: 1.5; }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Move from mSecure to Bitwarden","description":"Bitwarden imports the mSecure CSV, but extra login fields are dropped and each tag becomes a folder. A Rekey Bitwarden file keeps cards, notes and fields.","inLanguage":"en","datePublished":"2026-11-05","dateModified":"2026-11-05","mainEntityOfPage":"https://peakappsstudio.com/msecure-export/bitwarden/","image":"https://peakappsstudio.com/msecure-export/img/og.png","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"mSecure export","item":"https://peakappsstudio.com/msecure-export/"},{"@type":"ListItem","position":3,"name":"Bitwarden","item":"https://peakappsstudio.com/msecure-export/bitwarden/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Bitwarden import mSecure directly?","acceptedAnswer":{"@type":"Answer","text":"Yes. In the Bitwarden web app: Tools > Import, choose mSecure (csv) as the file format, pick the file. Bitwarden’s importer is open source; it reads logins, credit cards and the rest as secure notes."}},{"@type":"Question","name":"What does the built-in importer change?","acceptedAnswer":{"@type":"Answer","text":"In Bitwarden’s code, a login keeps its website, username, password and note; other fields on a login (a second password, a PIN, security questions) are not carried over. Records that are neither logins nor cards become secure notes with their fields pasted into the note text. Each mSecure tag becomes a Bitwarden folder."}},{"@type":"Question","name":"What does the Rekey file do differently?","acceptedAnswer":{"@type":"Answer","text":"It is a Bitwarden JSON export: every extra field stays a named custom field (secrets as hidden fields), cards stay cards with number, expiry, code and name, one-time password secrets go into the TOTP field, and the first tag becomes the folder. It is a Pro feature."}},{"@type":"Question","name":"Can KeePassXC use the same file?","acceptedAnswer":{"@type":"Answer","text":"Yes. KeePassXC imports Bitwarden .json files (Database > Import, then Bitwarden), as its user guide lists."}},{"@type":"Question","name":"Is the JSON file encrypted?","acceptedAnswer":{"@type":"Answer","text":"No, it is plain text, like the mSecure CSV. Import it, check the vault, then delete both files and empty the trash."}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Move from mSecure to Bitwarden","description":"Bitwarden imports the mSecure CSV, but extra login fields are dropped and each tag becomes a folder. A Rekey Bitwarden file keeps cards, notes and fields.","inLanguage":"en","datePublished":"2026-11-05","dateModified":"2026-12-08","mainEntityOfPage":"https://peakappsstudio.com/msecure-export/bitwarden/","image":"https://peakappsstudio.com/msecure-export/img/og.png","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"mSecure export","item":"https://peakappsstudio.com/msecure-export/"},{"@type":"ListItem","position":3,"name":"Bitwarden","item":"https://peakappsstudio.com/msecure-export/bitwarden/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Bitwarden import mSecure directly?","acceptedAnswer":{"@type":"Answer","text":"Yes. In the Bitwarden web app: All items, Import (older versions: Tools, Import), choose mSecure (csv) as the file format, pick the file. Bitwarden’s importer is open source; it reads logins, credit cards and the rest as secure notes."}},{"@type":"Question","name":"What does the built-in importer change?","acceptedAnswer":{"@type":"Answer","text":"In Bitwarden’s code, a login keeps its website, username, password and note; other fields on a login (a second password, a PIN, security questions) are not carried over. Records that are neither logins nor cards become secure notes with their fields pasted into the note text. Each mSecure tag becomes a Bitwarden folder."}},{"@type":"Question","name":"What does the Rekey file do differently?","acceptedAnswer":{"@type":"Answer","text":"It is a Bitwarden JSON export: every extra field stays a named custom field (secrets as hidden fields), cards stay cards with number, expiry, code and name, one-time password secrets go into the TOTP field, and the first tag becomes the folder. It is a Pro feature."}},{"@type":"Question","name":"Does Bitwarden read my mSecure logins if the fields are in a different order?","acceptedAnswer":{"@type":"Answer","text":"Not reliably. In Bitwarden’s importer code, a login’s website, username and password are taken from the fifth, sixth and seventh cells of the row, whatever their labels say. If you added or moved a field in mSecure so that another value sits in one of those places, it lands in the wrong column. Rekey reads each field by its label, so the order does not matter to it."}},{"@type":"Question","name":"Why did my Email Account or Wi-Fi records arrive as notes in Bitwarden?","acceptedAnswer":{"@type":"Answer","text":"Bitwarden’s importer treats only the types Login, Web Logins and Credit Card specially; any other type becomes a secure note named with the type in front, and the remaining cells are pasted into the note text. A password inside such a note is not a login and will not autofill. Rekey reads a record of another type as a login when it has a password and a username or website."}},{"@type":"Question","name":"Does Bitwarden keep my mSecure one-time codes?","acceptedAnswer":{"@type":"Answer","text":"Not from Bitwarden’s own mSecure importer: it reads only the fifth to seventh cells of a login, so a one-time-code field stored in a later cell, as in our sample, is not carried over. The Rekey Bitwarden file puts a one-time-code secret into the totp field and keeps the field too. We have not imported either file into a Bitwarden vault."}},{"@type":"Question","name":"Can KeePassXC use the same file?","acceptedAnswer":{"@type":"Answer","text":"Yes. KeePassXC imports Bitwarden .json files (Database > Import, then Bitwarden), as its user guide lists."}},{"@type":"Question","name":"Is the JSON file encrypted?","acceptedAnswer":{"@type":"Answer","text":"No, it is plain text, like the mSecure CSV. Import it, check the vault, then delete both files and empty the trash."}}]}]}
 </script>
 <script src="/assets/pro-source.js" data-campaign="msecure-export" defer></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a69d7469238f42fa90186f68b7e41f23"}'></script>
+<style data-extra="worked-example">
+.rk-shot { margin: 18px 0 24px; }
+.rk-shot img { display: block; width: 100%; max-width: 100%; height: auto; border: 1px solid var(--rk-line); border-radius: 12px; background: #fff; }
+.rk-shot figcaption { margin-top: 8px; font-size: 14px; line-height: 1.5; color: var(--rk-muted); max-width: 72ch; }
+.rk-codeblock { margin: 12px 0 20px; padding: 14px 16px; background: #231b1c; color: #f3e6d0; border-radius: 10px; font: 13px/1.6 ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; overflow-x: auto; max-width: 100%; white-space: pre; tab-size: 2; }
+.rk-codeblock code, .rk-prose .rk-codeblock code { background: none; padding: 0; font: inherit; color: inherit; border-radius: 0; }
+.rk-codeblock:focus-visible { outline: 3px solid var(--rk-brass); outline-offset: 2px; }
+.rk-updated { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--rk-line); }
+.rk-extra { padding-top: 6px; padding-bottom: 30px; }
+.rk-extra h2 { font-size: clamp(22px, 2.4vw, 30px); margin: 34px 0 12px; }
+.rk-extra p, .rk-extra li { max-width: 72ch; }
+.rk-extra :not(pre) > code { background: var(--rk-desk); border-radius: 5px; padding: 1px 5px; font-size: .92em; }
+.rk-prose :not(pre) > code, .rk-extra :not(pre) > code { overflow-wrap: anywhere; }
+@media (min-width: 1100px) { .rk-extra-cols { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); column-gap: clamp(32px, 4vw, 72px); align-items: start; } .rk-extra-cols > div > h2:first-child { margin-top: 24px; } }
+</style>
 </head>
 <body class="rekey rk-guide" style="--accent:#7c1d2a">
 <a class="skip" href="#main">Skip to content</a>
@@ -622,7 +637,7 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/tools/">Tools</a></li><li><a href="/msecure-export/">mSecure export</a></li><li aria-current="page">Bitwarden</li></ol></nav>
 <h1 id="h1">Move from mSecure to Bitwarden</h1>
 <p class="lede">Bitwarden has its own mSecure importer, so the CSV goes in as it is. What it does with the file is worth knowing before you delete mSecure: a few kinds of data change shape on the way.</p>
-<p class="rk-small rk-checked">Checked November 5, 2026</p>
+<p class="rk-small rk-checked">Checked December 8, 2026</p>
 </div>
 <div class="rk-hero-card"><svg class="rk-ring" viewBox="0 0 420 330" role="img" aria-labelledby="ring-t"><title id="ring-t">A key ring with labelled keys, one key being cut again</title>
 <defs><linearGradient id="rk-brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0cf78"/><stop offset=".55" stop-color="#d9a640"/><stop offset="1" stop-color="#a87a22"/></linearGradient>
@@ -658,11 +673,11 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 </div>
 </section>
 <article class="wrap rk-prose rk-guide-grid">
-<nav class="rk-toc" aria-label="On this page"><p class="rk-toc-title">On this page</p><ol><li><a href="#two-ways-in">Two ways in</a></li><li><a href="#import-the-rekey-file">Import the Rekey file</a></li><li><a href="#bitwarden-s-own-importer-is-fine-when">Bitwarden’s own importer is fine when</a></li><li><a href="#changing-the-passwords">Changing the passwords</a></li><li><a href="#faq-h">Questions</a></li></ol></nav>
+<nav class="rk-toc" aria-label="On this page"><p class="rk-toc-title">On this page</p><ol><li><a href="#two-ways-in">Two ways in</a></li><li><a href="#import-the-rekey-file">Import the Rekey file</a></li><li><a href="#bitwarden-s-own-importer-is-fine-when">Bitwarden’s own importer is fine when</a></li><li><a href="#changing-the-passwords">Changing the passwords</a></li><li><a href="#example-one-sample-vault-two-importers">Example: one sample, two importers</a></li><li><a href="#what-we-ran-and-what-we-did-not">What we ran, and what we did not</a></li><li><a href="#faq-h">Questions</a></li></ol></nav>
 <div class="rk-body">
 <h2 id="two-ways-in">Two ways in</h2>
 <div class="rk-table-wrap"><table class="rk-table">
-<caption>The two paths from mSecure to Bitwarden (checked November 5, 2026)</caption>
+<caption>The two paths from mSecure to Bitwarden (checked December 8, 2026)</caption>
 <thead><tr><th scope="col"></th><th scope="col">Bitwarden’s mSecure (csv) import</th><th scope="col">Rekey’s Bitwarden (json) file</th></tr></thead>
 <tbody>
 <tr><th scope="row">Logins</th><td>Website, username, password, note</td><td>Same, plus every other field by name</td></tr>
@@ -679,7 +694,7 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 <ol class="rk-steps">
 <li><strong>Export from mSecure</strong> on a Mac (<strong>File &gt; Export &gt; CSV</strong>) or Windows (<strong>Settings &gt; Backups</strong>); see <a href="/msecure-export/csv/">export to CSV</a>.</li>
 <li><strong>Open it in Rekey</strong> and choose <strong>Bitwarden and KeePassXC file</strong>. You get <code>bitwarden.json</code>.</li>
-<li><strong>In the Bitwarden web app</strong>, select <strong>Tools &gt; Import</strong>, choose the vault, set the file format to <strong>Bitwarden (json)</strong>, choose the file and import.</li>
+<li><strong>In the Bitwarden web app</strong>, open <strong>All items</strong> and select <strong>Import</strong> (older versions: <strong>Tools &gt; Import</strong>), choose the vault, set the file format to <strong>Bitwarden (json)</strong>, choose the file and import.</li>
 <li><strong>Check a few items</strong> (a card, a login with a PIN), then delete the JSON file and the mSecure CSV and empty the trash.</li>
 </ol>
 <p class="rk-cta"><a class="rk-btn" href="/msecure-export/">Open my mSecure export</a><span>See every record before you import it.</span></p>
@@ -689,12 +704,77 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 
 <h2 id="changing-the-passwords">Changing the passwords</h2>
 <p>mSecure’s November 3, 2026 notice asked users to protect everything stored in the app (Malwarebytes). The imported passwords are the old ones, so they still need changing. Rekey lists the logins with e-mail and money first and shows which ones share a password; see <a href="/msecure-export/breach/">what to change first</a>.</p>
+
+<h2 id="example-one-sample-vault-two-importers">Example: one sample vault, two importers</h2>
+<p>We prepared a sample mSecure export ourselves: 24 invented records written the way mSecure writes its CSV (no header row, each field as <code>label|number|value</code>), every username and password made up. <em>Try a sample vault</em> on <a href="/msecure-export/">the Rekey page</a> writes the same file. Three of its rows, exactly as the file has them (a login with extra fields, an Email Account record and a card):</p>
+<pre class="rk-codeblock" tabindex="0"><code>Chase|410003,Login,Finance,Online banking and the card.,Website|2|https://secure.chase.com,Username|7|arivera_sample,Password|8|sample-Copper-27,Security question|0|First car: sample answer,One-time password|9|JBSWY3DPEHPK3PXP
+Old Yahoo mail|410019,Email Account,Personal,,Username|7|arivera.sample@yahoo.com,Password|8|sample-Kettle-38,IMAP server|0|imap.mail.yahoo.com
+Visa Signature|410020,Credit Card,Finance,Bank: call the number on the back.,Card Number|12|4111 1111 1111 1111,Expiration Date|11|08/2029,Security Code|9|123,Name on Card|0|Alex Rivera,PIN|9|0000,Issuing Bank|0|Chase</code></pre>
+<figure class="rk-shot"><img src="/msecure-export/bitwarden/img/rekey-save-buttons.webp" width="1178" height="321" alt="The save area of Rekey with the sample vault open: the free Apple Passwords and Google and Chrome file buttons, and the Pro Bitwarden and KeePassXC file button with the other Pro buttons." loading="lazy" decoding="async"><figcaption>The save area of Rekey, headless Microsoft Edge 158.0.4370.61, December 8, 2026. The Bitwarden and KeePassXC file is the Pro button; Bitwarden’s own mSecure importer is the free route.</figcaption></figure>
+<h3>What Bitwarden’s importer does with them</h3>
+<p>We did not import anything into Bitwarden. We read the importer’s source, the file <a href="https://github.com/bitwarden/clients/blob/main/libs/importer/src/importers/msecure-csv-importer.ts"><code>msecure-csv-importer.ts</code></a> on Bitwarden’s main branch as of December 8, 2026, and ran a copy of its parse function in Node on the sample, with papaparse (the CSV reader Bitwarden uses) and simplified stand-ins for the helper functions it inherits. That copy is not Bitwarden, but it shows what the parse step produces. Next to it, the same rows in the Rekey file:</p>
+<div class="rk-table-wrap"><table class="rk-table">
+<caption>Four sample records through a copy of Bitwarden’s mSecure parse function, and in the Rekey Bitwarden file</caption>
+<thead><tr><th scope="col">Sample record</th><th scope="col">Copy of Bitwarden’s importer</th><th scope="col">Rekey Bitwarden file</th></tr></thead>
+<tbody>
+<tr><th scope="row">Chase (a login with a security question and a one-time-code secret)</th><td>Login: website https://secure.chase.com, username, password and the note kept. The question and the secret are not carried over.</td><td>Login with the same fields; the question and the secret as custom fields (the secret hidden) and the secret again in the totp field.</td></tr>
+<tr><th scope="row">PayPal (website written <code>paypal.com</code>)</th><td>Website <code>http://paypal.com</code>: the importer adds http:// to an address with no scheme.</td><td>Website <code>https://paypal.com</code>.</td></tr>
+<tr><th scope="row">Old Yahoo mail (type Email Account)</th><td>A secure note named <em>Email Account: Old Yahoo mail</em>. Username and password are pasted into the note as raw text: <code>Username|7|arivera.sample@yahoo.com</code> and <code>Password|8|sample-Kettle-38</code>.</td><td>A login with the username and password; the IMAP server as a custom field.</td></tr>
+<tr><th scope="row">Visa Signature (type Credit Card)</th><td>A card: number, 08/2029, code 123, holder Alex Rivera, brand <em>Chase</em> (the issuing bank cell). The notes hold the tag, the note and <code>PIN: 0000</code>.</td><td>A card with the same fields and the same brand; the PIN as a hidden custom field.</td></tr>
+<tr><th scope="row">The whole sample (24 records)</th><td>18 logins, 1 card, 5 secure notes; 5 folders.</td><td>20 logins, 1 card, 3 secure notes; 5 folders.</td></tr>
+</tbody></table></div>
+<p>The reasons are in the source. A login is read by position: the fourth cell of the row is the note and the fifth, sixth and seventh are website, username and password, whatever their labels say. Cells after the seventh are not read, which is why Chase loses its question and its secret, and a value that sits in one of those places because you moved a field would land in the wrong column; Rekey reads each field by its label. Any type other than Login, Web Logins and Credit Card becomes a secure note with the type in front of the name, which is why the Email Account record, and four other records of the sample, arrive as notes. The third cell becomes a folder unless it is empty or says Unassigned.</p>
+<h3>What the Rekey file has for the same rows</h3>
+<p>This is an excerpt of two items from the Bitwarden file Rekey made from the same sample, with ids and bookkeeping keys left out. The button needs Pro, so we produced the file by running Rekey’s own export code in Node on the sample:</p>
+<pre class="rk-codeblock" tabindex="0"><code>{
+  "type": 1,
+  "name": "Chase",
+  "notes": "Online banking and the card.",
+  "fields": [
+    { "name": "Security question", "value": "First car: sample answer", "type": 0 },
+    { "name": "One-time password", "value": "JBSWY3DPEHPK3PXP", "type": 1 }
+  ],
+  "login": {
+    "uris": ["https://secure.chase.com"],
+    "username": "arivera_sample",
+    "password": "sample-Copper-27",
+    "totp": "otpauth://totp/secure.chase.com:arivera_sample?secret=JBSWY3DPEHPK3PXP&amp;issuer=secure.chase.com"
+  }
+}
+{
+  "type": 1,
+  "name": "Old Yahoo mail",
+  "notes": null,
+  "fields": [
+    { "name": "IMAP server", "value": "imap.mail.yahoo.com", "type": 0 }
+  ],
+  "login": {
+    "uris": [],
+    "username": "arivera.sample@yahoo.com",
+    "password": "sample-Kettle-38",
+    "totp": null
+  }
+}</code></pre>
+<p>The Chase login keeps its security question and its one-time-code secret as custom fields (the secret hidden, type 1) and the secret again in <code>totp</code>. The Email Account record is a login with its IMAP server kept as a custom field. The whole file has the keys Bitwarden documents (<code>encrypted</code>, <code>folders</code>, <code>items</code>), 5 folders from the mSecure tags (Finance, Personal, Shopping, Social, Work) and 24 items: 20 logins (type 1), 1 card (type 3) and 3 secure notes (type 2).</p>
+
+<h2 id="what-we-ran-and-what-we-did-not">What we ran, and what we did not</h2>
+<p>On December 8, 2026 we opened the sample in headless Microsoft Edge 158.0.4370.61 on Windows 11 and counted it (24 records: 20 logins, 1 card, 1 note, 2 other; 5 tags), and made the Bitwarden file with Rekey’s export code in Node. We read Bitwarden’s importer source and its help pages on the same day and ran a copy of the importer’s parse function on the sample.</p>
+<ul>
+<li><strong>We have not imported anything into a Bitwarden vault</strong>, neither the mSecure CSV through Bitwarden’s own importer nor the Rekey file. The importer column of the table above comes from a copy of its parse function run in Node, not from Bitwarden’s app, and the importer’s code can change: we read its main branch on December 8, 2026.</li>
+<li>The sample writes a pipe inside a value as two pipes, as the converter test files it is based on do. We could not check that against a real mSecure export, and a password containing a pipe is the case where it matters: our copy of Bitwarden’s importer keeps both pipes, while Rekey reads them as one.</li>
+<li>We have no real mSecure export, and have not seen one from mSecure 7. The sample follows the layout the importer expects.</li>
+<li>KeePassXC reading the Rekey file is taken from its user guide and was not run.</li>
+</ul>
+<p class="rk-small rk-updated">Last updated December 8, 2026. Made by Peak Apps Studio (<a href="/about/">about us</a>). To correct something on this page, write to <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
 </div>
 <div class="rk-guide-more">
 <section class="rk-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions</h2>
-<details><summary>Does Bitwarden import mSecure directly?</summary><p>Yes. In the Bitwarden web app: Tools &gt; Import, choose mSecure (csv) as the file format, pick the file. Bitwarden’s importer is open source; it reads logins, credit cards and the rest as secure notes.</p></details>
+<details><summary>Does Bitwarden import mSecure directly?</summary><p>Yes. In the Bitwarden web app: All items, Import (older versions: Tools, Import), choose mSecure (csv) as the file format, pick the file. Bitwarden’s importer is open source; it reads logins, credit cards and the rest as secure notes.</p></details>
 <details><summary>What does the built-in importer change?</summary><p>In Bitwarden’s code, a login keeps its website, username, password and note; other fields on a login (a second password, a PIN, security questions) are not carried over. Records that are neither logins nor cards become secure notes with their fields pasted into the note text. Each mSecure tag becomes a Bitwarden folder.</p></details>
 <details><summary>What does the Rekey file do differently?</summary><p>It is a Bitwarden JSON export: every extra field stays a named custom field (secrets as hidden fields), cards stay cards with number, expiry, code and name, one-time password secrets go into the TOTP field, and the first tag becomes the folder. It is a Pro feature.</p></details>
+<details><summary>Does Bitwarden read my mSecure logins if the fields are in a different order?</summary><p>Not reliably. In Bitwarden’s importer code, a login’s website, username and password are taken from the fifth, sixth and seventh cells of the row, whatever their labels say. If you added or moved a field in mSecure so that another value sits in one of those places, it lands in the wrong column. Rekey reads each field by its label, so the order does not matter to it.</p></details>
+<details><summary>Why did my Email Account or Wi-Fi records arrive as notes in Bitwarden?</summary><p>Bitwarden’s importer treats only the types Login, Web Logins and Credit Card specially; any other type becomes a secure note named with the type in front, and the remaining cells are pasted into the note text. A password inside such a note is not a login and will not autofill. Rekey reads a record of another type as a login when it has a password and a username or website.</p></details>
+<details><summary>Does Bitwarden keep my mSecure one-time codes?</summary><p>Not from Bitwarden’s own mSecure importer: it reads only the fifth to seventh cells of a login, so a one-time-code field stored in a later cell, as in our sample, is not carried over. The Rekey Bitwarden file puts a one-time-code secret into the totp field and keeps the field too. We have not imported either file into a Bitwarden vault.</p></details>
 <details><summary>Can KeePassXC use the same file?</summary><p>Yes. KeePassXC imports Bitwarden .json files (Database &gt; Import, then Bitwarden), as its user guide lists.</p></details>
 <details><summary>Is the JSON file encrypted?</summary><p>No, it is plain text, like the mSecure CSV. Import it, check the vault, then delete both files and empty the trash.</p></details>
 </section>
@@ -705,7 +785,7 @@ body.is-pro .rk-buy, body.is-pro #pro-note { display: none; }
 <li><a href="https://keepassxc.org/docs/KeePassXC_UserGuide">KeePassXC User Guide: Importing databases</a></li>
 <li><a href="https://support.msecure.com/en/support/solutions/articles/36000176914-export-to-a-csv-file">mSecure Support: Export to a CSV file</a></li>
 <li><a href="https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/">BleepingComputer, 4 Nov 2026: mSecure password manager hack prompts password reset warnings</a></li>
-</ul><p class="rk-small">Checked November 5, 2026. Rekey is an independent tool made by Peak Apps Studio. It is not affiliated with mSecure or mSeven Software, nor with Apple, Google, 1Password or Bitwarden.</p></section>
+</ul><p class="rk-small">Links checked on December 8, 2026; Bitwarden’s help pages, its importer source and the mSecure export page re-read. Rekey is an independent tool made by Peak Apps Studio. It is not affiliated with mSecure or mSeven Software, nor with Apple, Google, 1Password or Bitwarden.</p></section>
 <nav class="rk-related" aria-labelledby="rel-h"><h2 id="rel-h">Related</h2><ul>
 <li><a href="/msecure-export/">Export mSecure to Apple Passwords, Bitwarden or 1Password (Rekey)</a></li>
 <li><a href="/msecure-export/apple-passwords/">Export mSecure to Apple Passwords</a></li>
