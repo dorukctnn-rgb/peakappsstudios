@@ -32,10 +32,20 @@
   {"@type":"Question","name":"How do I make sure the PDF prints at the right size?","acceptedAnswer":{"@type":"Answer","text":"Print at 100% or \"Actual size\", not \"Fit to page\". The template PDF has a 1 in (or 2 cm) square on it; measure it before you print a batch."}},
   {"@type":"Question","name":"Should I mirror my design for sublimation?","acceptedAnswer":{"@type":"Answer","text":"Usually yes: the transfer paper goes face down on the cup, so text and one-sided designs need to be printed mirrored. Some printer software mirrors for you, so check that you don't mirror twice. Tick Mirror before you download the bent design."}},
   {"@type":"Question","name":"Is the tumbler template generator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Templates in SVG, PDF and 300 dpi PNG and bending a design are free with no watermark and no sign-up. Pro is a one-time $19 purchase that adds printing across several sheets, batch bending to a ZIP and a library of published blank sizes."}},
+  {"@type":"Question","name":"Is this a tumbler design maker?","acceptedAnswer":{"@type":"Answer","text":"No. It works out the curved template for a cup and bends a flat image you bring into that shape. It does not draw artwork. Make the design in any app that saves a PNG or JPG; the line under Bend a design tells you the best size to start from."}},
+  {"@type":"Question","name":"What size should my design be for a tapered cup?","acceptedAnswer":{"@type":"Answer","text":"Use the size the page shows under Bend a design once the measurements are in. For a cup 9 cm across the top, 6.5 cm across the bottom and 10 cm high it read 28.27 × 10.08 cm, which is 3339 × 1190 px at 300 dpi. The bent file is saved at 300 dpi; for that cup it came out 3,256 × 1,422 px."}},
+  {"@type":"Question","name":"Can I make a template for a tapered mug with a handle?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enter the top and bottom diameter and the height, then set Handle gap, measured at the rim (0 means a full wrap). On the 9, 6.5 and 10 cm cup a 2.5 cm gap shortened the top edge from 28.27 to 25.77 cm and the angle from 44.65° to 40.70°."}},
   {"@type":"Question","name":"Are my designs uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The template and the bent design are made by your browser on your device. Your images are not sent to a server."}}
  ]}
 ]}
 </script>
+<style data-extra="worked-example">
+.tt-code { font-family: var(--mono); font-size: 13px; line-height: 1.6; background: var(--card); border: 1px solid var(--line-2); border-radius: 10px; padding: 14px 16px; margin: 16px 0 6px; overflow-x: auto; max-width: 100%; white-space: pre; tab-size: 2; }
+.tt-code code { font: inherit; background: none; padding: 0; }
+.tt-code:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.tt-updated { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--line-2); }
+.prose .table-wrap td, .prose .table-wrap th { color: var(--ink-2); }
+</style>
 <script src="/assets/pro-source.js" data-campaign="tumbler-template" defer></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a69d7469238f42fa90186f68b7e41f23"}'></script>
 <meta name="peak-pay" content="tumbler-studio">
@@ -202,6 +212,59 @@
     <p>When the top and bottom are the same, the template is a plain rectangle π × D wide. A handle gap shortens the top edge by the gap and the bottom edge in proportion, so the ends stay straight seams. The bent design uses the same geometry in reverse: every pixel of the template is traced back to the point of your flat design it came from, so the top of the design follows the top edge and the bottom follows the bottom edge.</p>
   </section>
 
+  <section class="section prose" aria-labelledby="ex-cm">
+    <h2 id="ex-cm">Example: a 9 cm cup, measured, bent and saved</h2>
+    <p>The worked example above uses inches. To see the tool with another unit and with a design in it, we ran a second cup in centimetres. The cup is invented, not a product we measured: 9 cm across the top, 6.5 cm across the bottom and 10 cm between those two lines, straight up. On December 8, 2026 we switched the page to <strong>cm</strong>, typed these three numbers into the boxes, pressed <em>Bend a sample design</em> and saved every file the page offers.</p>
+    <figure class="shot shot-sm">
+      <img src="/tumbler-template/img/cm-cup-bent-design.webp" width="1000" height="1015" loading="lazy" decoding="async" alt="The tool's preview mat showing a curved tumbler template 27.56 cm wide and 12.04 cm tall, filled with a pattern of small green sprigs and a cream label that reads Sample design, with the readout below: top edge 28.27 cm, bottom edge 20.42 cm, side 10.08 cm, outer radius 36.28 cm, inner radius 26.20 cm, angle 44.65 degrees.">
+      <figcaption>The preview mat and readout for the 9, 6.5 and 10 cm cup with the sample design bent into it, from headless Microsoft Edge 158.0.4370.61 at 1280 pixels wide, December 8, 2026. The design is the sample the page draws, not a design of ours that you would print.</figcaption>
+    </figure>
+    <p>We also worked the same cup out in a separate script with the four formulas above: side 10.0778 cm, outer radius 36.2802 cm, inner radius 26.2023 cm, angle 44.653°. They agree with the readout to the two decimals it shows, and the two arc radii written into the SVG are 36.2802 and 26.2023.</p>
+
+    <h3>Three ways to enter the same cup</h3>
+    <div class="table-wrap"><table>
+      <caption class="sr-only">The same cup entered as diameters, as circumferences and with the side length</caption>
+      <thead><tr><th>Typed in</th><th class="num">Side</th><th class="num">Outer radius</th><th class="num">Inner radius</th><th class="num">Angle</th></tr></thead>
+      <tbody>
+        <tr><td>Diameters 9 and 6.5, height 10 straight up</td><td class="num">10.08 cm</td><td class="num">36.28 cm</td><td class="num">26.20 cm</td><td class="num">44.65°</td></tr>
+        <tr><td>Circumferences 28.27 and 20.42, height 10 straight up</td><td class="num">10.08 cm</td><td class="num">36.29 cm</td><td class="num">26.21 cm</td><td class="num">44.63°</td></tr>
+        <tr><td>Diameters 9 and 6.5, 10.08 along the side</td><td class="num">10.08 cm</td><td class="num">36.29 cm</td><td class="num">26.21 cm</td><td class="num">44.64°</td></tr>
+      </tbody>
+    </table></div>
+    <p>The tiny differences come from rounding what we typed: a tape gives you 28.27, not 28.2743. If you cut by machine, enter diameters whenever you know them. A straight cup is the plain case: 8 cm top and bottom and 10 cm high gave a rectangle 25.13 cm wide, which is π × 8, and the readout says <em>Rectangle, straight sides</em>.</p>
+
+    <h3>What came out</h3>
+    <ul>
+      <li><strong>SVG</strong>, 764 bytes, saved as <code>tumbler-template-9x6_5x10cm.svg</code>. The size is in the file: 27.5642 × 12.0421 cm, with one path named <code>cut-line</code>.</li>
+      <li><strong>PDF</strong>, one page of 30.1 × 17.8 cm with the cut line, the measurements and, in the footer, a square that is 2.000 cm on a side so you can check your printer.</li>
+      <li><strong>PNG</strong>, 3,256 × 1,422 px, with the resolution stored as 300 dpi (11,811 pixels per metre). 3,256 px at 300 dpi is 27.56 cm, so it opens at true size.</li>
+      <li><strong>Bent design</strong> as PNG (3,256 × 1,422 px, 300 dpi, 1.3 MB) and as PDF (886 KB).</li>
+    </ul>
+<pre class="tt-code" tabindex="0"><code>&lt;svg xmlns="http://www.w3.org/2000/svg" width="27.5642cm" height="12.0421cm" viewBox="0 0 27.5642 12.0421"&gt;
+&lt;path id="cut-line" d="M0 2.7197L0 2.7197A36.2802 36.2802 0 0 1 27.5642 2.7197L23.7359 12.0421L23.7359 12.0421A26.2023 26.2023 0 0 0 3.8284 12.0421Z" fill="none" stroke="#000" stroke-width="0.025"/&gt;</code></pre>
+    <p class="small muted">The opening tag and the cut line of the saved SVG, copied from the file.</p>
+    <p><strong>Mirror.</strong> With <em>Mirror the bent design</em> ticked, the saved PNG is the plain one flipped left to right: compared pixel by pixel, the mirrored file and the flipped plain file differ by 0.8 out of 255 per colour channel on average over the opaque pixels, against 8.8 for the unflipped pair. <strong>Handle gap.</strong> A 2.5 cm gap on this cup took the top edge from 28.27 to 25.77 cm, the bottom edge from 20.42 to 18.61 cm and the angle from 44.65° to 40.70°; the radii stayed the same and the SVG became 25.2357 × 11.7136 cm.</p>
+  </section>
+
+  <section class="section prose" aria-labelledby="not-maker">
+    <h2 id="not-maker">What this tool draws, and what it does not</h2>
+    <p>It does not draw artwork. It works out the curved template for a cup and bends a flat image you bring into that shape; the pattern and the label in the picture above are the sample image the page ships with. Make your design in any app that saves a PNG or JPG, and start from the size the page gives under <em>Bend a design</em>. For the 9, 6.5 and 10 cm cup the line reads <em>Best flat design size for this cup: 28.27 × 10.08 cm (3339 × 1190 px at 300 dpi)</em>.</p>
+    <p>The shape of your image matters. Our sample is 2400 × 1800 px (4:3), while this cup wants a band about 2.8 times wider than it is tall. The page said so: <em>Your image is 52% taller than that shape. Stretch distorts slightly; Fit keeps it whole; Fill trims the edges.</em> The suggested size is there so you can start from the right shape. The <a href="/tumbler-template/how-to-measure/">measuring guide</a> covers where the tape goes, and the <a href="/tumbler-template/conical-warp/">conical warp page</a> is the same bending without the template. For a ready size, see the <a href="/tumbler-template/sizes/">size chart</a>.</p>
+  </section>
+
+  <section class="section prose" aria-labelledby="ran-h">
+    <h2 id="ran-h">What we ran on this page, and what we did not</h2>
+    <p>On December 8, 2026 we ran this page from a local copy in headless Microsoft Edge 158.0.4370.61 on Windows 11. We typed the 9 / 6.5 / 10 cm cup, entered it three ways, tried the straight cup, bent the sample design with and without Mirror, set a handle gap, and saved the SVG, the PDF, the PNG and the bent design as PNG and PDF. Apart from the page's own files, the only requests the page made were the usual Cloudflare visit counter; the design never left the browser.</p>
+    <p>What we have not done:</p>
+    <ul>
+      <li>We did not print anything. The 2 cm square in the PDF is exactly 56.693 pt in the file, but we did not measure it on paper, and we have no sublimation printer, heat press or cup to try the wrap on.</li>
+      <li>We did not open the SVG in a cutting machine or laser program. We read the file itself: the size is in centimetres and the path is a plain arc outline.</li>
+      <li>We did not run Pro (printing across sheets, batch bending, blank sizes) in this check, and we did not use Safari, Firefox, a Mac or a phone browser for the files above. The page at 390 px wide showed no sideways scroll.</li>
+    </ul>
+    <p>One quirk we saw: the page remembers the unit you used last. If it was cm, the <em>Open this example</em> link above, which has no unit in it, opens the 3.5 / 2.75 / 4 numbers in centimetres. Press <strong>in</strong> to get the inch example.</p>
+    <p class="small muted tt-updated">Last updated December 8, 2026. Made by Peak Apps Studio (<a href="/about/">about us</a>). To correct something on this page, write to <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
+  </section>
+
   <section class="section" aria-labelledby="guides">
     <h2 id="guides">Guides</h2>
     <nav class="related" aria-labelledby="guides">
@@ -283,6 +346,9 @@
       <details><summary>How do I make sure the PDF prints at the right size?</summary><div class="answer"><p>Print at 100% or “Actual size”, not “Fit to page”. The template PDF has a 1 in (or 2 cm) square on it; measure it before you print a batch.</p></div></details>
       <details><summary>Should I mirror my design for sublimation?</summary><div class="answer"><p>Usually yes: the transfer paper goes face down on the cup, so text and one-sided designs need to be printed mirrored. Some printer software mirrors for you, so check that you don’t mirror twice. Tick Mirror before you download the bent design.</p></div></details>
       <details><summary>Is the tumbler template generator free?</summary><div class="answer"><p>Yes. Templates in SVG, PDF and 300 dpi PNG and bending a design are free with no watermark and no sign-up. Pro is a one-time $19 purchase that adds printing across several sheets, batch bending to a ZIP and a library of published blank sizes.</p></div></details>
+      <details><summary>Is this a tumbler design maker?</summary><div class="answer"><p>No. It works out the curved template for a cup and bends a flat image you bring into that shape. It does not draw artwork. Make the design in any app that saves a PNG or JPG; the line under <em>Bend a design</em> tells you the best size to start from.</p></div></details>
+      <details><summary>What size should my design be for a tapered cup?</summary><div class="answer"><p>Use the size the page shows under <em>Bend a design</em> once the measurements are in. For a cup 9 cm across the top, 6.5 cm across the bottom and 10 cm high it read 28.27 × 10.08 cm, which is 3339 × 1190 px at 300 dpi. The bent file is saved at 300 dpi; for that cup it came out 3,256 × 1,422 px.</p></div></details>
+      <details><summary>Can I make a template for a tapered mug with a handle?</summary><div class="answer"><p>Yes. Enter the top and bottom diameter and the height, then set <em>Handle gap</em>, measured at the rim (0 means a full wrap). On the 9, 6.5 and 10 cm cup a 2.5 cm gap shortened the top edge from 28.27 to 25.77 cm and the angle from 44.65° to 40.70°.</p></div></details>
       <details><summary>Are my designs uploaded anywhere?</summary><div class="answer"><p>No. The template and the bent design are made by your browser on your device. Your images are not sent to a server.</p></div></details>
     </div>
   </section>
