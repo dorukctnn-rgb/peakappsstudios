@@ -371,12 +371,25 @@ body.co-page {
   {"@type":"Question","name":"¿Hay que dar de alta las gallinas en España?","acceptedAnswer":{"@type":"Answer","text":"Sí, aunque sean pocas. El Real Decreto 637/2021 llama explotación de autoconsumo a la que tiene hasta 0,15 UGM, unas 30 gallinas ponedoras, y no vende huevos ni carne: se comunica a tu comunidad autónoma para inscribirla en el Registro General de Explotaciones Ganaderas (REGA), y el titular necesita un veterinario de referencia. Con más gallinas pasa a ser una explotación reducida, que pide autorización previa (el texto en el BOE). Tu ayuntamiento, tu comunidad de vecinos o tu contrato de alquiler pueden además limitar cuántas gallinas tienes, prohibir el gallo o fijar distancias."}},
   {"@type":"Question","name":"¿Dónde compro la madera y la malla?","acceptedAnswer":{"@type":"Answer","text":"La herramienta parte de lo que venden las tiendas españolas: listones de abeto de 45 x 45, 45 x 70 y 45 x 90 mm en 2,4 m de largo (Bricoking), vigas de pino tratado en autoclave de 3 m (Obramat), tableros OSB 3 de 250 x 125 cm, malla electrosoldada galvanizada en rollos de 1 x 5 m y placas onduladas de 200 x 105 cm. No trae ningún precio: escribe los de tu tienda en la lista de la compra. Si compras la madera en pies y pulgadas, como en Estados Unidos, cambia las unidades y la herramienta pasará a las medidas estadounidenses. Cuatro planos con sus materiales"}},
   {"@type":"Question","name":"¿Se envían mis datos a algún servidor?","acceptedAnswer":{"@type":"Answer","text":"No. El diseño, las comprobaciones y el modelo 3D se calculan en tu navegador. El enlace para compartir guarda el diseño detrás del signo #, que los navegadores no mandan a los servidores. Si compras Pro, solo la clave de licencia viaja a Gumroad para que la comprueben."}},
-  {"@type":"Question","name":"¿Aguanta el gallinero la nieve y el viento?","acceptedAnswer":{"@type":"Answer","text":"La herramienta no calcula la estructura para nieve ni para viento. Si en tu zona nieva mucho o sopla fuerte, consulta a un carpintero, ancla el gallinero al suelo y quita la nieve del tejado."}}
+  {"@type":"Question","name":"¿Aguanta el gallinero la nieve y el viento?","acceptedAnswer":{"@type":"Answer","text":"La herramienta no calcula la estructura para nieve ni para viento. Si en tu zona nieva mucho o sopla fuerte, consulta a un carpintero, ancla el gallinero al suelo y quita la nieve del tejado."}},
+  {"@type":"Question","name":"¿Qué aplicación sirve para diseñar un gallinero?","acceptedAnswer":{"@type":"Answer","text":"No hace falta instalar nada: esta herramienta funciona en el navegador, en el ordenador o en el móvil. Indicas cuántas gallinas tienes, su tamaño, tu clima, los depredadores y el sitio que hay, y dibuja el gallinero en 3D, lo comprueba contra las guías de extensión agraria y lista todo lo que hay que comprar. Es gratis y no pide cuenta. El plan Pro, de 19 dólares una sola vez, añade el despiece por listón, un plano paso a paso en PDF, complementos, diseños guardados y archivos 3D."}},
+  {"@type":"Question","name":"¿Para cuántas gallinas sirve, y vale para gallinas enanas?","acceptedAnswer":{"@type":"Answer","text":"Admite de 1 a 40 gallinas, de tamaño normal o enanas. Para las enanas la herramienta usa superficies menores que para las normales, según las mismas guías. El ejemplo de arriba es para ocho gallinas de tamaño normal; mira también el gallinero para 6 gallinas."}}
  ]}
 ]}
 </script>
 <script src="/assets/pro-source.js" data-campaign="coop-designer" defer></script>
 <meta name="peak-pay" content="coop-designer">
+<style>
+.seo-ex h3{margin:28px 0 8px;font-size:1.1rem}
+.seo-ex>p,.seo-ex li{max-width:80ch}
+.seo-ex ol,.seo-ex ul{margin:10px 0 0;padding-left:22px;display:grid;gap:8px}
+.seo-ex ol{list-style:decimal}
+.seo-ex ul{list-style:disc}
+.seo-ex table{margin:10px 0 8px}
+.seo-ex .seo-note,.seo-ex .seo-updated{color:var(--ink-2);font-size:14.5px;max-width:80ch}
+.seo-ex .seo-note{margin:10px 0 0}
+.seo-ex .seo-updated{margin:22px 0 0}
+</style>
 </head>
 <body class="co-page" style="--accent:#56701a">
 <a class="skip" href="#main">Ir al contenido</a>
@@ -600,6 +613,66 @@ body.co-page {
   </section>
 
   <!-- @guides:start -->
+  <section class="co-sec seo-ex" id="ejemplo" aria-labelledby="ejemplo-h">
+    <div class="co-sec-head"><h2 id="ejemplo-h">Ejemplo: ocho gallinas, un terreno de 9 por 5 m y un verano caluroso</h2><p>Hecho con esta página el 8 de diciembre de 2026</p></div>
+    <p>Este diseño lo hicimos nosotros con la herramienta de arriba, para que veas cómo queda uno terminado. Las gallinas y el terreno son un ejemplo nuestro, no de un cliente. Indicamos ocho gallinas de tamaño normal, veranos calurosos, muchos depredadores que escarban (zorros, garduñas, rapaces, perros), un gallinero caseta con corral y un terreno de 9 por 5 m. Lo demás lo dejamos como viene: listón de abeto de 45 x 90 mm en largos de 2,4 m, malla electrosoldada galvanizada de 12,7 mm en rollos de 1 m por 5 m, malla enterrada en L y tejado de placas onduladas opacas.</p>
+    <figure class="co-figure">
+      <img src="/es/gallinero/img/ejemplo-caseta-8-gallinas.webp" width="1184" height="792" alt="La herramienta de gallineros mostrando en 3D una caseta para ocho gallinas con su corral de malla, y el recuento de 13 comprobaciones que cumplen" loading="lazy" decoding="async">
+      <figcaption>La vista 3D de la herramienta con este ejemplo, en una captura de nuestra prueba. Su recuento: 13 cumplen, 0 por revisar, 0 no cumplen. <a href="/es/gallinero/#prefill=eyJ2IjoxLCJ0eXBlIjoid2Fsa2luIiwidW5pdHMiOiJtZXRyaWMiLCJuYW1lIjoiRWplbXBsbzogY2FzZXRhIHBhcmEgOCBnYWxsaW5hcyIsImNsaW1hdGUiOiJob3QiLCJwcmVkYXRvcnMiOiJoaWdoIiwieWFyZCI6eyJ3Ijo5MDAwLCJkIjo1MDAwfSwid2luZG93Ijp0cnVlfQ">Abre este diseño en la herramienta</a>.</figcaption>
+    </figure>
+    <p>Con el cálculo automático activado, la caseta salió de 1,7 m por 1,8 m y el corral de 4,2 m de largo. Cada gallina tiene 0,38 m² de suelo en la caseta y 0,94 m² de corral, y toda la planta, 5,9 m por 1,8 m, cabe en el terreno. Las guías de extensión agraria con las que compara piden de 0,28 a 0,37 m² dentro y 0,93 m² fuera por ponedora, así que las dos cifras quedan en el extremo cómodo. Para otros tamaños de grupo mira <a href="/es/gallinero/gallinero-para-10-gallinas/">el gallinero para 10 gallinas</a> y <a href="/es/gallinero/gallinero-para-20-gallinas/">el de 20</a>.</p>
+    <h3>Lo que dijeron las comprobaciones</h3>
+    <table class="co-table" aria-label="Ocho de las 18 filas que dio la herramienta para este diseño. Las otras 10 tratan del tamaño y la altura del ponedero, la altura y las barras del aseladero, la ventilación, el clima, la pendiente del tejado, la nieve y el viento, la madera y las normas locales.">
+      <caption>Ocho de las 18 filas que dio la herramienta para este diseño. Las otras 10 tratan del tamaño y la altura del ponedero, la altura y las barras del aseladero, la ventilación, el clima, la pendiente del tejado, la nieve y el viento, la madera y las normas locales.</caption>
+      <thead><tr><th scope="col">Resultado</th><th scope="col">Comprobación</th><th scope="col">Tu diseño</th><th scope="col">Referencia</th></tr></thead>
+      <tbody>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Cumple</span></td><td><b>Suelo del gallinero por gallina</b></td><td data-h="Tu diseño">0,38 m² cada una (3,06 m² para 8)</td><td data-h="Referencia">0,14 a 0,37 m² por gallina; 0,28 m² o más cumple</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Cumple</span></td><td><b>Corral por gallina</b></td><td data-h="Tu diseño">0,94 m² cada una (7,56 m²)</td><td data-h="Referencia">0,37 a 0,93 m² por gallina; 0,93 m² o más cumple</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Cumple</span></td><td><b>Cabe en tu terreno</b></td><td data-h="Tu diseño">5,9 m por 1,8 m</td><td data-h="Referencia">Tu espacio: 9 m por 5 m</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Cumple</span></td><td><b>Ponederos</b></td><td data-h="Tu diseño">2 para 8 gallinas</td><td data-h="Referencia">2 a 3 para 8: uno por cada 3 a 5 gallinas</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Cumple</span></td><td><b>Longitud de aseladero</b></td><td data-h="Tu diseño">2,13 m en 2 barras: 266 mm por gallina</td><td data-h="Referencia">127 mm a 254 mm por gallina; 203 mm o más cumple</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Cumple</span></td><td><b>Paredes del corral</b></td><td data-h="Tu diseño">Malla electrosoldada galvanizada de 12,7 x 12,7 mm, alambre de 0,8 mm</td><td data-h="Referencia">Malla electrosoldada, luz de 6 a 13 mm</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Cumple</span></td><td><b>Malla enterrada contra los que escarban</b></td><td data-h="Tu diseño">300 mm hacia abajo, 700 mm hacia fuera</td><td data-h="Referencia">30 cm de profundidad, con el pie doblado; o 30 cm hacia abajo y 30 cm hacia fuera</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Cumple</span></td><td><b>Techo del corral</b></td><td data-h="Tu diseño">Malla electrosoldada</td><td data-h="Referencia">Cubierto</td></tr>
+      </tbody>
+    </table>
+    <h3>Un cambio cada vez, y mira las banderas</h3>
+    <p>Después cambiamos una sola cosa cada vez, en la misma página, y leímos otra vez las comprobaciones. La herramienta no te lo impide: marca el cambio, enseña la cifra y la fuente, y la decisión es tuya.</p>
+    <table class="co-table" aria-label="El mismo gallinero con un cambio cada vez. La cuenta es cuántas comprobaciones cumplen, piden revisión o no cumplen.">
+      <caption>El mismo gallinero con un cambio cada vez. La cuenta es cuántas comprobaciones cumplen, piden revisión o no cumplen.</caption>
+      <thead><tr><th scope="col">Cambio</th><th scope="col">Cuenta</th><th scope="col">Qué cambió</th></tr></thead>
+      <tbody>
+        <tr><td><b>Malla hexagonal de triple torsión de 19 mm en lugar de malla electrosoldada</b></td><td data-h="Cuenta">12 cumplen, 0 por revisar, 1 no cumple</td><td data-h="Qué cambió"><span class="co-st st-fail"><span><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="2.5" width="11" height="11" fill="currentColor"/></svg>No cumple</span></span> <b>Paredes del corral</b>: Malla de triple torsión galvanizada, hexagonal de 19 mm, alambre de 0,7 mm (referencia: Malla electrosoldada, luz de 6 a 13 mm)</td></tr>
+        <tr><td><b>Sin malla enterrada contra los que escarban</b></td><td data-h="Cuenta">12 cumplen, 0 por revisar, 1 no cumple</td><td data-h="Qué cambió"><span class="co-st st-fail"><span><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="2.5" width="11" height="11" fill="currentColor"/></svg>No cumple</span></span> <b>Malla enterrada contra los que escarban</b>: Ninguna (referencia: 30 cm de profundidad, con el pie doblado; o 30 cm hacia abajo y 30 cm hacia fuera)</td></tr>
+        <tr><td><b>Doce gallinas en el mismo gallinero y corral (cálculo automático desactivado)</b></td><td data-h="Cuenta">10 cumplen, 3 por revisar, 0 no cumplen</td><td data-h="Qué cambió"><span class="co-st st-check"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 15 14H1z" fill="currentColor"/></svg>Revisar</span></span> <b>Suelo del gallinero por gallina</b>: 0,26 m² cada una (3,06 m² para 12) (referencia: 0,14 a 0,37 m² por gallina; 0,28 m² o más cumple)<br><span class="co-st st-check"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 15 14H1z" fill="currentColor"/></svg>Revisar</span></span> <b>Corral por gallina</b>: 0,63 m² cada una (7,56 m²) (referencia: 0,37 a 0,93 m² por gallina; 0,93 m² o más cumple)<br><span class="co-st st-check"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 15 14H1z" fill="currentColor"/></svg>Revisar</span></span> <b>Ponederos</b>: 2 para 12 gallinas (referencia: 3 a 4 para 12: uno por cada 3 a 5 gallinas)</td></tr>
+      </tbody>
+    </table>
+    <h3>Qué comprar</h3>
+    <p>La lista completa de este diseño tiene 15 líneas. Aquí van la madera, los tableros, la malla y el tejado; las otras 9 son tornillos, grapas, bisagras, pestillos y la trampilla. Las columnas de precio quedan vacías hasta que pongas los precios de tu tienda, así que el total marca cero hasta entonces. Si quieres un plano para imprimir, mira <a href="/es/gallinero/planos-de-gallineros-pdf/">los planos de gallineros en PDF</a>.</p>
+    <table class="co-table" aria-label="Madera, tableros, malla y tejado del ejemplo">
+      <caption>Madera, tableros, malla y tejado del ejemplo</caption>
+      <thead><tr><th scope="col">Artículo</th><th scope="col" class="num">Cantidad</th></tr></thead>
+      <tbody>
+        <tr><td><b>Listón de abeto de 45 x 90 mm x 2,4 m</b></td><td data-h="Cantidad" class="num">85 listones</td></tr>
+        <tr><td><b>Listón de abeto de 45 x 45 mm x 2,4 m, para los aseladeros</b></td><td data-h="Cantidad" class="num">1 listón</td></tr>
+        <tr><td><b>Tablero OSB 3 WBP de 2500 x 1250 mm, 10 mm</b></td><td data-h="Cantidad" class="num">9 tableros</td></tr>
+        <tr><td><b>Tablero contrachapado WBP de pino de 2440 x 1220 mm, 18 mm</b></td><td data-h="Cantidad" class="num">2 tableros</td></tr>
+        <tr><td><b>Malla electrosoldada galvanizada de 12,7 x 12,7 mm, alambre de 0,8 mm, rollo de 1000 mm x 5 m</b></td><td data-h="Cantidad" class="num">10 rollos</td></tr>
+        <tr><td><b>Placas onduladas opacas, 1050 mm x 2 m</b></td><td data-h="Cantidad" class="num">3 placas</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="co-sec seo-ex" id="pasos" aria-labelledby="pasos-h">
+    <div class="co-sec-head"><h2 id="pasos-h">De las gallinas a la lista de la compra, en el orden que seguimos</h2></div>
+    <ol>
+      <li>Elige arriba lo que vas a construir: un gallinero elevado, una caseta, un gallinero en A o uno móvil. El ejemplo es la caseta.</li>
+      <li>Indica cuántas gallinas tienes, si son de tamaño normal o enanas, tu clima y cuántos depredadores hay. Los depredadores deciden lo estrictas que son las comprobaciones de la malla y de la malla enterrada.</li>
+      <li>Indica el sitio que tienes, de largo y de ancho. Con "Calcular el gallinero y el corral para mis gallinas y este terreno" marcado, la herramienta calcula todas las medidas; si escribes una medida a mano, se desactiva, y las comprobaciones de espacio juzgan tus números.</li>
+      <li>Lee las comprobaciones. Cada fila da un estado, tu cifra, el intervalo que dan las guías y la fuente. Cambia lo que salga como "No cumple" antes de comprar madera.</li>
+      <li>Escribe tus precios en la lista de la compra para ver un total, copia el enlace para compartir (guarda el diseño detrás del signo # y no se envía a ningún servidor) e imprime la lista.</li>
+    </ol>
+  </section>
+
   <section class="co-sec" id="guides" aria-labelledby="guides-h">
     <h2 id="guides-h">Antes de construir</h2>
     <ul class="co-guides">
@@ -622,7 +695,22 @@ body.co-page {
       <details><summary>¿Dónde compro la madera y la malla?</summary><div class="answer"><p>La herramienta parte de lo que venden las tiendas españolas: listones de abeto de 45 x 45, 45 x 70 y 45 x 90 mm en 2,4 m de largo (Bricoking), vigas de pino tratado en autoclave de 3 m (Obramat), tableros OSB 3 de 250 x 125 cm, malla electrosoldada galvanizada en rollos de 1 x 5 m y placas onduladas de 200 x 105 cm. No trae ningún precio: escribe los de tu tienda en la lista de la compra. Si compras la madera en pies y pulgadas, como en Estados Unidos, cambia las unidades y la herramienta pasará a las medidas estadounidenses. <a href="/es/gallinero/planos-de-gallineros-pdf/">Cuatro planos con sus materiales</a></p></div></details>
       <details><summary>¿Se envían mis datos a algún servidor?</summary><div class="answer"><p>No. El diseño, las comprobaciones y el modelo 3D se calculan en tu navegador. El enlace para compartir guarda el diseño detrás del signo #, que los navegadores no mandan a los servidores. Si compras Pro, solo la clave de licencia viaja a Gumroad para que la comprueben.</p></div></details>
       <details><summary>¿Aguanta el gallinero la nieve y el viento?</summary><div class="answer"><p>La herramienta no calcula la estructura para nieve ni para viento. Si en tu zona nieva mucho o sopla fuerte, consulta a un carpintero, ancla el gallinero al suelo y quita la nieve del tejado.</p></div></details>
+      <details class="seo-added"><summary>¿Qué aplicación sirve para diseñar un gallinero?</summary><div class="answer"><p>No hace falta instalar nada: esta herramienta funciona en el navegador, en el ordenador o en el móvil. Indicas cuántas gallinas tienes, su tamaño, tu clima, los depredadores y el sitio que hay, y dibuja el gallinero en 3D, lo comprueba contra las guías de extensión agraria y lista todo lo que hay que comprar. Es gratis y no pide cuenta. El plan Pro, de 19 dólares una sola vez, añade el despiece por listón, un plano paso a paso en PDF, complementos, diseños guardados y archivos 3D.</p></div></details>
+      <details class="seo-added"><summary>¿Para cuántas gallinas sirve, y vale para gallinas enanas?</summary><div class="answer"><p>Admite de 1 a 40 gallinas, de tamaño normal o enanas. Para las enanas la herramienta usa superficies menores que para las normales, según las mismas guías. El ejemplo de arriba es para ocho gallinas de tamaño normal; mira también <a href="/es/gallinero/gallinero-para-6-gallinas/">el gallinero para 6 gallinas</a>.</p></div></details>
     </div>
+  </section>
+
+  <section class="co-sec seo-ex" id="probado" aria-labelledby="probado-h">
+    <div class="co-sec-head"><h2 id="probado-h">Qué probamos y qué no</h2></div>
+    <p>El 8 de diciembre de 2026 abrimos una copia local de los archivos de esta página en Microsoft Edge 158.0.4370.61 (automatizado, sin ventana, Windows 11) y cargamos el ejemplo de arriba desde su enlace para compartir. Las comprobaciones y la lista de la compra de esta página son lo que imprimió la propia herramienta para ese diseño, copiado tal cual. Los tres cambios se hicieron con el propio código de la página, uno a uno, sin teclear campo por campo, así que el teclado en los campos del formulario no se probó en esta ejecución. El 3D lo dibujó un renderizador por software, así que la captura demuestra que la escena se construye y cómo se ve, no a qué velocidad va con una tarjeta gráfica.</p>
+    <ul>
+      <li>No probado: un gallinero construido con esta lista. Las cantidades son el cálculo de la herramienta a partir de su modelo; no hemos construido este gallinero ni comprado estas piezas.</li>
+      <li>No probado: precios. La página no lleva ninguno, así que el total queda en cero hasta que pongas los tuyos.</li>
+      <li>No probado: Safari, Firefox ni un móvil de verdad con este ejemplo. La maqueta se comprobó a 1440 y 390 px de ancho, solo en el mismo navegador.</li>
+      <li>Fuera de la herramienta: la carga de nieve y de viento sobre la estructura, y las normas de tu ayuntamiento y de tu comunidad autónoma sobre gallinas. Avisa de ambas como cosas que comprobar en tu zona.</li>
+      <li>Las guías de extensión agraria en que se apoyan las comprobaciones, casi todas de universidades de Estados Unidos, se leyeron el 12 y el 13 de octubre de 2026. No las releímos para esta actualización; mira la lista de fuentes con fecha más abajo si te importa una cifra.</li>
+    </ul>
+    <p class="seo-updated">Última actualización: 8 de diciembre de 2026. Hecho por <a href="/about/">Peak Apps Studio</a>. Si ves un error, escribe a <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
   </section>
 
   <section class="co-sec co-sources" id="sources" aria-labelledby="sources-h">
@@ -683,7 +771,7 @@ body.co-page {
     <div>
       <p style="margin:0 0 8px;color:var(--ink);font-weight:600">Peak Apps Tools</p>
       <p style="margin:0;max-width:44ch">Herramientas pequeñas y cuidadas, cada una para una tarea concreta. Tus diseños se calculan en tu navegador y nunca se envían.</p>
-      <p style="margin:12px 0 0">Hecho por <a href="https://peakappsstudio.com/">Peak Apps Studio</a>.<br>Escríbenos a <a href="mailto:peakappsstudios@gmail.com">peakappsstudios@gmail.com</a></p>
+      <p style="margin:12px 0 0">Hecho por <a href="https://peakappsstudio.com/">Peak Apps Studio</a>.<br>Escríbenos a <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a></p>
     </div>
     <div>
       <h2>Gallinero en 3D</h2>

@@ -371,12 +371,25 @@ body.co-page {
   {"@type":"Question","name":"Faut-il déclarer ses poules à la mairie ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Une basse-cour se déclare à la mairie de la commune, selon l’arrêté du 24 février 2006, avec le formulaire Cerfa 15472 ou en ligne (la démarche sur Service Public). Quand le risque d’influenza aviaire est élevé, le ministère de l’Agriculture demande aussi de confiner les volailles ou de couvrir la basse-cour d’un filet. Votre commune, votre copropriété ou votre bail peuvent ajouter leurs propres règles."}},
   {"@type":"Question","name":"Où acheter le bois et le grillage ?","acceptedAnswer":{"@type":"Answer","text":"L’outil part des sections et des longueurs vendues en France : demi-chevrons de 38 x 63 mm en 3 et 4 m et chevrons de 63 x 75 mm de 2,4 à 5 m chez Brico Dépôt, tasseaux de 2,40 m chez Castorama, panneaux OSB 3 de 244 x 122 cm, grillage soudé en rouleaux de 1 m de haut. Il ne fournit aucun prix : saisissez ceux de votre magasin dans la liste d’achats. Le bois d’un poulailler pour 4 poules"}},
   {"@type":"Question","name":"Mes données sont-elles envoyées à un serveur ?","acceptedAnswer":{"@type":"Answer","text":"Non. Le projet, les vérifications et le modèle 3D sont calculés dans votre navigateur. Le lien de partage garde le projet après le signe #, que les navigateurs n’envoient pas aux serveurs. Si vous achetez Pro, seule la clé de licence part chez Gumroad pour être vérifiée."}},
-  {"@type":"Question","name":"Le poulailler résiste-t-il à la neige et au vent ?","acceptedAnswer":{"@type":"Answer","text":"L’outil ne dimensionne pas l’ossature pour la neige ni pour le vent. Si vous avez de fortes chutes de neige ou des vents violents, demandez conseil à un charpentier, ancrez le poulailler et déneigez le toit."}}
+  {"@type":"Question","name":"Le poulailler résiste-t-il à la neige et au vent ?","acceptedAnswer":{"@type":"Answer","text":"L’outil ne dimensionne pas l’ossature pour la neige ni pour le vent. Si vous avez de fortes chutes de neige ou des vents violents, demandez conseil à un charpentier, ancrez le poulailler et déneigez le toit."}},
+  {"@type":"Question","name":"Peut-on avoir un plan de poulailler gratuit, en 3D ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Indiquez vos poules et votre terrain : l’outil dessine le poulailler et l’enclos en 3D, que l’on tourne à l’écran, vérifie les surfaces, les pondoirs, les perchoirs et le grillage, puis liste le bois, les panneaux et le grillage à acheter. Tout cela est gratuit et sans compte. Pour enregistrer une grande image ou un fichier 3D (GLB, OBJ), il faut Pro, à 19 $ une seule fois, qui ajoute aussi le plan de montage en PDF et le calepinage du grillage."}},
+  {"@type":"Question","name":"Quel plan de poulailler pour des poules pondeuses ?","acceptedAnswer":{"@type":"Answer","text":"Les repères de l’outil viennent de fiches de vulgarisation d’universités américaines sur les poules pondeuses (Virginia Tech, 2023 : 0,28 à 0,37 m² de poulailler et 0,93 m² d’enclos par poule). Pour cinq poules, l’exemple ci-dessus donne une cabane de 1,6 m sur 1,2 m avec un enclos de 3,9 m. Pour un autre nombre, saisissez-le : le dimensionnement automatique recalcule tout. Voyez aussi le plan de poulailler mobile."}}
  ]}
 ]}
 </script>
 <script src="/assets/pro-source.js" data-campaign="coop-designer" defer></script>
 <meta name="peak-pay" content="coop-designer">
+<style>
+.seo-ex h3{margin:28px 0 8px;font-size:1.1rem}
+.seo-ex>p,.seo-ex li{max-width:80ch}
+.seo-ex ol,.seo-ex ul{margin:10px 0 0;padding-left:22px;display:grid;gap:8px}
+.seo-ex ol{list-style:decimal}
+.seo-ex ul{list-style:disc}
+.seo-ex table{margin:10px 0 8px}
+.seo-ex .seo-note,.seo-ex .seo-updated{color:var(--ink-2);font-size:14.5px;max-width:80ch}
+.seo-ex .seo-note{margin:10px 0 0}
+.seo-ex .seo-updated{margin:22px 0 0}
+</style>
 </head>
 <body class="co-page" style="--accent:#56701a">
 <a class="skip" href="#main">Aller au contenu</a>
@@ -600,6 +613,66 @@ body.co-page {
   </section>
 
   <!-- @guides:start -->
+  <section class="co-sec seo-ex" id="exemple" aria-labelledby="exemple-h">
+    <div class="co-sec-head"><h2 id="exemple-h">Exemple&nbsp;: cinq poules, un terrain de 8 m sur 5 m, des renards et un hiver froid</h2><p>Fait avec cette page le 8 décembre 2026</p></div>
+    <p>Ce projet, nous l’avons fait nous-mêmes avec l’outil ci-dessus, pour que vous voyiez à quoi ressemble un projet terminé. Les poules et le terrain sont notre propre exemple, pas celui d’un client. Nous avons indiqué cinq poules de taille standard, des hivers froids, beaucoup de prédateurs qui creusent (renards, fouines, rapaces, chiens), un poulailler cabane avec enclos et un terrain de 8 m sur 5 m, et laissé le reste tel quel&nbsp;: ossature en chevron de 63 x 75 mm en barres de 3 m, grillage soudé de 13 mm en rouleaux de 1 m sur 5 m, grillage enterré en L et toit en plaques ondulées opaques.</p>
+    <figure class="co-figure">
+      <img src="/fr/poulailler/img/exemple-cabane-5-poules.webp" width="1184" height="792" alt="L’outil de poulailler montrant en 3D une cabane pour cinq poules avec son enclos grillagé et le bilan de 13 vérifications qui conviennent" loading="lazy" decoding="async">
+      <figcaption>La vue 3D de l’outil avec cet exemple, en capture de notre essai. Son bilan&nbsp;: 13 conviennent, 0 à vérifier, 0 ne convient pas. <a href="/fr/poulailler/#prefill=eyJ2IjoxLCJ0eXBlIjoid2Fsa2luIiwidW5pdHMiOiJtZXRyaWMiLCJuYW1lIjoiRXhlbXBsZSA6IHBvdWxhaWxsZXIgY2FiYW5lIHBvdXIgNSBwb3VsZXMiLCJiaXJkcyI6NSwiY2xpbWF0ZSI6ImNvbGQiLCJwcmVkYXRvcnMiOiJoaWdoIiwieWFyZCI6eyJ3Ijo4MDAwLCJkIjo1MDAwfSwiY29vcCI6eyJ3IjoxNjAwLCJkIjoxMjAwLCJoIjoyMTgwfSwicnVuIjp7ImwiOjM5MDB9fQ">Ouvrir ce projet dans l’outil</a>.</figcaption>
+    </figure>
+    <p>Avec le dimensionnement automatique, l’outil a donné à la cabane 1,6 m sur 1,2 m et à l’enclos 3,9 m de long. Chaque poule dispose de 0,38 m² de sol dans la cabane et de 0,94 m² d’enclos, et l’emprise totale, 5,5 m sur 1,2 m, tient dans le terrain. Les fiches de vulgarisation qui servent de repère demandent 0,28 à 0,37 m² dedans et 0,93 m² dehors par pondeuse&nbsp;: les deux valeurs sont du côté confortable. Pour d’autres effectifs, voyez <a href="/fr/poulailler/surface-poulailler-par-poule/">la surface de poulailler par poule</a>.</p>
+    <h3>Ce que les vérifications ont dit</h3>
+    <table class="co-table" aria-label="Huit des 18 lignes données par l’outil pour ce projet. Les 10 autres portent sur la taille et la hauteur des pondoirs, la hauteur et les barres des perchoirs, l’aération, le climat, la pente du toit, la neige et le vent, le bois et les règles locales.">
+      <caption>Huit des 18 lignes données par l’outil pour ce projet. Les 10 autres portent sur la taille et la hauteur des pondoirs, la hauteur et les barres des perchoirs, l’aération, le climat, la pente du toit, la neige et le vent, le bois et les règles locales.</caption>
+      <thead><tr><th scope="col">Résultat</th><th scope="col">Vérification</th><th scope="col">Votre projet</th><th scope="col">Repère</th></tr></thead>
+      <tbody>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Convient</span></td><td><b>Sol du poulailler par poule</b></td><td data-h="Votre projet">0,38 m² chacune (1,92 m² pour 5)</td><td data-h="Repère">0,14 à 0,37 m² par poule ; 0,28 m² ou plus convient</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Convient</span></td><td><b>Enclos par poule</b></td><td data-h="Votre projet">0,94 m² chacune (4,68 m²)</td><td data-h="Repère">0,37 à 0,93 m² par poule ; 0,93 m² ou plus convient</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Convient</span></td><td><b>Tient dans votre terrain</b></td><td data-h="Votre projet">5,5 m sur 1,2 m</td><td data-h="Repère">Votre place : 8 m sur 5 m</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Convient</span></td><td><b>Pondoirs</b></td><td data-h="Votre projet">2 pour 5 poules</td><td data-h="Repère">1 à 3 pour 5 : un pour 3 à 5 poules</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Convient</span></td><td><b>Longueur de perchoir</b></td><td data-h="Votre projet">1,99 m sur 2 barres : 397 mm par poule</td><td data-h="Repère">127 mm à 254 mm par poule ; 203 mm ou plus convient</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Convient</span></td><td><b>Murs de l’enclos</b></td><td data-h="Votre projet">Grillage soudé maille 13 x 13 mm, galvanisé et plastifié</td><td data-h="Repère">Grillage soudé, mailles de 6 à 13 mm</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Convient</span></td><td><b>Grillage enterré contre les fouisseurs</b></td><td data-h="Votre projet">300 mm vers le bas, 700 mm vers l’extérieur</td><td data-h="Repère">30 cm de profondeur, pied replié ; ou 30 cm vers le bas et 30 cm vers l’extérieur</td></tr>
+        <tr><td class="co-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="8.6" rx="5.4" ry="6.4" fill="currentColor"/></svg>Convient</span></td><td><b>Dessus de l’enclos</b></td><td data-h="Votre projet">Grillage soudé</td><td data-h="Repère">Couvert</td></tr>
+      </tbody>
+    </table>
+    <h3>Un changement à la fois, et regardez les drapeaux</h3>
+    <p>Nous avons ensuite changé une seule chose à la fois, dans la même page, et relu les vérifications. L’outil ne vous en empêche pas&nbsp;: il signale le changement, montre le chiffre et la source, et la décision vous revient.</p>
+    <table class="co-table" aria-label="Le même poulailler avec un changement à chaque ligne. Le bilan compte les vérifications qui conviennent, à vérifier ou qui ne conviennent pas.">
+      <caption>Le même poulailler avec un changement à chaque ligne. Le bilan compte les vérifications qui conviennent, à vérifier ou qui ne conviennent pas.</caption>
+      <thead><tr><th scope="col">Changement</th><th scope="col">Bilan</th><th scope="col">Ce qui bouge</th></tr></thead>
+      <tbody>
+        <tr><td><b>Grillage à poules triple torsion de 25 mm au lieu du grillage soudé</b></td><td data-h="Bilan">12 conviennent, 0 à vérifier, 1 ne convient pas</td><td data-h="Ce qui bouge"><span class="co-st st-fail"><span><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="2.5" width="11" height="11" fill="currentColor"/></svg>Ne convient pas</span></span> <b>Murs de l’enclos</b>: Grillage à poules triple torsion, maille hexagonale de 25 mm (repère : Grillage soudé, mailles de 6 à 13 mm)</td></tr>
+        <tr><td><b>Pas de grillage enterré contre les fouisseurs</b></td><td data-h="Bilan">12 conviennent, 0 à vérifier, 1 ne convient pas</td><td data-h="Ce qui bouge"><span class="co-st st-fail"><span><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="2.5" width="11" height="11" fill="currentColor"/></svg>Ne convient pas</span></span> <b>Grillage enterré contre les fouisseurs</b>: Aucun (repère : 30 cm de profondeur, pied replié ; ou 30 cm vers le bas et 30 cm vers l’extérieur)</td></tr>
+        <tr><td><b>Dix poules dans le même poulailler et le même enclos (dimensionnement automatique désactivé)</b></td><td data-h="Bilan">10 conviennent, 3 à vérifier, 0 ne convient pas</td><td data-h="Ce qui bouge"><span class="co-st st-check"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 15 14H1z" fill="currentColor"/></svg>À vérifier</span></span> <b>Sol du poulailler par poule</b>: 0,19 m² chacune (1,92 m² pour 10) (repère : 0,14 à 0,37 m² par poule ; 0,28 m² ou plus convient)<br><span class="co-st st-check"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 15 14H1z" fill="currentColor"/></svg>À vérifier</span></span> <b>Enclos par poule</b>: 0,47 m² chacune (4,68 m²) (repère : 0,37 à 0,93 m² par poule ; 0,93 m² ou plus convient)<br><span class="co-st st-check"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 15 14H1z" fill="currentColor"/></svg>À vérifier</span></span> <b>Longueur de perchoir</b>: 1,99 m sur 2 barres : 199 mm par poule (repère : 127 mm à 254 mm par poule ; 203 mm ou plus convient)</td></tr>
+      </tbody>
+    </table>
+    <h3>Ce qu’il faut acheter</h3>
+    <p>La liste complète de ce projet compte 15 lignes. Voici le bois, les panneaux, le grillage et le toit&nbsp;; les 9 autres sont les vis, les agrafes, les charnières, les loquets et la trappe. Les colonnes de prix restent vides tant que vous n’avez pas saisi les prix de votre magasin, donc le total reste à zéro jusque-là. Pour une cabane à imprimer en PDF, voyez <a href="/fr/poulailler/plan-poulailler-10-poules/">le plan pour 10 poules</a>.</p>
+    <table class="co-table" aria-label="Bois, panneaux, grillage et toit de l’exemple">
+      <caption>Bois, panneaux, grillage et toit de l’exemple</caption>
+      <thead><tr><th scope="col">Article</th><th scope="col" class="num">Quantité</th></tr></thead>
+      <tbody>
+        <tr><td><b>Chevron 63 x 75 mm x 3 m</b></td><td data-h="Quantité" class="num">56 barres</td></tr>
+        <tr><td><b>Tasseau raboté 44 x 70 mm x 2,4 m, pour les perchoirs</b></td><td data-h="Quantité" class="num">1 barre</td></tr>
+        <tr><td><b>Panneau OSB 3 de 2440 x 1220 mm, 12 mm</b></td><td data-h="Quantité" class="num">7 panneaux</td></tr>
+        <tr><td><b>Panneau OSB 3 de 2440 x 1220 mm, 18 mm</b></td><td data-h="Quantité" class="num">1 panneau</td></tr>
+        <tr><td><b>Grillage soudé maille 13 x 13 mm, galvanisé et plastifié, rouleau de 1000 mm x 5 m</b></td><td data-h="Quantité" class="num">7 rouleaux</td></tr>
+        <tr><td><b>Plaques ondulées opaques, 855 mm x 2 m</b></td><td data-h="Quantité" class="num">3 plaques</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="co-sec seo-ex" id="etapes" aria-labelledby="etapes-h">
+    <div class="co-sec-head"><h2 id="etapes-h">Des poules à la liste d’achats, dans l’ordre que nous avons suivi</h2></div>
+    <ol>
+      <li>Choisissez en haut ce que vous construisez&nbsp;: un poulailler sur pieds, une cabane, un poulailler en A ou un poulailler mobile. L’exemple est la cabane.</li>
+      <li>Indiquez le nombre de poules, leur gabarit (standard ou naines), votre climat et le nombre de prédateurs. Les prédateurs décident de la sévérité des vérifications du grillage et du grillage enterré.</li>
+      <li>Indiquez la place disponible, dans un sens puis dans l’autre. Avec la case “Dimensionner le poulailler et l’enclos pour mes poules et ce terrain” cochée, l’outil calcule toutes les dimensions&nbsp;; si vous tapez une dimension à la main, l’option se désactive et les vérifications de place jugent vos chiffres.</li>
+      <li>Lisez les vérifications. Chaque ligne donne un état, votre chiffre, la fourchette des guides et la source. Changez tout ce qui est marqué “Ne convient pas” avant d’acheter du bois.</li>
+      <li>Saisissez vos prix dans la liste d’achats pour obtenir un total, copiez le lien de partage (il garde le projet après le signe # et rien n’est envoyé à un serveur) et imprimez la liste.</li>
+    </ol>
+  </section>
+
   <section class="co-sec" id="guides" aria-labelledby="guides-h">
     <h2 id="guides-h">Avant de construire</h2>
     <ul class="co-guides">
@@ -622,7 +695,22 @@ body.co-page {
       <details><summary>Où acheter le bois et le grillage ?</summary><div class="answer"><p>L’outil part des sections et des longueurs vendues en France : demi-chevrons de 38 x 63 mm en 3 et 4 m et chevrons de 63 x 75 mm de 2,4 à 5 m chez Brico Dépôt, tasseaux de 2,40 m chez Castorama, panneaux OSB 3 de 244 x 122 cm, grillage soudé en rouleaux de 1 m de haut. Il ne fournit aucun prix : saisissez ceux de votre magasin dans la liste d’achats. <a href="/fr/poulailler/construire-un-poulailler-pour-4-poules/">Le bois d’un poulailler pour 4 poules</a></p></div></details>
       <details><summary>Mes données sont-elles envoyées à un serveur ?</summary><div class="answer"><p>Non. Le projet, les vérifications et le modèle 3D sont calculés dans votre navigateur. Le lien de partage garde le projet après le signe #, que les navigateurs n’envoient pas aux serveurs. Si vous achetez Pro, seule la clé de licence part chez Gumroad pour être vérifiée.</p></div></details>
       <details><summary>Le poulailler résiste-t-il à la neige et au vent ?</summary><div class="answer"><p>L’outil ne dimensionne pas l’ossature pour la neige ni pour le vent. Si vous avez de fortes chutes de neige ou des vents violents, demandez conseil à un charpentier, ancrez le poulailler et déneigez le toit.</p></div></details>
+      <details class="seo-added"><summary>Peut-on avoir un plan de poulailler gratuit, en 3D ?</summary><div class="answer"><p>Oui. Indiquez vos poules et votre terrain&nbsp;: l’outil dessine le poulailler et l’enclos en 3D, que l’on tourne à l’écran, vérifie les surfaces, les pondoirs, les perchoirs et le grillage, puis liste le bois, les panneaux et le grillage à acheter. Tout cela est gratuit et sans compte. Pour enregistrer une grande image ou un fichier 3D (GLB, OBJ), il faut Pro, à 19&nbsp;$ une seule fois, qui ajoute aussi le plan de montage en PDF et le calepinage du grillage.</p></div></details>
+      <details class="seo-added"><summary>Quel plan de poulailler pour des poules pondeuses ?</summary><div class="answer"><p>Les repères de l’outil viennent de fiches de vulgarisation d’universités américaines sur les poules pondeuses (Virginia Tech, 2023&nbsp;: 0,28 à 0,37 m² de poulailler et 0,93 m² d’enclos par poule). Pour cinq poules, l’exemple ci-dessus donne une cabane de 1,6 m sur 1,2 m avec un enclos de 3,9 m. Pour un autre nombre, saisissez-le&nbsp;: le dimensionnement automatique recalcule tout. Voyez aussi <a href="/fr/poulailler/plan-poulailler-mobile/">le plan de poulailler mobile</a>.</p></div></details>
     </div>
+  </section>
+
+  <section class="co-sec seo-ex" id="essai" aria-labelledby="essai-h">
+    <div class="co-sec-head"><h2 id="essai-h">Ce que nous avons testé, et ce que nous n’avons pas testé</h2></div>
+    <p>Le 8 décembre 2026, nous avons ouvert une copie locale des fichiers de cette page dans Microsoft Edge 158.0.4370.61 (automatisé, sans fenêtre, Windows 11) et chargé l’exemple ci-dessus depuis son lien de partage. Les vérifications et la liste d’achats de cette page sont ce que l’outil lui-même a affiché pour ce projet, recopié tel quel. Les trois changements ont été faits avec le propre code de la page, un par un, sans saisie touche par touche, donc la saisie dans les champs du formulaire n’a pas été éprouvée dans cet essai. La 3D a été dessinée par un moteur de rendu logiciel&nbsp;: la capture montre que la scène se construit et son aspect, pas sa vitesse sur une carte graphique.</p>
+    <ul>
+      <li>Non testé&nbsp;: un poulailler construit avec cette liste. Les quantités sont le calcul de l’outil à partir de son modèle&nbsp;; nous n’avons pas construit ce poulailler ni acheté ces pièces.</li>
+      <li>Non testé&nbsp;: les prix. La page n’en contient aucun, donc le total reste à zéro tant que vous ne saisissez pas les vôtres.</li>
+      <li>Non testé&nbsp;: Safari, Firefox ni un vrai téléphone avec cet exemple. La mise en page a été vérifiée à 1440 et 390 px de large, dans le même navigateur seulement.</li>
+      <li>Hors de l’outil&nbsp;: la charge de neige et de vent sur l’ossature, et les règles de votre mairie sur les poules. Il signale les deux comme des points à vérifier sur place.</li>
+      <li>Les fiches de vulgarisation derrière les vérifications, presque toutes américaines, ont été lues les 12 et 13 octobre 2026. Nous ne les avons pas relues pour cette mise à jour&nbsp;; consultez la liste des sources datées plus bas si un chiffre compte pour vous.</li>
+    </ul>
+    <p class="seo-updated">Dernière mise à jour&nbsp;: 8 décembre 2026. Fait par <a href="/about/">Peak Apps Studio</a>. Pour signaler une erreur, écrivez à <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
   </section>
 
   <section class="co-sec co-sources" id="sources" aria-labelledby="sources-h">
@@ -683,7 +771,7 @@ body.co-page {
     <div>
       <p style="margin:0 0 8px;color:var(--ink);font-weight:600">Peak Apps Tools</p>
       <p style="margin:0;max-width:44ch">De petits outils soignés, chacun pour une tâche précise. Vos projets sont calculés dans votre navigateur et ne sont jamais envoyés.</p>
-      <p style="margin:12px 0 0">Conçu par <a href="https://peakappsstudio.com/">Peak Apps Studio</a>.<br>Écrivez-nous à <a href="mailto:peakappsstudios@gmail.com">peakappsstudios@gmail.com</a></p>
+      <p style="margin:12px 0 0">Conçu par <a href="https://peakappsstudio.com/">Peak Apps Studio</a>.<br>Écrivez-nous à <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a></p>
     </div>
     <div>
       <h2>Poulailler en 3D</h2>
