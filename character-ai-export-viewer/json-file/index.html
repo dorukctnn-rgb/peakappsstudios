@@ -613,9 +613,21 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
 .cb-cta .cb-proline { flex: 1 1 100%; margin: 2px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .cb * { transition: none !important; } }
 </style>
+<style>
+.cb-guide .wrap > .cb-shot, .cb-sec .wrap > .cb-shot { max-width: 62rem; }
+.cb-shot { margin: 22px 0 6px; }
+.cb-shot img { width: 100%; height: auto; display: block; border: 1px solid var(--line-2); border-radius: 8px; background: var(--card); }
+.cb-shot figcaption { font-size: 14px; line-height: 1.5; color: var(--muted); margin-top: 8px; max-width: 46rem; }
+.cb-shot-phone { max-width: 390px !important; }
+.cb-code { margin: 12px 0 6px; padding: 14px 16px; overflow-x: auto; background: var(--paper-2); border: 1px solid var(--line); border-radius: 8px; font: 13.5px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 2; }
+.cb-cap { font-size: 14px; color: var(--muted); margin: 4px 0 18px; }
+.cb-shot-scroll { overflow-x: auto; }
+@media (max-width: 760px) { .cb-shot-scroll img { width: 900px; max-width: none; } }
+.cb-stamp { font-size: 14.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; margin-top: 34px; }
+</style>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a69d7469238f42fa90186f68b7e41f23"}'></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"Character AI export viewer","item":"https://peakappsstudio.com/character-ai-export-viewer/"},{"@type":"ListItem","position":3,"name":"The JSON files","item":"https://peakappsstudio.com/character-ai-export-viewer/json-file/"}]},{"@type":"Article","headline":"Open a Character.AI JSON file as readable chats","description":"How to open the Character.AI JSON files (message.json, character.json, user.json) as readable chats, and convert them to text, HTML, Markdown or SillyTavern.","dateModified":"2026-10-28","datePublished":"2026-10-27","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio"},"mainEntityOfPage":"https://peakappsstudio.com/character-ai-export-viewer/json-file/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I open a Character.AI JSON file?","acceptedAnswer":{"@type":"Answer","text":"Choose message.json in Chatbound, a free reader that runs in your browser. It groups the messages back into chats. A text editor shows the raw list, with every chat mixed together."}},{"@type":"Question","name":"Can I convert Character.AI JSON to text?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open the file in Chatbound, open a chat and save it as plain text, HTML or Markdown, for free. Pro saves every chat at once as a book, a PDF or an EPUB."}},{"@type":"Question","name":"My message.json is too big to open. What now?","acceptedAnswer":{"@type":"Answer","text":"Text editors and online JSON viewers often freeze on files of hundreds of megabytes. Chatbound reads the file in pieces in a background worker, so a large file opens without freezing the page."}},{"@type":"Question","name":"Is my JSON file uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. Chatbound reads it on your device. The page’s security policy allows only a licence check and an anonymous visit counter, and neither receives your file."}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"Character AI export viewer","item":"https://peakappsstudio.com/character-ai-export-viewer/"},{"@type":"ListItem","position":3,"name":"The JSON files","item":"https://peakappsstudio.com/character-ai-export-viewer/json-file/"}]},{"@type":"Article","headline":"Open a Character.AI JSON file as readable chats","description":"How to open the Character.AI JSON files (message.json, character.json, user.json) as readable chats, and convert them to text, HTML, Markdown or SillyTavern.","dateModified":"2026-12-08","datePublished":"2026-10-27","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio"},"mainEntityOfPage":"https://peakappsstudio.com/character-ai-export-viewer/json-file/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I open a Character.AI JSON file?","acceptedAnswer":{"@type":"Answer","text":"Choose message.json in Chatbound, a free reader that runs in your browser. It groups the messages back into chats. A text editor shows the raw list, with every chat mixed together."}},{"@type":"Question","name":"Can I convert Character.AI JSON to text?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open the file in Chatbound, open a chat and save it as plain text, HTML or Markdown, for free. Pro saves every chat at once as a book, a PDF or an EPUB."}},{"@type":"Question","name":"My message.json is too big to open. What now?","acceptedAnswer":{"@type":"Answer","text":"Text editors and online JSON viewers often freeze on files of hundreds of megabytes. Chatbound reads the file in pieces in a background worker, so a large file opens without freezing the page."}},{"@type":"Question","name":"Is my JSON file uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. Chatbound reads it on your device. The page’s security policy allows only a licence check and an anonymous visit counter, and neither receives your file."}},{"@type":"Question","name":"What are character.json and user.json for?","acceptedAnswer":{"@type":"Answer","text":"message.json alone is enough to read your chats. character.json lists the characters your account created, with name, tagline, description, greeting and definition, and user.json holds account details such as your first name. In our example, opening all three together filled in the Characters tab and labelled the chats that open with one of your characters’ greetings."}},{"@type":"Question","name":"Can I open a JSON file with one record per line?","acceptedAnswer":{"@type":"Answer","text":"Yes. We saved our example message.json as a JSON Lines file, one record on each line, and Chatbound opened it: 4 chats and 30 messages, the same as the original."}}]}]}
 </script>
 <script src="/assets/pro-source.js" data-campaign="character-ai-export-viewer" defer></script>
 </head>
@@ -643,7 +655,7 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
 <article class="cb-guide">
 <div class="wrap">
 <h1>Open a Character.AI JSON file as readable chats</h1>
-<p class="cb-src">Last checked 27 October 2026</p>
+<p class="cb-src">Last checked 8 December 2026</p>
 <p class="lede">A Character.AI JSON file comes from the data export, which holds three of them: <code>message.json</code> with your messages, <code>character.json</code> with the characters you made and <code>user.json</code> with your account. In a text editor they look like code. Chatbound is a viewer and converter that reads them in your browser and turns them back into chats you can read, search and save.</p>
 <div class="cb-cta"><p><b>Have <code>message.json</code>?</b> Choose it in Chatbound, with <code>character.json</code> and <code>user.json</code> if you have them. Nothing is uploaded.</p><a class="cb-btn cb-btn-cloth" href="/character-ai-export-viewer/">Open the JSON file</a></div>
 <h2>Open it, step by step</h2>
@@ -674,14 +686,73 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
 <p>A ChatGPT export is a different file: its chats are in <code>conversations.json</code>, where each chat is a tree of messages rather than one flat list. That one is covered in <a href="/custom-gpt-export/conversations-json/">how to open ChatGPT’s conversations.json</a>.</p>
 <h2>If you’d rather write a script</h2>
 <p>The structure is simple enough for a short script: read <code>message.json</code> as a list, group the entries by <code>chat_id</code>, sort each group by <code>create_time</code> and print <code>raw_content</code>. For a file of hundreds of megabytes, use a streaming JSON parser, since loading the whole file at once can take far more memory than its size.</p>
-<p class="cb-src">Sources: <a href="https://aiinsightsnews.net/how-to-export-character-ai-chat/" rel="noopener">AIInsightsNews, “How to Export Character AI Chat in 2026”</a>, a hands-on account with screenshots of the email and the ZIP (25 May 2026, checked 21 October 2026) (the file layout and its fields); Chatbound’s own tests (checked 27 October 2026).</p>
+<p class="cb-src">Sources: <a href="https://aiinsightsnews.net/how-to-export-character-ai-chat/" rel="noopener">AIInsightsNews, “How to Export Character AI Chat in 2026”</a>, a hands-on account with screenshots of the email and the ZIP (25 May 2026, updated 5 December 2026, checked 8 December 2026) (the file layout and its fields); Chatbound’s own tests (checked 8 December 2026).</p>
+<h2 id="example">Example: our message.json, raw and opened</h2>
+<p>We wrote an example export ourselves (an invented account with two characters, four chats and 30 messages), using the field names that the sources above list for a real <code>message.json</code>. Its <code>message.json</code> is 10,884 bytes. This is the second of its 30 records, copied from the file:</p>
+<pre class="cb-code" tabindex="0"><code>    {
+        "chat_id": "5d3a91c2-7e40-4b18-a2f6-0c9d41e8b370",
+        "candidate_id": "5f196712-972d-403d-aa94-090b30f57f15",
+        "raw_content": "Only a question. *I shake the rain off my coat.* How do you keep a light burning on a night like this?",
+        "create_time": "2025-03-04 20:16:32.929155+00:00",
+        "tti_image_rel_path": null
+    },</code></pre>
+<p>Every record looks like this. The text is under <code>raw_content</code>, the chat is <code>chat_id</code>, the time is <code>create_time</code>, and nothing says who wrote the message. <code>tti_image_rel_path</code> is null because our example has no pictures.</p>
+<h3>Rebuilding the chats with a script</h3>
+<p>This is the script that the section above describes, written out. We ran it with Python 3.11 on 8 December 2026, in the folder that holds our example <code>message.json</code>:</p>
+<pre class="cb-code" tabindex="0"><code>import json
+from collections import defaultdict
+
+with open("message.json", encoding="utf-8") as f:
+    messages = json.load(f)
+
+chats = defaultdict(list)
+for m in messages:
+    chats[m["chat_id"]].append(m)
+
+for chat_id, items in chats.items():
+    items.sort(key=lambda m: m["create_time"])
+    print(f"{chat_id}  {len(items)} messages, from {items[0]['create_time'][:10]}")
+    for m in items[:2]:
+        print("   ", m["raw_content"][:70])</code></pre>
+<p>It printed this:</p>
+<pre class="cb-code" tabindex="0"><code>5d3a91c2-7e40-4b18-a2f6-0c9d41e8b370  11 messages, from 2025-03-04
+    *The beam of the lighthouse sweeps across the room as Marguerite Voss 
+    Only a question. *I shake the rain off my coat.* How do you keep a lig
+b1e7f6d4-29c5-4a03-9d8e-3f5a6c7b2e19  6 messages, from 2025-05-17
+    *The beam of the lighthouse sweeps across the room as Marguerite Voss 
+    A letter, actually. It is for my grandfather. He kept lights like you 
+9c04e2a8-6b17-4d5f-8a31-d7e0b9f4c256  7 messages, from 2025-07-22
+    Night shift at the pharmacy is quiet, so I do crosswords. *Ash slides 
+    Tenacity? T-E-N-A-C-I-T-Y is eight letters.
+f3a28d19-0e65-4c7b-b4d2-5a8c1e9f7063  6 messages, from 2025-11-02
+    *A bell rings over the door of the Rusty Anchor. The innkeeper wipes a
+    Soup, please. And a room if the soup is good.</code></pre>
+<p>Four chats came back out of the flat list, each with its message count and start date. The script keeps the whole file in memory, so it suits small files. For the very large ones, see the note on streaming parsers above.</p>
+<h3>Which of the three files do I need?</h3>
+<p>We chose the files of our example in different combinations on 8 December 2026:</p>
+<div class="table-wrap"><table class="cb-table cb-stack">
+<thead><tr><th scope="col">You choose</th><th scope="col">Chatbound shows</th></tr></thead>
+<tbody>
+<tr><td><code>message.json</code> alone</td><td data-label="Chatbound shows">4 chats and 30 messages. No account details, and the Characters tab is empty, but the Move to another app tab still lists 3 characters, worked out from how the chats open.</td></tr>
+<tr><td><code>character.json</code> alone</td><td data-label="Chatbound shows">No chats. The 2 characters, field by field, and 2 entries in the Move to another app tab.</td></tr>
+<tr><td><code>user.json</code> alone</td><td data-label="Chatbound shows">Only the account details: first name, email, whether the account is active, and the join date.</td></tr>
+<tr><td>All three together</td><td data-label="Chatbound shows">4 chats, 30 messages, 2 characters and the account details. Chats that open with the greeting of one of your characters carry its name.</td></tr>
+<tr><td><code>message.json</code> saved as JSON Lines, one record per line</td><td data-label="Chatbound shows">The same 4 chats and 30 messages.</td></tr>
+</tbody></table></div>
+<figure class="cb-shot"><div class="cb-shot-scroll" tabindex="0" role="group" aria-label="Screenshot, scrolls sideways on a narrow screen"><img src="/character-ai-export-viewer/json-file/img/example-json-opened.webp" width="1184" height="910" loading="lazy" decoding="async" alt="The About this file tab after choosing message.json, character.json and user.json together: the account details, the three files read, and 4 chats, 30 messages, 2 characters and 0 pictures found"></div><figcaption>The About this file tab after choosing all three files of the example. Every value in it is invented.</figcaption></figure>
+<h2 id="tested">What we checked on 8 December 2026, and what we couldn’t</h2>
+<p>Checked with Playwright 1.63.0 driving headless Chromium 156.0.8078.4 on Windows 11, against a local copy of this site: the five ways of opening the example above, and the script on Python 3.11. We also re-read the AIInsightsNews article that the field names come from.</p>
+<p>Not checked: a real export file. Our example follows the layout the sources describe, and that article says the fields differ between exports: in its December 2026 export <code>user.json</code> held <code>username</code> and <code>first_name</code>, and in its May one <code>email</code>, <code>is_active</code> and <code>date_joined</code>. We haven’t seen a December file ourselves. We also did not repeat the large-file timing today (the figure above is from our earlier test), did not run the streaming-parser advice, and did not test the simpler view for JSON from other apps in this round. Only Chromium was used.</p>
 <section class="cb-faq" aria-labelledby="faq-h">
 <h2 id="faq-h">Questions</h2>
 <details><summary>How do I open a Character.AI JSON file?</summary><p>Choose message.json in Chatbound, a free reader that runs in your browser. It groups the messages back into chats. A text editor shows the raw list, with every chat mixed together.</p></details>
 <details><summary>Can I convert Character.AI JSON to text?</summary><p>Yes. Open the file in Chatbound, open a chat and save it as plain text, HTML or Markdown, for free. Pro saves every chat at once as a book, a PDF or an EPUB.</p></details>
 <details><summary>My message.json is too big to open. What now?</summary><p>Text editors and online JSON viewers often freeze on files of hundreds of megabytes. Chatbound reads the file in pieces in a background worker, so a large file opens without freezing the page.</p></details>
 <details><summary>Is my JSON file uploaded?</summary><p>No. Chatbound reads it on your device. The page’s security policy allows only a licence check and an anonymous visit counter, and neither receives your file.</p></details>
+<details><summary>What are character.json and user.json for?</summary><p><code>message.json</code> alone is enough to read your chats. <code>character.json</code> lists the characters your account created, with name, tagline, description, greeting and definition, and <code>user.json</code> holds account details such as your first name. In our example, opening all three together filled in the Characters tab and labelled the chats that open with one of your characters’ greetings.</p></details>
+<details><summary>Can I open a JSON file with one record per line?</summary><p>Yes. We saved our example <code>message.json</code> as a JSON Lines file, one record on each line, and Chatbound opened it: 4 chats and 30 messages, the same as the original.</p></details>
 </section>
+<p class="cb-stamp">Last updated 8 December 2026. Made and tested by Peak Apps Studio, an independent studio (<a href="/about/">about the studio</a>). To report a mistake, write to <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
 </div>
 </article>
 </main>

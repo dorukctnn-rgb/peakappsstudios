@@ -615,6 +615,18 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
 .cb-cta .cb-proline { flex: 1 1 100%; margin: 2px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .cb * { transition: none !important; } }
 </style>
+<style>
+.cb-guide .wrap > .cb-shot, .cb-sec .wrap > .cb-shot { max-width: 62rem; }
+.cb-shot { margin: 22px 0 6px; }
+.cb-shot img { width: 100%; height: auto; display: block; border: 1px solid var(--line-2); border-radius: 8px; background: var(--card); }
+.cb-shot figcaption { font-size: 14px; line-height: 1.5; color: var(--muted); margin-top: 8px; max-width: 46rem; }
+.cb-shot-phone { max-width: 390px !important; }
+.cb-code { margin: 12px 0 6px; padding: 14px 16px; overflow-x: auto; background: var(--paper-2); border: 1px solid var(--line); border-radius: 8px; font: 13.5px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 2; }
+.cb-cap { font-size: 14px; color: var(--muted); margin: 4px 0 18px; }
+.cb-shot-scroll { overflow-x: auto; }
+@media (max-width: 760px) { .cb-shot-scroll img { width: 900px; max-width: none; } }
+.cb-stamp { font-size: 14.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; margin-top: 34px; }
+</style>
 <script src="/assets/license.js" defer></script>
 <script src="/character-ai-export-viewer/js/app.js?v=2" defer></script>
 <script src="/character-ai-export-viewer/js/migrate.js?v=1" defer></script>
@@ -828,6 +840,26 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
   </div>
 </section>
 
+<section class="cb-sec" id="example" aria-labelledby="example-h">
+  <div class="wrap">
+    <h2 id="example-h">Example: a made-up export, from the ZIP to the first search</h2>
+    <p>Here is one run of the real page on 8 December 2026, with an export we made ourselves. It belongs to an invented account (Robin, with an address at example.com) and holds two characters, four chats and 30 messages. We laid it out the way the sources above describe a real export: a folder named after the user, a <code>data</code> folder, and <code>user.json</code>, <code>character.json</code> and <code>message.json</code> inside it. We locked the ZIP with the tar program that comes with Windows rather than with Chatbound, so the page was reading a file it had not written. It is our own example file: it is not a real person’s chats and it did not come from Character.AI.</p>
+    <ol class="cb-steps">
+      <li>We dropped the ZIP on the page. It asked for the password and showed nothing else yet.</li>
+      <li>We typed a wrong address, <code>robin.tidewatch@example.org</code>. The page answered “That email did not open the file.” and stayed on the password step.</li>
+      <li>We typed the right address the way people type it, with capitals and a space on each side. The export opened under the heading “Robin’s export”, with “4 chats, 30 messages, 2 characters” under it.</li>
+      <li>The four chats were listed newest first. Three of them start with the exact greeting of a character in <code>character.json</code>, and the page marked them “Opens with Marguerite Voss’s greeting” (two chats) and “Opens with Ash Calloway’s greeting”. The fourth is with a character this account didn’t create, so nothing marks it: the export holds no definition for it.</li>
+      <li>A search for <code>storm</code> found 2 messages, in 2 different chats.</li>
+    </ol>
+    <figure class="cb-shot"><div class="cb-shot-scroll" tabindex="0" role="group" aria-label="Screenshot, scrolls sideways on a narrow screen"><img src="/character-ai-export-viewer/img/example-reader-chat.webp" width="1184" height="910" loading="lazy" decoding="async" alt="Chatbound with the example export open: the list of four chats on the left, newest first, and the chat of 4 March 2025 on the right, with the character’s actions between asterisks shown in colour"></div><figcaption>Our example export open in Chatbound, a screenshot of the real page on 8 December 2026. Every name and every message in it is invented.</figcaption></figure>
+    <p>The Characters tab listed the two characters with the text of <code>character.json</code>, field by field. The About this file tab read: 4 chats, 30 messages, 2 characters, 0 pictures, layout “Character.AI data export”. The Move to another app tab listed three entries: the two characters we created, and a third known only from how its chat opens (<a href="#move">what comes over</a>).</p>
+    <p>We logged the network during the same run. From the moment we pressed Open until the export was on screen, the page made no request at all, and the counter at the top read 0. Over the whole run (search, the tabs, saving a card and chat files) the page asked for no address other than this site and the Cloudflare visit counter, whose script we answered with an empty file so that test visits don’t count. <a href="#nothing-uploaded">How to check this yourself</a> is further down.</p>
+    <p>On a window 390 px wide (a desktop browser set to phone width, not a real phone) the same file opens with no sideways scrolling, and the list of chats and the reader take turns on the screen.</p>
+    <figure class="cb-shot cb-shot-phone"><img src="/character-ai-export-viewer/img/example-reader-phone.webp" width="390" height="844" loading="lazy" decoding="async" alt="The example chat of 4 March 2025 on a 390 pixel wide screen: the All chats button, the chat title, the save buttons and the first message"><figcaption>The same chat at 390 px wide.</figcaption></figure>
+    <p>Where the password comes from is on <a href="/character-ai-export-viewer/export-password/">the ZIP password page</a>. If you have already unzipped the file, you can <a href="/character-ai-export-viewer/json-file/">open the JSON files</a> directly.</p>
+  </div>
+</section>
+
 <section class="cb-sec" id="move" aria-labelledby="move-h">
   <div class="wrap">
     <h2 id="move-h">Move your characters and chats to another app</h2>
@@ -841,7 +873,7 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
           <tr><td>Description</td><td>Description</td></tr>
           <tr><td>Greeting</td><td>First message</td></tr>
           <tr><td>Definition</td><td>Example messages. If yours is mostly a description rather than sample dialogue, move it to the description in the new app.</td></tr>
-          <tr><td>Tagline</td><td>Creator’s notes, which apps show but don’t send to the AI</td></tr>
+          <tr><td>Tagline</td><td>Creator’s notes, which apps show to you but don’t use when the character writes its replies</td></tr>
           <tr><td>Every chat in <code>message.json</code></td><td>One chat file per chat, every message in order with its time</td></tr>
         </tbody>
       </table>
@@ -916,6 +948,33 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
   </div>
 </section>
 
+<section class="cb-sec" id="tested" aria-labelledby="tested-h">
+  <div class="wrap">
+    <h2 id="tested-h">What we tested on 8 December 2026, and what we didn’t</h2>
+    <p>Tested with Playwright 1.63.0 driving headless Chromium 156.0.8078.4 on Windows 11, against a local copy of this site. The input was the example export described above, in several forms.</p>
+    <div class="table-wrap"><table class="cb-table cb-stack">
+<thead><tr><th scope="col">What we opened or did</th><th scope="col">What happened</th></tr></thead>
+<tbody>
+<tr><td>The example as an AES-256 ZIP, locked with the account address</td><td data-label="What happened">Opened with the right address, refused the wrong one with the message shown above.</td></tr>
+<tr><td>The same export as a ZIP locked with the older ZipCrypto method</td><td data-label="What happened">Opened with the same address.</td></tr>
+<tr><td>The same export as a ZIP with no password</td><td data-label="What happened">Opened with no password step.</td></tr>
+<tr><td>The ZIP cut in half</td><td data-label="What happened">Stopped with “The end of this ZIP is missing, as if the download stopped early. Download it again from the email while the link still works (7 days).”</td></tr>
+<tr><td><code>message.json</code>, <code>character.json</code> and <code>user.json</code>, alone and together, and <code>message.json</code> as JSON Lines</td><td data-label="What happened">All opened. <a href="/character-ai-export-viewer/json-file/">The JSON files page</a> says what each one shows.</td></tr>
+<tr><td>Search, the Characters tab, the About this file tab, the Move to another app tab</td><td data-label="What happened">Worked as described above.</td></tr>
+<tr><td>Saving one character’s card as PNG and as JSON, and two of its chats as chat files</td><td data-label="What happened">Worked. We decoded the files and checked them: see <a href="/character-ai-export-viewer/perchance/">Perchance</a> and <a href="/character-ai-export-viewer/janitor-ai/">Janitor AI</a>.</td></tr>
+<tr><td>A browser window 390 px wide</td><td data-label="What happened">No sideways scrolling.</td></tr>
+</tbody></table></div>
+    <h3>What we did not test</h3>
+    <ul>
+      <li><b>A real export.</b> We have no Character.AI export of our own, so the layout comes from the sources on this page. A real file may differ in details we haven’t seen.</li>
+      <li><b>A real phone, Safari, Firefox or Edge.</b> Only the Chromium above.</li>
+      <li><b>The Pro-only saves and the purchase.</b> We didn’t run the book, PDF, EPUB, merging or the one-ZIP save, or the buy button, in this round.</li>
+      <li><b>The timing of a very large export.</b> The figures for the 106 MB export above come from our earlier test. We did not repeat it today.</li>
+      <li><b>Character.AI’s help pages.</b> They refused our automated request on 8 December (HTTP 403), so what we quote from them (3 to 4 weeks, 7 days) keeps the check date given with its source.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="cb-sec cb-faq" id="faq" aria-labelledby="faq-h">
   <div class="wrap">
     <h2 id="faq-h">Questions</h2>
@@ -927,9 +986,12 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
     <details><summary>Can I move my characters and chats to another app?</summary><p>Yes. The Move to another app tab turns the export into character cards (Character Card V2, as PNG or JSON) and SillyTavern chat files. SillyTavern and Perchance import both. Janitor AI and Sakura.fm import the cards but have no way to import old chats. Step-by-step guides: <a href="/character-ai-export-viewer/sillytavern/">SillyTavern</a>, <a href="/character-ai-export-viewer/janitor-ai/">Janitor AI</a>, <a href="/character-ai-export-viewer/perchance/">Perchance</a> and <a href="/character-ai-export-viewer/sakura/">Sakura.fm</a>.</p></details>
     <details><summary>Will the moved chat know who said what?</summary><p>Only as well as the layout you check. The export has no sender field, so Chatbound starts from how a Character.AI chat runs: the character’s greeting, then you, then the character, in turns. The preview shows the names it will write; if a chat goes out of step (for example after you regenerated replies), press “Swap from here” on the first wrong message. The text of every message is copied exactly.</p></details>
     <details><summary>Is Character.AI shutting down?</summary><p>Not now. Character.AI filed for Chapter 11 on 12 October 2026 to sell the company, and the site still works. The company says the platform will be wound down if no buyer offers to keep it running, and expects the sale to be complete by the end of November or early December 2026. Ask for your export now: <a href="/character-ai-export-viewer/is-character-ai-shutting-down/">what the bankruptcy means for your chats</a>.</p></details>
-    <details><summary>Is this made by Character.AI?</summary><p>No. Chatbound is an independent tool by Peak Apps Studio and is not affiliated with, endorsed by or sponsored by Character Technologies, Inc., Janitor AI, SillyTavern, Perchance or Sakura.fm.</p></details>
+    <details><summary>Is it safe to open my export here?</summary><p>Your export is read by the page on your own device, and the page has no server of ours to send it to. The counter near the top of the page counts network requests after you open a file. In our 8 December test run it read 0 after an example export opened, and our request log showed nothing leaving the page except the visit counter. The page’s security policy lists the only outside addresses it may contact (see <a href="#nothing-uploaded">how to check that nothing is uploaded</a>). What no web page can promise is your own computer: a browser extension that can read pages can read what is on this one too, so use a browser without extensions if the chats are sensitive.</p></details>
+<details><summary>Is Chatbound a Character.AI exporter?</summary><p>No. It doesn’t log in to Character.AI and doesn’t pull chats from the site. It reads the export file that Character.AI itself emails to you, and turns it into chats you can read and files other apps import. To get that file, ask for it in your Character.AI settings (<a href="#get-export">how</a>); Character.AI says it can take 3 to 4 weeks.</p></details>
+<details><summary>Is this made by Character.AI?</summary><p>No. Chatbound is an independent tool by Peak Apps Studio and is not affiliated with, endorsed by or sponsored by Character Technologies, Inc., Janitor AI, SillyTavern, Perchance or Sakura.fm.</p></details>
   </div>
 </section>
+<div class="wrap"><p class="cb-stamp">Last updated 8 December 2026. Made and tested by Peak Apps Studio, an independent studio (<a href="/about/">about the studio</a>). To report a mistake, write to <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p></div>
 <div class="wrap"><p class="cb-aff">Chatbound is not affiliated with Character Technologies, Janitor AI or SillyTavern. Character.AI, Janitor AI, SillyTavern, Perchance and Sakura.fm are names of their owners, used here only to say which export this tool reads and which apps can import what it makes.</p></div>
 </main>
 <aside class="peak-new" aria-label="New from Peak Apps">

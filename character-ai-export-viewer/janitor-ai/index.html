@@ -613,9 +613,22 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
 .cb-cta .cb-proline { flex: 1 1 100%; margin: 2px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .cb * { transition: none !important; } }
 </style>
+<style>
+.cb-guide .wrap > .cb-shot, .cb-sec .wrap > .cb-shot { max-width: 62rem; }
+.cb-shot { margin: 22px 0 6px; }
+.cb-shot img { width: 100%; height: auto; display: block; border: 1px solid var(--line-2); border-radius: 8px; background: var(--card); }
+.cb-shot figcaption { font-size: 14px; line-height: 1.5; color: var(--muted); margin-top: 8px; max-width: 46rem; }
+.cb-shot-phone { max-width: 390px !important; }
+.cb-code { margin: 12px 0 6px; padding: 14px 16px; overflow-x: auto; background: var(--paper-2); border: 1px solid var(--line); border-radius: 8px; font: 13.5px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 2; }
+.cb-cap { font-size: 14px; color: var(--muted); margin: 4px 0 18px; }
+.cb-shot-scroll { overflow-x: auto; }
+@media (max-width: 760px) { .cb-shot-scroll img { width: 900px; max-width: none; } }
+.cb-stamp { font-size: 14.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; margin-top: 34px; }
+.cb-shot-card { max-width: 256px !important; }
+</style>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a69d7469238f42fa90186f68b7e41f23"}'></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"Character AI export viewer","item":"https://peakappsstudio.com/character-ai-export-viewer/"},{"@type":"ListItem","position":3,"name":"Move to Janitor AI","item":"https://peakappsstudio.com/character-ai-export-viewer/janitor-ai/"}]},{"@type":"Article","headline":"Import your Character.AI characters into Janitor AI","description":"Janitor AI imports a character from a Tavern PNG card. Make one from your Character.AI data export, choose it as the image, and see what happens to your chats.","dateModified":"2026-10-28","datePublished":"2026-10-22","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio"},"mainEntityOfPage":"https://peakappsstudio.com/character-ai-export-viewer/janitor-ai/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I import a character into Janitor AI?","acceptedAnswer":{"@type":"Answer","text":"Click Create a Character, choose a Tavern PNG card in the Image field, and click YES when Janitor AI asks whether to import the image’s information. Then check the fields: Janitor AI requires a Personality and at least one Initial message."}},{"@type":"Question","name":"Can I import a Character.AI chat into Janitor AI?","acceptedAnswer":{"@type":"Answer","text":"No. Janitor AI has no chat import, so a moved character starts a new chat. Keep the old chats readable in Chatbound, put a short summary of the story in the chat’s Chat Memory, or use SillyTavern or Perchance, which import chat files."}},{"@type":"Question","name":"Do I need CAI Tools or another browser extension?","acceptedAnswer":{"@type":"Answer","text":"No. Extensions copy characters from the Character.AI website while you are logged in, so they only work while the site and your account are up. Chatbound reads the export file you downloaded, so it works from the file alone. CAI Tools or the export compares the two."}},{"@type":"Question","name":"Why is Personality empty after the import?","acceptedAnswer":{"@type":"Answer","text":"Because the character was made by someone else, or its description was empty. The export only has definitions for characters your account created. Write a short Personality in Janitor AI, or type a description in Chatbound before saving the card."}},{"@type":"Question","name":"Can I import the JSON card instead of the PNG?","acceptedAnswer":{"@type":"Answer","text":"Not in Janitor AI’s creator: it reads the card from the image you choose, so use the PNG. The JSON card is for apps that take a file, such as SillyTavern and Sakura.fm."}},{"@type":"Question","name":"Does Janitor AI or Chatbound see my export?","acceptedAnswer":{"@type":"Answer","text":"Chatbound opens the export in your browser and sends it nowhere. Janitor AI only receives the PNG card you upload, like any character image."}},{"@type":"Question","name":"Is Chatbound made by Janitor AI or Character.AI?","acceptedAnswer":{"@type":"Answer","text":"No. Chatbound is an independent tool by Peak Apps Studio. It is not affiliated with Character Technologies, Janitor AI or SillyTavern."}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"Character AI export viewer","item":"https://peakappsstudio.com/character-ai-export-viewer/"},{"@type":"ListItem","position":3,"name":"Move to Janitor AI","item":"https://peakappsstudio.com/character-ai-export-viewer/janitor-ai/"}]},{"@type":"Article","headline":"Import your Character.AI characters into Janitor AI","description":"Janitor AI imports a character from a Tavern PNG card. Make one from your Character.AI data export, choose it as the image, and see what happens to your chats.","dateModified":"2026-12-08","datePublished":"2026-10-22","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio"},"mainEntityOfPage":"https://peakappsstudio.com/character-ai-export-viewer/janitor-ai/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I import a character into Janitor AI?","acceptedAnswer":{"@type":"Answer","text":"Click Create a Character, choose a Tavern PNG card in the Image field, and click YES when Janitor AI asks whether to import the image’s information. Then check the fields: Janitor AI requires a Personality and at least one Initial message."}},{"@type":"Question","name":"Can I import a Character.AI chat into Janitor AI?","acceptedAnswer":{"@type":"Answer","text":"No. Janitor AI has no chat import, so a moved character starts a new chat. Keep the old chats readable in Chatbound, put a short summary of the story in the chat’s Chat Memory, or use SillyTavern or Perchance, which import chat files."}},{"@type":"Question","name":"Do I need CAI Tools or another browser extension?","acceptedAnswer":{"@type":"Answer","text":"No. Extensions copy characters from the Character.AI website while you are logged in, so they only work while the site and your account are up. Chatbound reads the export file you downloaded, so it works from the file alone. CAI Tools or the export compares the two."}},{"@type":"Question","name":"Why is Personality empty after the import?","acceptedAnswer":{"@type":"Answer","text":"Because the character was made by someone else, or its description was empty. The export only has definitions for characters your account created. Write a short Personality in Janitor AI, or type a description in Chatbound before saving the card."}},{"@type":"Question","name":"Can I import the JSON card instead of the PNG?","acceptedAnswer":{"@type":"Answer","text":"Not in Janitor AI’s creator: it reads the card from the image you choose, so use the PNG. The JSON card is for apps that take a file, such as SillyTavern and Sakura.fm."}},{"@type":"Question","name":"Does Janitor AI or Chatbound see my export?","acceptedAnswer":{"@type":"Answer","text":"Chatbound opens the export in your browser and sends it nowhere. Janitor AI only receives the PNG card you upload, like any character image."}},{"@type":"Question","name":"Is Chatbound made by Janitor AI or Character.AI?","acceptedAnswer":{"@type":"Answer","text":"No. Chatbound is an independent tool by Peak Apps Studio. It is not affiliated with Character Technologies, Janitor AI or SillyTavern."}},{"@type":"Question","name":"What is a Tavern PNG card?","acceptedAnswer":{"@type":"Answer","text":"A PNG picture with a character’s data stored inside it as text. In the Character Card V2 format the data is JSON, base64-encoded, in a PNG text chunk named chara. The picture is an ordinary image. Chatbound’s cards in our 8 December test were 512 by 768 pixels and about 25 to 29 KB."}},{"@type":"Question","name":"Can I read what is inside a card PNG?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Python script on this page prints the JSON stored in a card. We ran it only on cards Chatbound made, not on cards from other sites, so treat it as a way to look inside a Chatbound card first."}},{"@type":"Question","name":"Can Chatbound download or extract a character from Janitor AI?","acceptedAnswer":{"@type":"Answer","text":"No. Chatbound reads the data export that Character.AI emails you and makes cards from it. It doesn’t log in to Janitor AI or any other site, so it can’t download a character from one. It only goes the other way: from your Character.AI export to a card you can import into Janitor AI."}}]}]}
 </script>
 <script src="/assets/pro-source.js" data-campaign="character-ai-export-viewer" defer></script>
 </head>
@@ -674,7 +687,7 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
 <tr><td>Nothing (Character.AI has no such fields)</td><td>Personality and scenario, empty</td><td>Bio and Scenario stay empty</td></tr>
 <tr><td>No picture</td><td>The card’s picture</td><td>The character’s image</td></tr>
 </tbody></table></div>
-<p>Janitor AI reads the card’s original, older set of fields first. In that set it puts the card’s description into <b>Personality</b>, the field it sends to the AI, which is where a Character.AI description belongs. Chatbound writes those older fields next to the Character Card V2 ones for this reason, with the same text in both.</p>
+<p>Janitor AI reads the card’s original, older set of fields first. In that set it puts the card’s description into <b>Personality</b>, the field Janitor AI uses to tell the model who the character is, which is where a Character.AI description belongs. Chatbound writes those older fields next to the Character Card V2 ones for this reason, with the same text in both.</p>
 <p>A Character.AI definition often holds sample dialogue, so it goes to Example dialogs. If yours is mostly a description of the character, move it into Personality after the import.</p>
 <h2>Characters you didn’t create</h2>
 <p>The export only defines the characters your account made. For a character someone else made, it holds just your chats with it, and no field even says which character a chat was with. Chatbound groups the chats that open with the same greeting, and the card it makes holds the name you type and that greeting as the initial message.</p>
@@ -693,6 +706,81 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
 <li>The export has no character pictures, lorebooks or alternate greetings, so none come over.</li>
 </ul>
 <p class="cb-src">Sources: Janitor AI’s character creator at janitorai.com, its interface text and the code that reads an imported image (checked 22 October 2026; you need an account to open it); <a href="https://github.com/malfoyslastname/character-card-spec-v2" rel="noopener">Character Card V2 specification</a>; <a href="https://aiinsightsnews.net/how-to-export-character-ai-chat/" rel="noopener">AIInsightsNews, “How to Export Character AI Chat in 2026”</a>, a hands-on account with screenshots of the email and the ZIP (25 May 2026, checked 21 October 2026).</p>
+<h2 id="example">Example: the card Chatbound made for a made-up character</h2>
+<p>We made this card from an export of our own (an invented account, described on the <a href="/character-ai-export-viewer/#example">main page</a>) for an invented character: Ash Calloway, a night pharmacist who solves crosswords. On 8 December 2026 we opened the export in Chatbound, chose Ash Calloway in the <b>Move to another app</b> tab, clicked <b>Save the card (PNG)</b> and then <b>Card as JSON</b>. Where each field of <code>character.json</code> comes from is in <a href="/character-ai-export-viewer/whats-in-the-export/">what’s in the Character.AI export</a>.</p>
+<figure class="cb-shot"><div class="cb-shot-scroll" tabindex="0" role="group" aria-label="Screenshot, scrolls sideways on a narrow screen"><img src="/character-ai-export-viewer/janitor-ai/img/example-card-fields.webp" width="1184" height="910" loading="lazy" decoding="async" alt="The Move to another app tab for Ash Calloway: the lettered card picture on the left and the table On the card with name, description, first message, example messages, creator’s notes and the empty personality and scenario"></div><figcaption>The Move to another app tab for Ash Calloway. The table is what goes on the card, field by field.</figcaption></figure>
+<p>The PNG it saved is 512 by 768 pixels and 26,244 bytes. This is its picture at half size: the export has no character pictures, so Chatbound draws a plain lettered one.</p>
+<figure class="cb-shot cb-shot-card"><img src="/character-ai-export-viewer/janitor-ai/img/example-card-picture.webp" width="256" height="384" loading="lazy" decoding="async" alt="The card picture Chatbound drew for Ash Calloway: a dark red cover with a large gold letter A and the name Ash Calloway"><figcaption>The card’s picture, as saved.</figcaption></figure>
+<h3>What is inside the PNG</h3>
+<p>A Tavern card is an ordinary PNG with the character’s data stored in it as text. The Character Card V2 specification puts it in a text chunk named <code>chara</code>, as base64-encoded JSON. This short Python script reads it. We ran it on the card above with Python 3.11:</p>
+<pre class="cb-code" tabindex="0"><code>import base64
+import json
+import struct
+import sys
+
+data = open(sys.argv[1], "rb").read()
+assert data[:8] == b"\x89PNG\r\n\x1a\n", "not a PNG"
+pos = 8
+while pos &lt; len(data):
+    length, kind = struct.unpack("&gt;I4s", data[pos:pos + 8])
+    body = data[pos + 8:pos + 8 + length]
+    if kind == b"tEXt":
+        key, _, value = body.partition(b"\x00")
+        if key == b"chara":
+            print(json.dumps(json.loads(base64.b64decode(value)), indent=2, ensure_ascii=False))
+            break
+    pos += 12 + length
+else:
+    sys.exit("no chara chunk in this PNG")</code></pre>
+<p>It printed the whole card:</p>
+<pre class="cb-code" tabindex="0"><code>{
+  "name": "Ash Calloway",
+  "description": "Works the night counter at a small pharmacy, loves crosswords and bad coffee, never gives medical advice.",
+  "personality": "",
+  "scenario": "",
+  "first_mes": "Night shift at the pharmacy is quiet, so I do crosswords. *Ash slides a half-finished grid across the counter.* Eight letters, \"a stubborn kind of patience\". Any ideas?",
+  "mes_example": "{{user}}: I cannot sleep.\n{{char}}: Then you are in good company. Pull up a stool and help me with fourteen across.",
+  "spec": "chara_card_v2",
+  "spec_version": "2.0",
+  "data": {
+    "name": "Ash Calloway",
+    "description": "Works the night counter at a small pharmacy, loves crosswords and bad coffee, never gives medical advice.",
+    "personality": "",
+    "scenario": "",
+    "first_mes": "Night shift at the pharmacy is quiet, so I do crosswords. *Ash slides a half-finished grid across the counter.* Eight letters, \"a stubborn kind of patience\". Any ideas?",
+    "mes_example": "{{user}}: I cannot sleep.\n{{char}}: Then you are in good company. Pull up a stool and help me with fourteen across.",
+    "creator_notes": "Night pharmacist who solves crosswords",
+    "system_prompt": "",
+    "post_history_instructions": "",
+    "alternate_greetings": [],
+    "tags": [],
+    "creator": "",
+    "character_version": "",
+    "extensions": {
+      "chatbound": {
+        "source": "Character.AI data export",
+        "converted": "2026-12-08",
+        "created": "2025-06-18 22:10:00.000000+00:00",
+        "updated": "2025-06-18 22:10:00.000000+00:00"
+      }
+    }
+  }
+}</code></pre>
+<p>The text appears twice: in the older top-level fields (<code>name</code>, <code>description</code>, <code>personality</code>, <code>scenario</code>, <code>first_mes</code>, <code>mes_example</code>) and again under <code>data</code>, the Character Card V2 layout. We checked that name, description, first message and example messages are identical in both places, which is what lets Janitor AI, reading the older fields first, get the same description as an app that reads <code>data</code>. We also compared the card in the PNG with the JSON card saved from the same screen: they are equal.</p>
+<h3>A card for a character you didn’t create</h3>
+<p>The third entry in our example is a character the account didn’t make. The export holds only a chat with it, which opens with “A bell rings over the door of the Rusty Anchor…”. The tab listed it as “Unnamed character”, so we typed a name and one line of description ourselves and saved the card:</p>
+<div class="table-wrap"><table class="cb-table cb-stack">
+<thead><tr><th scope="col">Field on the card</th><th scope="col">What it held</th></tr></thead>
+<tbody>
+<tr><td><code>name</code></td><td data-label="What it held">Innkeeper of the Rusty Anchor (typed by us)</td></tr>
+<tr><td><code>description</code></td><td data-label="What it held">Keeper of a harbour inn, gruff and generous, pays for stories with a bed. (typed by us)</td></tr>
+<tr><td><code>first_mes</code></td><td data-label="What it held">The chat’s opening message, copied exactly</td></tr>
+<tr><td><code>mes_example</code>, <code>creator_notes</code>, <code>personality</code>, <code>scenario</code></td><td data-label="What it held">Empty</td></tr>
+</tbody></table></div>
+<p>The description is what Janitor AI reads into Personality, which it requires, so type one before you save the card of a character you didn’t create. With none typed, the card’s description is empty and you would write the Personality in Janitor AI instead.</p>
+<h2 id="tested">What we checked on 8 December 2026, and what we couldn’t</h2>
+<p>Checked with Playwright 1.63.0 driving headless Chromium 156.0.8078.4 on Windows 11, against a local copy of this site: saving the card as PNG and as JSON for a character the account created and for one made from a chat alone, and decoding the PNG as shown above.</p>
+<p>Not checked: the import into Janitor AI. Creating a character there needs an account and a security check, and we have not imported these cards ourselves. The steps, the field table and the limits above come from Janitor AI’s character creator as we read it on 22 October 2026, and Janitor AI may have changed since. We also have not tried the script on a card downloaded from Janitor AI or another site, only on the cards Chatbound made. If an import behaves differently from what this page says, write to <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
 <section class="cb-faq" aria-labelledby="faq-h">
 <h2 id="faq-h">Questions</h2>
 <details><summary>How do I import a character into Janitor AI?</summary><p>Click <b>Create a Character</b>, choose a Tavern PNG card in the <b>Image</b> field, and click <b>YES</b> when Janitor AI asks whether to import the image’s information. Then check the fields: Janitor AI requires a Personality and at least one Initial message.</p></details>
@@ -702,7 +790,11 @@ body.cb .cb-btn-gilt:hover { background: #f5cd6a; color: var(--gilt-ink); }
 <details><summary>Can I import the JSON card instead of the PNG?</summary><p>Not in Janitor AI’s creator: it reads the card from the image you choose, so use the PNG. The JSON card is for apps that take a file, such as SillyTavern and Sakura.fm.</p></details>
 <details><summary>Does Janitor AI or Chatbound see my export?</summary><p>Chatbound opens the export in your browser and sends it nowhere. Janitor AI only receives the PNG card you upload, like any character image.</p></details>
 <details><summary>Is Chatbound made by Janitor AI or Character.AI?</summary><p>No. Chatbound is an independent tool by Peak Apps Studio. It is not affiliated with Character Technologies, Janitor AI or SillyTavern.</p></details>
+<details><summary>What is a Tavern PNG card?</summary><p>A PNG picture with a character’s data stored inside it as text. In the Character Card V2 format the data is JSON, base64-encoded, in a PNG text chunk named chara. The picture is an ordinary image. Chatbound’s cards in our 8 December test were 512 by 768 pixels and about 25 to 29 KB.</p></details>
+<details><summary>Can I read what is inside a card PNG?</summary><p>Yes. The Python script on this page prints the JSON stored in a card. We ran it only on cards Chatbound made, not on cards from other sites, so treat it as a way to look inside a Chatbound card first.</p></details>
+<details><summary>Can Chatbound download or extract a character from Janitor AI?</summary><p>No. Chatbound reads the data export that Character.AI emails you and makes cards from it. It doesn’t log in to Janitor AI or any other site, so it can’t download a character from one. It only goes the other way: from your Character.AI export to a card you can import into Janitor AI.</p></details>
 </section>
+<p class="cb-stamp">Last updated 8 December 2026. Made and tested by Peak Apps Studio, an independent studio (<a href="/about/">about the studio</a>). To report a mistake, write to <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
 </div>
 </article>
 </main>
