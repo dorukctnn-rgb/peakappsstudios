@@ -369,13 +369,26 @@ html[lang="de"] .sr-page :is(h1, h2, h3, .lede, td, th, .sr-field > span, .sr-fa
   {"@type":"Question","name":"How high should the steering wheel be?","acceptedAnswer":{"@type":"Answer","text":"Asetek: around chest to shoulder height, with your shoulders relaxed and your elbows slightly bent; Qubic puts a GT wheel's centre near the base of the neck. Fanatec gives 90 to 120 degrees at the elbow. In a formula position the wheel may sit higher relative to the torso. The tool also checks that the rim and the wheel deck clear your thighs and knees."}},
   {"@type":"Question","name":"Is a 2x4 sim rig strong enough for a direct drive wheel?","acceptedAnswer":{"@type":"Answer","text":"No published figure says how stiff a wheel deck must be. Asetek warns that a direct drive base's stronger force feedback can expose flex in a setup. The tool braces the deck (posts, braces and an apron in wood; 40 x 80 posts with a cross bar in aluminium) and asks you to grip the rim and twist hard once it is built. The 2x4 rig, step by step"}},
   {"@type":"Question","name":"Does the tool know my wheel base's bolt pattern?","acceptedAnswer":{"@type":"Answer","text":"No. It stores no maker's bolt pattern. A diagram shows how to measure the holes under your base, pedals and shifter, and the plates and the DXF files use exactly what you type; until you tick measured, the checks say the pattern is an example. Cutting the plates"}},
-  {"@type":"Question","name":"Is anything I enter sent to a server?","acceptedAnswer":{"@type":"Answer","text":"No. The design, the checks and the 3D model are worked out in your browser. The share link keeps the design after the # sign, which browsers do not send to servers. If you buy Pro, only the licence key is sent to Gumroad to check it. We count page visits with Cloudflare Web Analytics: no cookies, no personal data, and never your files. When you click a Pro button, a counter of our own adds one to a daily total for this tool, with the page and the kind of site that sent you: no cookies, no personal data, no IP address kept, and never your files."}}
+  {"@type":"Question","name":"Is anything I enter sent to a server?","acceptedAnswer":{"@type":"Answer","text":"No. The design, the checks and the 3D model are worked out in your browser. The share link keeps the design after the # sign, which browsers do not send to servers. If you buy Pro, only the licence key is sent to Gumroad to check it. We count page visits with Cloudflare Web Analytics: no cookies, no personal data, and never your files. When you click a Pro button, a counter of our own adds one to a daily total for this tool, with the page and the kind of site that sent you: no cookies, no personal data, no IP address kept, and never your files."}},
+  {"@type":"Question","name":"What does a sim rig designer do?","acceptedAnswer":{"@type":"Answer","text":"It turns your height, your seat, your wheel base, your pedals and your screens into a 3D rig and a shopping list. This one runs in the browser, is free to use, checks your knee, hip and elbow angles against published driving-posture studies, and lists the boards, brackets and bolts to buy. It does not cut anything for you: Pro adds the cutting diagrams, the DXF plate files and a build plan as a PDF."}},
+  {"@type":"Question","name":"What do I need to build a 2x4 sim rig?","acceptedAnswer":{"@type":"Answer","text":"It depends on the driver and the gear. For the example above, a rig for a 5 ft 3 in driver with a belt drive wheel base and one screen, the tool lists 7 boards of 2x4 in 8 ft lengths, 1 sheet of 4 x 8 ft plywood, 207 screws 3 in wood screws, and the bolts for the seat bars, the screen bracket and the gear plates. Enter your own height and gear to get your list; DIY sim rig plans in 2x4 gives every piece and its length for a different driver."}}
  ]}
 ]}
 </script>
 <script src="/assets/pro-source.js" data-campaign="sim-rig-designer" async></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a69d7469238f42fa90186f68b7e41f23"}'></script>
 <meta name="peak-pay" content="sim-rig-designer">
+<style>
+.seo-ex h3{margin:28px 0 8px;font-size:1.1rem}
+.seo-ex>p,.seo-ex li{max-width:80ch}
+.seo-ex ol,.seo-ex ul{margin:10px 0 0;padding-left:22px;display:grid;gap:8px}
+.seo-ex ol{list-style:decimal}
+.seo-ex ul{list-style:disc}
+.seo-ex table{margin:10px 0 8px}
+.seo-ex .seo-note,.seo-ex .seo-updated{color:var(--ink-2);font-size:14.5px;max-width:80ch}
+.seo-ex .seo-note{margin:10px 0 0}
+.seo-ex .seo-updated{margin:22px 0 0}
+</style>
 </head>
 <body class="sr-page" style="--accent:#6a2ee8">
 <a class="skip" href="#main">Skip to content</a>
@@ -661,6 +674,92 @@ html[lang="de"] .sr-page :is(h1, h2, h3, .lede, td, th, .sr-field > span, .sr-fa
   </section>
 
   <!-- @guides:start -->
+  <section class="sr-sec seo-ex" id="worked-example" aria-labelledby="worked-example-h">
+    <div class="sr-sec-head"><h2 id="worked-example-h">Example: a 5 ft 3 in driver, a belt drive wheel base and one 27 in screen</h2><p>Made with this page on 8 December 2026</p></div>
+    <p>This is a rig we designed ourselves with the tool above, so you can see what comes out. The driver is an example of our own, not a real person: 5 ft 3 in tall, with the inside leg left blank so the tool estimates it from the height. We chose a GT and road posture, a bucket seat on brackets, a belt drive wheel base, potentiometer pedals, no shifter or handbrake, one 27 in 16:9 monitor on its own stand, 2x4 lumber in 8 ft lengths, 23/32 in plywood for the decks and plates, and a room 7 ft by 8 ft.</p>
+    <figure class="sr-figure">
+      <img src="/sim-rig-designer/img/example-rig-5ft3-side-view.webp" width="771" height="790" alt="Side view of the example sim rig from the Sim Rig Designer: a seated driver 5 ft 3 in tall with the knee, hip and elbow angles drawn, the wheel deck, the pedal deck and a screen on its stand" loading="lazy" decoding="async">
+      <figcaption>The tool's side view of the example, from a screenshot of our run, with the angles drawn. The counts read 12 fit, 1 to check, 0 fail. <a href="/sim-rig-designer/#prefill=eyJ2IjoxLCJidWlsZCI6Indvb2QiLCJ1bml0cyI6ImltcGVyaWFsIiwic3R5bGUiOiJndCIsIm5hbWUiOiJFeGFtcGxlOiAyeDQgcmlnIGZvciBhIDUgZnQgMyBpbiBkcml2ZXIiLCJkcml2ZXIiOnsiaCI6MTYwMC4yfSwiZ2VhciI6eyJiYXNlIjoiYmVsdCIsInBlZGFscyI6InBvdCIsInNoaWZ0ZXIiOmZhbHNlfSwic2NyZWVuIjp7InNpemUiOjI3fSwicmlnIjp7InNlYXRIIjo0NTAsImgzMCI6MzA1LCJsNTMiOjYwMywiZGVjayI6NCwid2hlZWxVcCI6MzkyLCJ3aGVlbFJlYWNoIjozMzMsInNjcmVlbkRpc3QiOjgwNH19">Open this design in the tool</a>.</figcaption>
+    </figure>
+    <p>The one-line summary the tool gives for this design reads: GT and road 2x4 wood rig for a driver 5 ft 3 in tall, bucket seat, belt or gear base, a 27 in screen. Its knee angle at rest is 117 degrees, the hip 96 degrees and the elbow 105 degrees at 9 and 3 o'clock, all inside the ranges the posture studies give. For the same figures at other heights see <a href="/sim-rig-designer/sim-racing-cockpit-dimensions/">cockpit dimensions by height</a>.</p>
+    <h3>The fit it worked out</h3>
+    <p>These are the dimensions people look for when they search for cockpit plans. They belong to this body and these pedals; they are not a standard to copy for someone else.</p>
+    <table class="sr-table" aria-label="The fit the tool worked out">
+      <caption>Fitted by the tool. You can overwrite any of these in the "Positions" section, under "Fit the rig to me".</caption>
+      <thead><tr><th scope="col">Measure</th><th scope="col" class="num">Value</th></tr></thead>
+      <tbody>
+        <tr><td><b>Hip point above the floor</b></td><td data-h="Value" class="num">17 11/16 in</td></tr>
+        <tr><td><b>Seat back from upright</b></td><td data-h="Value" class="num">18 degrees</td></tr>
+        <tr><td><b>Heels forward of the hip (SAE L53)</b></td><td data-h="Value" class="num">23 3/4 in</td></tr>
+        <tr><td><b>Hip above the heels (SAE H30)</b></td><td data-h="Value" class="num">12 in</td></tr>
+        <tr><td><b>Pedal deck angle</b></td><td data-h="Value" class="num">4 degrees</td></tr>
+        <tr><td><b>Wheel forward of the hip</b></td><td data-h="Value" class="num">13 1/8 in</td></tr>
+        <tr><td><b>Wheel centre above the hip</b></td><td data-h="Value" class="num">15 7/16 in</td></tr>
+        <tr><td><b>Wheel tilt from upright</b></td><td data-h="Value" class="num">18 degrees</td></tr>
+        <tr><td><b>Eyes to the screen</b></td><td data-h="Value" class="num">31 5/8 in</td></tr>
+        <tr><td><b>Screen centre above the eyes</b></td><td data-h="Value" class="num">0 in</td></tr>
+      </tbody>
+    </table>
+    <h3>What the checks said</h3>
+    <table class="sr-table" aria-label="Ten of the 15 rows the tool gave for this design. The other 5 are the knee at full brake, the eyes against the screen, the rim and the view, the field of view to set in the game and the wheel deck stiffness.">
+      <caption>Ten of the 15 rows the tool gave for this design. The other 5 are the knee at full brake, the eyes against the screen, the rim and the view, the field of view to set in the game and the wheel deck stiffness.</caption>
+      <thead><tr><th scope="col">Result</th><th scope="col">Check</th><th scope="col">Yours</th><th scope="col">Guide</th></tr></thead>
+      <tbody>
+        <tr><td class="sr-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fits</span></td><td><b>Seat back angle</b></td><td data-h="Yours">18 degrees from the vertical</td><td data-h="Guide">5 to 25 degrees</td></tr>
+        <tr><td class="sr-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fits</span></td><td><b>Heels against the seat (H30)</b></td><td data-h="Yours">Hip point 12 in above the heel</td><td data-h="Guide">127 to 405 mm (5 to 16 in)</td></tr>
+        <tr><td class="sr-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fits</span></td><td><b>Knee angle at rest</b></td><td data-h="Yours">117 degrees</td><td data-h="Guide">99 to 138 degrees; 100 to 120 for GT (Fanatec)</td></tr>
+        <tr><td class="sr-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fits</span></td><td><b>Hip angle (torso to thigh)</b></td><td data-h="Yours">96 degrees</td><td data-h="Guide">90 to 120 degrees</td></tr>
+        <tr><td class="sr-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fits</span></td><td><b>Ankle angle (shin to foot)</b></td><td data-h="Yours">95 degrees, pedal deck at 4 degrees</td><td data-h="Guide">80 to 113 degrees</td></tr>
+        <tr><td class="sr-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fits</span></td><td><b>Elbow angle</b></td><td data-h="Yours">105 degrees at 9 and 3 o'clock</td><td data-h="Guide">90 to 120 degrees</td></tr>
+        <tr><td class="sr-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fits</span></td><td><b>Wheel centre against the shoulder</b></td><td data-h="Yours">between chest and shoulder, 2 7/8 in under the shoulder</td><td data-h="Guide">Chest to shoulder height</td></tr>
+        <tr><td class="sr-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fits</span></td><td><b>Rim and deck over the legs</b></td><td data-h="Yours">4 7/8 in between the rim and your legs</td><td data-h="Guide">Clear of the thighs and knees</td></tr>
+        <tr><td class="sr-st st-check"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Check</span></td><td><b>Hole patterns</b></td><td data-h="Yours">Example patterns for the wheel, pedals</td><td data-h="Guide">Your own measurements</td></tr>
+        <tr><td class="sr-st st-fits"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fits</span></td><td><b>Fits your room</b></td><td data-h="Yours">4 ft 2 3/8 in by 25 1/4 in with the screen stand</td><td data-h="Guide">Your space: 7 ft by 8 ft</td></tr>
+      </tbody>
+    </table>
+    <p class="seo-note">The "Hole patterns" row stays at "check" on purpose: the tool knows no maker's bolt pattern, so the plates use example holes until you measure your own gear and tick "measured".</p>
+    <h3>Change one thing, watch the flags</h3>
+    <p>Then we changed one thing at a time and read the flags again. The tool does not stop you: it shows which angle or clearance went out of range and by how much, and the decision is yours.</p>
+    <table class="sr-table" aria-label="The same rig with one change each. The count is how many of the checks fit, need a look or fail.">
+      <caption>The same rig with one change each. The count is how many of the checks fit, need a look or fail.</caption>
+      <thead><tr><th scope="col">Change</th><th scope="col">Count</th><th scope="col">What moved</th></tr></thead>
+      <tbody>
+        <tr><td><b>Pedals set 5 in further from the seat</b></td><td data-h="Count">8 fit, 2 to check, 1 fails</td><td data-h="What moved"><span class="sr-st st-fail"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fail</span></span> <b>Knee angle at rest</b>: The pedals are out of reach (guide: 99 to 138 degrees)<br><span class="sr-st st-check"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Check</span></span> <b>Hip angle (torso to thigh)</b>: 123 degrees (guide: 90 to 120 degrees)</td></tr>
+        <tr><td><b>Seat back raised to 40 degrees from upright</b></td><td data-h="Count">9 fit, 3 to check, 1 fails</td><td data-h="What moved"><span class="sr-st st-check"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Check</span></span> <b>Seat back angle</b>: 40 degrees from the vertical (guide: 5 to 25 degrees)<br><span class="sr-st st-fail"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fail</span></span> <b>Elbow angle</b>: The wheel is out of reach (guide: 90 to 120 degrees)<br><span class="sr-st st-check"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Check</span></span> <b>Wheel centre against the shoulder</b>: 11/16 in above the shoulder (guide: Chest to shoulder height)</td></tr>
+        <tr><td><b>Wheel centre 6 in lower</b></td><td data-h="Count">10 fit, 2 to check, 1 fails</td><td data-h="What moved"><span class="sr-st st-check"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Check</span></span> <b>Wheel centre against the shoulder</b>: 3 1/8 in below the chest (guide: Chest to shoulder height)<br><span class="sr-st st-fail"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fail</span></span> <b>Rim and deck over the legs</b>: The rim sits 1 1/8 in into your legs (guide: Clear of the thighs and knees)</td></tr>
+        <tr><td><b>Room cut to 4 ft by 3 ft 4 in</b></td><td data-h="Count">11 fit, 1 to check, 1 fails</td><td data-h="What moved"><span class="sr-st st-fail"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="f" d="M4 2.2h9.2l-1.9 3.1 1.9 3.1H4z" fill="currentColor"/></svg>Fail</span></span> <b>Fits your room</b>: 4 ft 2 3/8 in by 25 1/4 in with the screen stand (guide: Your space: 3 ft 4 in by 4 ft)</td></tr>
+      </tbody>
+    </table>
+    <h3>What to buy</h3>
+    <p>The list for this design has 9 lines. Prices are not on the page: type your own into the list and it adds them up. The cut list, the cutting diagrams and the plate files are in Pro; see <a href="/sim-rig-designer/diy-sim-rig-plans-wood/">DIY sim rig plans in 2x4</a> for every piece and its length.</p>
+    <table class="sr-table" aria-label="Everything the tool listed for the example">
+      <caption>Everything the tool listed for the example</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col" class="num">Quantity</th></tr></thead>
+      <tbody>
+        <tr><td><b>2x4 x 8 ft</b></td><td data-h="Quantity" class="num">7 boards</td></tr>
+        <tr><td><b>4 x 8 ft plywood, 23/32 in</b></td><td data-h="Quantity" class="num">1 sheet</td></tr>
+        <tr><td><b>Wood screws, 3 in</b></td><td data-h="Quantity" class="num">207 screws</td></tr>
+        <tr><td><b>Wood screws for the plates and panels, 1 1/2 in</b></td><td data-h="Quantity" class="num">16 screws</td></tr>
+        <tr><td><b>Wood glue</b></td><td data-h="Quantity" class="num">1 bottle</td></tr>
+        <tr><td><b>M8 bolts, washers and nyloc nuts through the seat bars</b></td><td data-h="Quantity" class="num">4 sets</td></tr>
+        <tr><td><b>A VESA bracket for the screen on the bar</b></td><td data-h="Quantity" class="num">1 bracket</td></tr>
+        <tr><td><b>Bolts, washers and nuts for the wheel deck plate (6.5 mm holes)</b></td><td data-h="Quantity" class="num">4 sets</td></tr>
+        <tr><td><b>Bolts, washers and nuts for the pedal plate (8.5 mm holes)</b></td><td data-h="Quantity" class="num">6 sets</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="sr-sec seo-ex" id="order-of-use" aria-labelledby="order-of-use-h">
+    <div class="sr-sec-head"><h2 id="order-of-use-h">From your height to a shopping list, in the order we used</h2></div>
+    <ol>
+      <li>Choose what you will build it from: wood (2x4 or 45 x 95 mm), 40-series aluminium, or a plywood wheel stand for use with a chair.</li>
+      <li>Enter your height. Leave the inside leg blank unless you have measured it barefoot, floor to crotch; the tool then estimates it.</li>
+      <li>Pick the posture (GT and road, formula, rally and truck) and the seat (bucket seat on brackets, car seat on sliders, office or gaming chair).</li>
+      <li>Say what gear you have, the wheel base, the rim, the pedals, a shifter and a handbrake, then the screens and the room you have.</li>
+      <li>Read the angles and the checks. If your body is not average, open "Positions", then "Fit the rig to me", and overwrite the numbers; the checks follow what you type.</li>
+      <li>Measure the bolt holes under your own gear, type them in and tick "measured" before you cut any plate. Then copy the share link or print the list.</li>
+    </ol>
+  </section>
+
   <section class="sr-sec" id="guides" aria-labelledby="guides-h">
     <h2 id="guides-h">Before you build</h2>
     <ul class="sr-guides">
@@ -695,7 +794,22 @@ html[lang="de"] .sr-page :is(h1, h2, h3, .lede, td, th, .sr-field > span, .sr-fa
       <details><summary>Is a 2x4 sim rig strong enough for a direct drive wheel?</summary><div class="answer"><p>No published figure says how stiff a wheel deck must be. Asetek warns that a direct drive base's stronger force feedback can expose flex in a setup. The tool braces the deck (posts, braces and an apron in wood; 40 x 80 posts with a cross bar in aluminium) and asks you to grip the rim and twist hard once it is built. <a href="/sim-rig-designer/diy-sim-rig-plans-wood/">The 2x4 rig, step by step</a></p></div></details>
       <details><summary>Does the tool know my wheel base's bolt pattern?</summary><div class="answer"><p>No. It stores no maker's bolt pattern. A diagram shows how to measure the holes under your base, pedals and shifter, and the plates and the DXF files use exactly what you type; until you tick measured, the checks say the pattern is an example. <a href="/sim-rig-designer/sim-rig-cnc-plans/">Cutting the plates</a></p></div></details>
       <details><summary>Is anything I enter sent to a server?</summary><div class="answer"><p>No. The design, the checks and the 3D model are worked out in your browser. The share link keeps the design after the # sign, which browsers do not send to servers. If you buy Pro, only the licence key is sent to Gumroad to check it. We count page visits with Cloudflare Web Analytics: no cookies, no personal data, and never your files. When you click a Pro button, a counter of our own adds one to a daily total for this tool, with the page and the kind of site that sent you: no cookies, no personal data, no IP address kept, and never your files.</p></div></details>
+      <details class="seo-added"><summary>What does a sim rig designer do?</summary><div class="answer"><p>It turns your height, your seat, your wheel base, your pedals and your screens into a 3D rig and a shopping list. This one runs in the browser, is free to use, checks your knee, hip and elbow angles against published driving-posture studies, and lists the boards, brackets and bolts to buy. It does not cut anything for you: Pro adds the cutting diagrams, the DXF plate files and a build plan as a PDF.</p></div></details>
+      <details class="seo-added"><summary>What do I need to build a 2x4 sim rig?</summary><div class="answer"><p>It depends on the driver and the gear. For the example above, a rig for a 5 ft 3 in driver with a belt drive wheel base and one screen, the tool lists 7 boards of 2x4 in 8 ft lengths, 1 sheet of 4 x 8 ft plywood, 207 screws 3 in wood screws, and the bolts for the seat bars, the screen bracket and the gear plates. Enter your own height and gear to get your list; <a href="/sim-rig-designer/diy-sim-rig-plans-wood/">DIY sim rig plans in 2x4</a> gives every piece and its length for a different driver.</p></div></details>
     </div>
+  </section>
+
+  <section class="sr-sec seo-ex" id="tested-limits" aria-labelledby="tested-limits-h">
+    <div class="sr-sec-head"><h2 id="tested-limits-h">What we tested, and what we did not</h2></div>
+    <p>On 8 December 2026 we opened a local copy of this page's files in Microsoft Edge 158.0.4370.61 (automated, headless, Windows 11) and loaded the example above from its share link. The checks, the fit numbers and the shopping list on this page are what the tool itself printed for that design, copied across. The four changes were set through the page's own script, one at a time, rather than typed key by key, so the typing in the form fields was not exercised in this run. The 3D view was drawn by a software renderer, so the screenshot shows that the scene builds and what it looks like, not how fast it runs on a graphics card.</p>
+    <ul>
+      <li>Not tested: a rig built from this list, or sat in. The quantities and angles are the tool's arithmetic from its own model; we have not built or driven this rig.</li>
+      <li>The body is modelled from your height with our own linear fit on the public ANSUR II data. A driver with unusually long legs or a short torso should compare the fit numbers with a tape measure and overwrite them.</li>
+      <li>Not tested: any wheel base, pedal set or shifter. The tool stores no maker's bolt pattern, which is why the hole pattern row stays at "check" until you measure your own gear.</li>
+      <li>Not tested: Safari, Firefox or a real phone for this example. The layout was checked at 1440 and 390 px wide in the same browser only.</li>
+      <li>The posture figures behind the checks (Porter and Gyi 1998, SAE J1100, and the makers' guides) were read on 14 October 2026. We did not read them again for this update.</li>
+    </ul>
+    <p class="seo-updated">Last updated 8 December 2026. Made by <a href="/about/">Peak Apps Studio</a>. To report a mistake, write to <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
   </section>
 
   <section class="sr-sec sr-sources" id="sources" aria-labelledby="sources-h">
