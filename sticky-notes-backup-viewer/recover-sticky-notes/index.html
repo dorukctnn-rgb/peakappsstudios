@@ -549,8 +549,20 @@ body.is-pro .pb-pro-tag::after { content: " \2713"; }
 }
 @media (max-width: 380px) { .pb-wall { grid-template-columns: minmax(0, 1fr); } }
 </style>
+<style data-extra="worked-example">
+.pb-body .pb-table-wrap { max-width: none; }
+.pb-body .pb-table caption { text-align: left; padding: 0 0 8px; caption-side: top; }
+.pb-body .pb-table td, .pb-body .pb-table th { overflow-wrap: break-word; }
+.pb-body .pb-table tbody th { white-space: normal; width: 34%; }
+.pb-body :not(pre) > code { overflow-wrap: anywhere; }
+.pb-shot { margin: 18px 0 24px; }
+.pb-shot img { display: block; width: 268px; max-width: 100%; height: auto; border: 1.5px solid var(--pb-ink); border-radius: 12px; background: #fff; }
+.pb-shot figcaption { margin-top: 8px; font-size: 14px; line-height: 1.5; color: var(--pb-ink-2); max-width: 72ch; }
+.pb-updated { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--pb-line); }
+@media (max-width: 640px) { .pb-body .pb-table td[data-label]::before { content: attr(data-label) ": "; font-weight: 700; } }
+</style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Sticky Notes disappeared after a Windows update or reset","description":"Your Sticky Notes are missing after an update, reset or new PC. What Microsoft says, where copies can still hide, and how to read them with a copied file.","inLanguage":"en","datePublished":"2026-11-05","dateModified":"2026-11-05","mainEntityOfPage":"https://peakappsstudio.com/sticky-notes-backup-viewer/recover-sticky-notes/","image":"https://peakappsstudio.com/sticky-notes-backup-viewer/img/og.png","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"Sticky Notes backup viewer","item":"https://peakappsstudio.com/sticky-notes-backup-viewer/"},{"@type":"ListItem","position":3,"name":"Notes gone after update","item":"https://peakappsstudio.com/sticky-notes-backup-viewer/recover-sticky-notes/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can deleted Sticky Notes be recovered?","acceptedAnswer":{"@type":"Answer","text":"Microsoft says deletion cannot be undone. A deleted note can linger in the plum.sqlite file as a row with a DeletedAt time or as text in unused pages, and Pro lists what it finds. Old data gets overwritten, so there is no promise."}},{"@type":"Question","name":"Where is Windows.old?","acceptedAnswer":{"@type":"Answer","text":"It is created on the system drive when Windows is upgraded and is removed after a while or by Disk Cleanup. If it is still there, look in the path above."}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Sticky Notes disappeared after a Windows update or reset","description":"Your Sticky Notes are missing after an update, reset or new PC. What Microsoft says, where copies can still hide, and how to read them with a copied file.","inLanguage":"en","datePublished":"2026-11-05","dateModified":"2026-12-08","mainEntityOfPage":"https://peakappsstudio.com/sticky-notes-backup-viewer/recover-sticky-notes/","image":"https://peakappsstudio.com/sticky-notes-backup-viewer/img/og.png","author":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"},"publisher":{"@type":"Organization","name":"Peak Apps Studio","url":"https://peakappsstudio.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://peakappsstudio.com/tools/"},{"@type":"ListItem","position":2,"name":"Sticky Notes backup viewer","item":"https://peakappsstudio.com/sticky-notes-backup-viewer/"},{"@type":"ListItem","position":3,"name":"Notes gone after update","item":"https://peakappsstudio.com/sticky-notes-backup-viewer/recover-sticky-notes/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can deleted Sticky Notes be recovered?","acceptedAnswer":{"@type":"Answer","text":"Microsoft says deletion cannot be undone. A deleted note can linger in the plum.sqlite file as a row with a DeletedAt time or as text in unused pages, and Pro lists what it finds. Old data gets overwritten, so there is no promise."}},{"@type":"Question","name":"Where is Windows.old?","acceptedAnswer":{"@type":"Answer","text":"It is created on the system drive when Windows is upgraded and is removed after a while or by Disk Cleanup. If it is still there, look in the path above."}},{"@type":"Question","name":"Should I keep using Sticky Notes while I try to get a note back?","acceptedAnswer":{"@type":"Answer","text":"No. In our test file, writing 10 new notes after a mass deletion cut what the search found from 34 of the 70 deleted notes to 21, and 80 new notes left nothing. Close the app, copy plum.sqlite, plum.sqlite-wal and plum.sqlite-shm to another drive and work on the copy."}},{"@type":"Question","name":"Can Peelback find a note I deleted by itself?","acceptedAnswer":{"@type":"Answer","text":"Not through the unused-space search, in our test: one note removed from the middle of a 140-note file left nothing for the search to read. A note that is only marked as deleted still sits in the table and shows under Show deleted notes. We do not know whether Sticky Notes removes rows at once or leaves them marked for a while."}}]}]}
 </script>
 <script src="/assets/pro-source.js" data-campaign="sticky-notes-backup-viewer" defer></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a69d7469238f42fa90186f68b7e41f23"}'></script>
@@ -582,7 +594,7 @@ body.is-pro .pb-pro-tag::after { content: " \2713"; }
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/tools/">Tools</a></li><li><a href="/sticky-notes-backup-viewer/">Sticky Notes backup viewer</a></li><li aria-current="page">Notes gone after update</li></ol></nav>
 <h1 id="h1">Sticky Notes disappeared after a Windows update or reset</h1>
 <p class="pb-lede">When Sticky Notes opens empty, the notes are usually not gone: the app is signed out, or it is a new profile. Work down this list before you decide they are lost.</p>
-<p class="pb-small pb-checked">Checked 5 November 2026</p>
+<p class="pb-small pb-checked">Checked 5 November 2026; Microsoft’s “Where did my Sticky Notes go?” page read again 8 December 2026</p>
 </div>
 <div class="pb-hero-card"><svg class="pb-art" viewBox="0 0 400 400" role="img" aria-labelledby="art-t"><title id="art-t">Peelback: a stack of coloured notes with a peeled corner and the file names plum.sqlite and StickyNotes.snt</title>
 <ellipse cx="200" cy="352" rx="150" ry="14" fill="#1b2233" opacity=".16"/>
@@ -604,7 +616,7 @@ body.is-pro .pb-pro-tag::after { content: " \2713"; }
 </div>
 </section>
 <article class="wrap pb-prose pb-guide-grid">
-<nav class="pb-toc" aria-label="On this page"><p class="pb-toc-title">On this page</p><ol><li><a href="#what-microsoft-says">What Microsoft says</a></li><li><a href="#what-to-try-in-this-order">What to try, in this order</a></li><li><a href="#what-no-tool-can-do">What no tool can do</a></li><li><a href="#faq-h">Questions</a></li></ol></nav>
+<nav class="pb-toc" aria-label="On this page"><p class="pb-toc-title">On this page</p><ol><li><a href="#what-microsoft-says">What Microsoft says</a></li><li><a href="#what-to-try-in-this-order">What to try, in this order</a></li><li><a href="#what-no-tool-can-do">What no tool can do</a></li><li><a href="#example-what-was-left-in-the-file-after-different-deletions">Example: seven deletions</a></li><li><a href="#what-to-do-before-you-press-anything">Before you press anything</a></li><li><a href="#what-we-ran-for-this-page-and-what-we-did-not">What we ran, and what we did not</a></li><li><a href="#faq-h">Questions</a></li></ol></nav>
 <div class="pb-body">
 <h2 id="what-microsoft-says">What Microsoft says</h2>
 <p>Microsoft lists the usual causes: you are signed out, the PC is new and not signed in, or you signed in with a different account than the one that synced the notes. Reinstalling the app and signing in with the same account brings synced notes back. Microsoft also states that deleting a note is permanent, and that if you never signed in, uninstalling or resetting the app deletes the local notes.</p>
@@ -619,11 +631,49 @@ body.is-pro .pb-pro-tag::after { content: " \2713"; }
 <h2 id="what-no-tool-can-do">What no tool can do</h2>
 <p>If the notes were local only, the app was reset, and no old copy of the file exists on any drive, there is nothing left to read. Peelback reads files you already have. It cannot rebuild a file that was overwritten.</p>
 <div class="pb-cta"><span>Have the file? Open it here: nothing is uploaded.</span> <a class="pb-btn pb-btn-go" href="/sticky-notes-backup-viewer/">Open plum.sqlite or StickyNotes.snt</a></div>
+
+<h2 id="example-what-was-left-in-the-file-after-different-deletions">Example: what was left in the file after different deletions</h2>
+<p>Microsoft says that deletion is permanent. For a copied file the honest answer is “sometimes”, and we measured how often. We built a <code>plum.sqlite</code> of our own (140 invented notes, 73,728 bytes, 4,096-byte pages) with Node’s built-in SQLite, deleted notes from copies of it in seven ways, and opened each copy in <a href="/sticky-notes-backup-viewer/">Peelback</a> on December 8, 2026. The middle column is the page’s count when the file opens; the last is what the button <strong>Look for deleted notes</strong> said.</p>
+<div class="pb-table-wrap"><table class="pb-table">
+<caption class="pb-small">Seven deletions in test copies, and what the free search found (headless Microsoft Edge 158.0.4370.61)</caption>
+<thead><tr><th scope="col">What we did to the copy</th><th scope="col">Notes opened</th><th scope="col">Look for deleted notes said</th></tr></thead>
+<tbody>
+<tr><th scope="row">Gave 3 notes a deleted time and left the rows in the table</th><td data-label="Notes opened">137, and 140 with <em>Show deleted notes</em></td><td data-label="Look for deleted notes said">“Nothing readable was found in unused space.” The three were never in unused space: the switch lists them, the search does not.</td></tr>
+<tr><th scope="row">Removed 70 notes in one go (the 30th to the 99th), wrote nothing afterwards</th><td data-label="Notes opened">70</td><td data-label="Look for deleted notes said">“34 deleted notes found in unused space.” Those were notes 66 to 99; the first 36 were not found.</td></tr>
+<tr><th scope="row">Removed one note from the middle</th><td data-label="Notes opened">139</td><td data-label="Look for deleted notes said">“Nothing readable was found in unused space.”</td></tr>
+<tr><th scope="row">Removed the 70, then compacted the file (VACUUM)</th><td data-label="Notes opened">70, in a file that shrank to 45,056 bytes</td><td data-label="Look for deleted notes said">Nothing found.</td></tr>
+<tr><th scope="row">Removed the 70 with secure_delete on (SQLite zeroes what it deletes)</th><td data-label="Notes opened">70</td><td data-label="Look for deleted notes said">Nothing found.</td></tr>
+<tr><th scope="row">Removed the 70, then wrote 10 new notes</th><td data-label="Notes opened">80</td><td data-label="Look for deleted notes said">“21 deleted notes found in unused space.”</td></tr>
+<tr><th scope="row">Removed the 70, then wrote 80 new notes</th><td data-label="Notes opened">150</td><td data-label="Look for deleted notes said">Nothing found.</td></tr>
+</tbody></table></div>
+<p>Three things follow. A deleted time is not the same as gone: rows that are only marked deleted come back with <em>Show deleted notes</em>, not with the search. A mass deletion left part of the text readable (34 of 70; we did not trace why the earlier 36 were gone). And everything written to the file afterwards eats into that: 10 new notes took the find from 34 down to 21, and 80 new notes left nothing.</p>
+<figure class="pb-shot"><img src="/sticky-notes-backup-viewer/recover-sticky-notes/img/peelback-deleted-notes-found.webp" width="268" height="258" alt="The Deleted notes box of Peelback after the search: the button Look for deleted notes and the line saying 21 deleted notes were found in unused space, the first 2 shown." loading="lazy" decoding="async"><figcaption>The box after the search on the “10 new notes” copy. The free search shows the first 2 of what it finds; the rest need Pro.</figcaption></figure>
+
+<h2 id="what-to-do-before-you-press-anything">What to do before you press anything</h2>
+<ol>
+<li><strong>Close Sticky Notes and stop using it on that profile.</strong> In our copies, the more was written after the deletion, the less could be found.</li>
+<li><strong>Copy the files first.</strong> Take <code>plum.sqlite</code>, <code>plum.sqlite-wal</code> and <code>plum.sqlite-shm</code> together to another drive (<a href="/sticky-notes-backup-viewer/backup-location/">where they live</a>) and work on the copy only.</li>
+<li><strong>Open the copy and tick Show deleted notes first.</strong> That lists rows that are only marked deleted.</li>
+<li><strong>Then press Look for deleted notes.</strong> Search for a word you remember; the finds carry the tag <em>Found in unused space</em>.</li>
+</ol>
+<p>The search reads only whole pages that SQLite has put on its list of unused pages, and it takes a row for a note when its text starts with the block marker the app writes (<code>\id=</code> and a code) on each line. A page that was reused, zeroed or compacted leaves nothing to read. How the file is built is in <a href="/sticky-notes-backup-viewer/open-plum-sqlite/">the plum.sqlite guide</a>.</p>
+
+<h2 id="what-we-ran-for-this-page-and-what-we-did-not">What we ran for this page, and what we did not</h2>
+<p>All runs were on a local copy of the Peelback page in headless Microsoft Edge 158.0.4370.61 on Windows 11, on December 8, 2026. The seven files were written by Node 22’s built-in SQLite (version 3.51.3, in WAL mode like the Sticky Notes file, other settings left at their defaults except where the table says otherwise), not by Sticky Notes.</p>
+<ul>
+<li><strong>We do not know how Sticky Notes deletes.</strong> We did not check when it removes a row after marking it, whether it compacts the file, or which SQLite settings it uses. The VACUUM and secure_delete rows are stress cases, not a description of the app.</li>
+<li><strong>No file from a real PC after an update or a reset,</strong> and no Windows.old folder, were tested.</li>
+<li>The free search shows only 2 of the notes it finds, so we read the other 32 of the 34 only through the reader code run in Node; the Pro buttons were not pressed.</li>
+<li>Only Edge on Windows was used.</li>
+</ul>
+<p class="pb-small pb-updated">Last updated December 8, 2026. Made by Peak Apps Studio (<a href="/about/">about us</a>). To correct something on this page, write to <a href="mailto:info@peakappsstudio.com">info@peakappsstudio.com</a>.</p>
 </div>
 <div class="pb-guide-more">
 <section class="pb-faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions</h2>
 <details><summary>Can deleted Sticky Notes be recovered?</summary><p>Microsoft says deletion cannot be undone. A deleted note can linger in the plum.sqlite file as a row with a DeletedAt time or as text in unused pages, and Pro lists what it finds. Old data gets overwritten, so there is no promise.</p></details>
 <details><summary>Where is Windows.old?</summary><p>It is created on the system drive when Windows is upgraded and is removed after a while or by Disk Cleanup. If it is still there, look in the path above.</p></details>
+<details><summary>Should I keep using Sticky Notes while I try to get a note back?</summary><p>No. In our test file, writing 10 new notes after a mass deletion cut what the search found from 34 of the 70 deleted notes to 21, and 80 new notes left nothing. Close the app, copy plum.sqlite, plum.sqlite-wal and plum.sqlite-shm to another drive and work on the copy.</p></details>
+<details><summary>Can Peelback find a note I deleted by itself?</summary><p>Not through the unused-space search, in our test: one note removed from the middle of a 140-note file left nothing for the search to read. A note that is only marked as deleted still sits in the table and shows under Show deleted notes. We do not know whether Sticky Notes removes rows at once or leaves them marked for a while.</p></details>
 </section>
 <section class="pb-sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ul>
 <li><a href="https://support.microsoft.com/en-US/Windows/Apps/StickyNotes/where-did-my-sticky-notes-go">Microsoft Support: Where did my Sticky Notes go?</a></li>
