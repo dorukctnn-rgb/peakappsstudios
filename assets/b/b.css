@@ -78,6 +78,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-o
 .c:nth-child(odd) { --r: -8deg; }
 @keyframes kin { from { --k: 0; } to { --k: 1; } }
 .hero .sub { max-width: 34em; margin: 26px auto 0; font-size: clamp(16px, 1.3vw, 19px); font-weight: 500; animation: rise .8s .9s both; }
+.hero .sub a { color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; pointer-events: auto; }
 .hero .cta { margin-top: 26px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; pointer-events: auto; animation: rise .8s 1.05s both; }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
 
@@ -332,6 +333,10 @@ html:not(.fx) .scard { position: relative; top: auto; }
 .wt p { margin-top: 4px; font-size: 15px; line-height: 1.4; }
 .wt h3 { transition: transform .3s var(--spring); }
 .wt:hover h3 { transform: translateX(4px) rotate(-1deg); }
+.webw .also { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; font-size: 16px; }
+.webw .also span { font-weight: 800; margin-right: 2px; }
+.webw .also a { padding: 8px 16px; border-radius: 999px; background: #fff; color: var(--ink); font-weight: 600; text-decoration: none; box-shadow: 3px 4px 0 var(--fairway-d); transition: transform .2s var(--spring); }
+.webw .also a:hover { transform: translateY(-2px); }
 .webw .more { margin-top: 34px; display: flex; gap: 12px; flex-wrap: wrap; }
 .idx { margin-top: 90px; background: #fff; color: var(--ink); border-radius: 34px; padding: clamp(24px, 4vw, 52px); box-shadow: 10px 12px 0 var(--fairway-d); }
 .idx h3 { font-size: clamp(30px, 3.4vw, 48px); font-stretch: 80%; line-height: .95; letter-spacing: -.02em; }
