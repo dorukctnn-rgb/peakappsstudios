@@ -28,8 +28,24 @@
  * ("pp-..."), checked with the Worker every 7 days. The Pro window then offers to e-mail the Pro link to the address that paid
  * (for another device), and keeps the key box for a key bought earlier. A link from that e-mail (#pro=<key>) turns Pro on.
  * Without the meta nothing of this runs and the page behaves exactly as before. Tests: assets/_tests/peak-pay.test.mjs.
+ *
+ * THE SWITCH, PADDLE_CHECKOUT (17 Dec 2026). Paddle closed the seller account on 16 Dec 2026 and an appeal is open; until it
+ * answers, new sales go through Gumroad (Doruk, 17 Dec: "Paddle'dan cevap gelene kadar Gumroad; hesap geri açılırsa Paddle'a geri
+ * döneriz"). Off (false): on a Paddle page the Buy buttons and the Pro window lead to the tool's Gumroad product page, as on any
+ * other page (the same path as when Paddle cannot open, cfg.payDown); everything for people who bought through Paddle stays: their
+ * Pro, the weekly check with the Worker, the #pro= link from our e-mail, the e-mail box that sends that link again, and the key
+ * box that takes a pp- key or a Gumroad key. Tools first sold through Paddle got Gumroad products on 17 Dec 2026 (GUMROAD_OF). On
+ * (true): Paddle's checkout as before. Returning to Paddle is this one line, in this one file.
  */
 (function () {
+  const PADDLE_CHECKOUT = false;
+  // The Gumroad products of the tools that were sold only through Paddle (their pages pass a "paddle-only-..." product id).
+  const GUMROAD_OF = {
+    utsushi: { productId: 'MS7uZpC4mAekaH6_rZmvqQ==', permalink: 'utsushi-pro', buyUrl: 'https://dorukctn.gumroad.com/l/utsushi-pro' },
+    rekey: { productId: 'r0-pHpjhDy6uqRDCHYOPeg==', permalink: 'rekey-pro', buyUrl: 'https://dorukctn.gumroad.com/l/rekey-pro' },
+    decant: { productId: '0SQIfWHIJJpyd6culOMetQ==', permalink: 'decant-pro', buyUrl: 'https://dorukctn.gumroad.com/l/decant-pro' },
+    peelback: { productId: 'bimaHBo-w3fYUIL4D4bN3A==', permalink: 'peelback-pro', buyUrl: 'https://dorukctn.gumroad.com/l/peelback-pro' },
+  };
   const API = 'https://api.gumroad.com/v2/licenses/verify';
   const WEEK = 7 * 864e5;
   let cfg = null;
@@ -103,6 +119,7 @@
   function keepPay(key) { store.set(keyName(), { ok: true, key: String(key).toLowerCase(), checked: Date.now(), src: 'paddle' }); emit(); }
   // the Buy buttons on a Paddle page: the panel on this page; if Paddle cannot open here now, the Pro window with the Gumroad link
   async function buyWithPaddle() {
+    if (cfg.payDown) { open(); return; }
     const d = document.getElementById('peak-license-dialog');
     if (d && d.open) d.close();
     const P = await loadPay();
@@ -279,12 +296,17 @@
         cfg.checkout = m && m.getAttribute('content') === 'direct' ? 'direct' : 'product';
       }
       cfg.pay = payProduct();
+      if (cfg.pay && !PADDLE_CHECKOUT) {
+        cfg.payDown = true;
+        const g = GUMROAD_OF[cfg.pay];
+        if (g && /^paddle-only-/.test(String(cfg.productId))) Object.assign(cfg, g);
+      }
       document.querySelectorAll('[data-buy-pro]').forEach(a => {
         a.href = buyLink(); a.target = '_blank'; a.rel = 'noopener';
         // a Paddle page: the panel on this page (the Gumroad address stays on the link for a browser without scripts)
         if (cfg.pay) a.addEventListener('click', e => { if (cfg.payDown) return; e.preventDefault(); buyWithPaddle(); });
         // a page kept byte for byte as it is live may still say "on Gumroad" on the button: the button says what it does now
-        if (cfg.pay && /Gumroad/.test(a.textContent) && a.children.length === 0) {
+        if (cfg.pay && !cfg.payDown && /Gumroad/.test(a.textContent) && a.children.length === 0) {
           a.textContent = a.textContent.replace(/\s+(?:on|en|bei|auf|na|no|sur|su|op|w|via|di)\s+Gumroad\b/i, '').replace(/\s*Gumroad(?:’|')?(?:dan|den|で|에서)\s*/, ' ').replace(/\s{2,}/g, ' ').trim();
         }
       });
