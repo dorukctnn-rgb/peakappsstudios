@@ -12,7 +12,7 @@ export function sampleBackup(imageBase) {
   const cats = [{ id: '901', label: 'お知らせ' }, { id: '902', label: '季節のメニュー' }, { id: '903', label: '日々のこと' }];
   const posts = [
     { id: '8100034', title: 'Ameba Ownd の終了について（このサイトの引っ越し）', at: T(2026, 11, 3), cat: [0], contents: [
-      txt('<p>いつもありがとうございます。このサイトを作っている Ameba Ownd が、2026年12月24日に終了することになりました。</p><p>年内に新しいサイトへ引っ越します。<b>住所と営業時間は変わりません</b>。</p>'),
+      txt('<p>いつもありがとうございます。このサイトを作っている Ameba Ownd が終了することになりました。</p><p>年内に新しいサイトへ引っ越します。<b>住所と営業時間は変わりません</b>。</p>'),
       { type: 'divider' },
       txt('<h3>これからのお知らせ</h3><ul><li>Instagram でもお知らせします</li><li>新しいアドレスは決まりしだいここに書きます</li></ul>'),
     ] },

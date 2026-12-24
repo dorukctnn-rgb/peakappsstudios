@@ -63,7 +63,7 @@ const README = (site, counts, images, parts) => `Utsushi で保存した Ameba O
 記事 ${counts.posts} 件、ページ ${counts.pages} 件、画像 ${images} 点${parts ? `（画像は ${parts} 個の ZIP）` : ''}
 
 中身
-- wordpress.xml: WordPress の「ツール」>「インポート」>「WordPress」で読み込むファイルです。「添付ファイルをダウンロードしてインポートする」にチェックを入れると、画像を Ameba Ownd から取り込みます（2026年12月24日 11:00 まで。Ameba Ownd が閉じると取り込めません）。
+- wordpress.xml: WordPress の「ツール」>「インポート」>「WordPress」で読み込むファイルです。「添付ファイルをダウンロードしてインポートする」にチェックを入れると、画像を Ameba Ownd から取り込みます（2027年3月31日 11:00 まで。Ameba Ownd が閉じると取り込めません）。
 - wordpress-local-images.xml: 画像を自分でアップロードする場合のファイルです。images フォルダの中身を、WordPress の wp-content/uploads/ameba-ownd/ にアップロードしてから読み込みます。
 - markdown/: 記事とページを Markdown で。Hugo、Astro、Ghost などに。
 - offline/index.html: インターネットなしで開けるサイトの写しです。images フォルダを offline と同じ場所に置くと画像も表示されます。
