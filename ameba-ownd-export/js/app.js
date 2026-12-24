@@ -13,7 +13,7 @@ import { PRO, PRO_PITCH, PRO_STRINGS } from './pro.js';
 
 const $ = id => document.getElementById(id);
 const BASE = '/ameba-ownd-export/';
-const END = Date.UTC(2026, 11, 24, 2, 0, 0); // 24 Dec 2026 11:00 JST
+const END = Date.UTC(2027, 2, 31, 2, 0, 0); // 31 Mar 2027 11:00 JST (postponed from 24 Dec 2026)
 const PAGE = 50;
 let site = emptySite();
 let tab = 'posts';
@@ -59,7 +59,7 @@ function deadline() {
   const days = Math.ceil((END - Date.now()) / 864e5);
   const t = $('deadline-text');
   if (!t) return;
-  t.textContent = days > 0 ? `終了まであと ${days} 日（12月24日（木）11:00）` : 'Ameba Ownd は終了しました（2026年12月24日 11:00）';
+  t.textContent = days > 0 ? `終了まであと ${days} 日（2027年3月31日（水）11:00）` : 'Ameba Ownd は終了しました（2027年3月31日 11:00）';
 }
 
 /* ------------------------------------------------------------------ loading */
